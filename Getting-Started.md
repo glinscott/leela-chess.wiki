@@ -10,4 +10,6 @@ https://github.com/gcp/leela-zero/releases/download/v0.12/leela-zero-0.12-win64.
 
 Put client, the 2 dlls, and lczero into a folder, then just double click on client.exe
 
-It will prompt for username and password, the account will be setup automatically and you are good to go !
+It will prompt for username and password, the account will be setup automatically and you are good to go!
+
+Any issues are hopefully already covered in #88, but feel free to post your question.
