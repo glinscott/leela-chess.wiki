@@ -12,4 +12,4 @@ Put client, the 2 dlls, and lczero into a folder, then just double click on clie
 
 It will prompt for username and password, the account will be setup automatically and you are good to go!
 
-Any issues are hopefully already covered in #88, but feel free to post your question.
+Any issues are hopefully already covered in [#88](https://github.com/glinscott/leela-chess/issues/88), but feel free to post your question.
