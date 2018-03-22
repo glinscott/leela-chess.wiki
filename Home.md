@@ -1,3 +1,5 @@
-Welcome to the leela-chess wiki!
+Welcome to the Leela-chess wiki!
 
-[Getting Started]
+* Links
+  * [[Getting-Started]] - download and run Leela-chess
+  * [[FAQ]]
