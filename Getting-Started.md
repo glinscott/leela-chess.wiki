@@ -20,14 +20,15 @@ specific, and one piece is from LZGo, the sister project LZChess is based on.
   * https://github.com/gcp/leela-zero/releases/download/v0.12/leela-zero-0.12-win64.zip
 * Unzip LZGo, and copy LZChess client.exe and lczero.exe into the same folder.
 
-### Missing MSVCP140.dll
-If it complains for a missing "MSVCP140.dll", then download and install the VC Redistributable 2015 x64 here: 
-https://go.microsoft.com/fwlink/?LinkId=746572
-
 ## Running the client for training
 
 Double click on client.exe. It will prompt for username and password, 
 and account will be setup automatically and you are good to go!
+
+
+### Missing MSVCP140.dll
+If it complains for a missing "MSVCP140.dll", then download and install the VC Redistributable 2015 x64 here: 
+https://go.microsoft.com/fwlink/?LinkId=746572
 
 ## Using the engine
 
