@@ -1,15 +1,40 @@
-## Running the client for training
+* To help the LZChess project get stronger by running self-play training games
+on your own computer, see Downloading the client and engine, 
+and then Running the client for training. The LZChess project depends
+on users like you donating their CPU and GPU time to improve!
+
+* To use the LZChess engine, see Downloading the client and engine (client is optional),
+and then Using the engine.
+
+## Downloading the client and engine
 
 ### Windows
 
-Download latest client.exe and lczero.exe here:
-https://github.com/glinscott/leela-chess/releases/
+Right now there is not a single zip with all files together. You need to download
+three separate pieces and put them all in the same folder. Two pieces are LZChess
+specific, and one piece is from LZGo, the sister project LZChess is based on.
 
-Then download leela go here and take out the openblas and opencl dll files:
-https://github.com/gcp/leela-zero/releases/download/v0.12/leela-zero-0.12-win64.zip
+* Download the latest client.exe and lczero.exe:
+  * https://github.com/glinscott/leela-chess/releases
+* Download LZGo:
+  * https://github.com/gcp/leela-zero/releases/download/v0.12/leela-zero-0.12-win64.zip
+* Unzip LZGo, and copy LZChess client.exe and lczero.exe into the same folder.
 
-Put client, the 2 dlls, and lczero into a folder, then just double click on client.exe
+## Running the client for training
 
-It will prompt for username and password, the account will be setup automatically and you are good to go!
+Double click on client.exe. It will prompt for username and password, 
+and account will be setup automatically and you are good to go!
 
-Any issues are hopefully already covered in [#88](https://github.com/glinscott/leela-chess/issues/88), but feel free to post your question.
+## Using the engine
+
+* To use the engine you need to download one more file, the network weights.
+These are being updated frequently, download the latest one from the top of the list here: 
+  * http://lczero.org/networks
+* Unzip the file and put it in the same folder as lczero.exe. 
+For convience you can rename the file latest.txt.
+* Use this command line in your chess GUI, with optional debug log:
+  * lczero.exe -w latest.txt [-l debug.log]
+
+## Support
+
+Use [#88](https://github.com/glinscott/leela-chess/issues/88) for support.
