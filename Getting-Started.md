@@ -30,6 +30,10 @@ and account will be setup automatically and you are good to go!
 If it complains for a missing "MSVCP140.dll", then download and install the VC Redistributable 2015 x64 here: 
 https://go.microsoft.com/fwlink/?LinkId=746572
 
+### Nothing is happening after I create my account ?
+
+If this is the first time you are running the client, lczero has to tune your GPU for max performance, don't worry and just wait for about 5 minutes.
+
 ## Using the engine
 
 * To use the engine you need to download one more file, the network weights.
