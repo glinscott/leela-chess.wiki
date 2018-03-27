@@ -41,7 +41,7 @@ These are being updated frequently, download the latest one from the top of the 
   * http://lczero.org/networks
 * Unzip the file and put it in the same folder as lczero.exe. 
 For convience you can rename the file latest.txt.
-* Use this command line in your chess GUI, with optional debug log:
+* Use this command line in your chess GUI, with optional debug log (without the brackets):
   * lczero.exe -w latest.txt [-l debug.log]
 
 ## Support
