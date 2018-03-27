@@ -26,8 +26,8 @@ Double click on client.exe. It will prompt for username and password,
 and account will be setup automatically and you are good to go!
 
 
-### Missing MSVCP140.dll
-If it complains for a missing "MSVCP140.dll", then download and install the VC Redistributable 2015 x64 here: 
+### Missing MSVCP140.dll/ Weird exit code/ Client just shuts down
+Download and install the VC Redistributable 2015 x64 here: 
 https://go.microsoft.com/fwlink/?LinkId=746572
 
 ### Nothing is happening after I create my account ?
