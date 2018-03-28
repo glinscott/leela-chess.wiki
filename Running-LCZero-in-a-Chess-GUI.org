@@ -23,3 +23,30 @@ Currently, the engine supports the following command line parameters:
 
 * Setup guides for specific Chess GUI's
 **  Arena
+In order to run LCZero in Arena, create a 'LCZero' subdirectory in Arena's 'Engines' folder, and copy the following files to that folder:
+- lczero.exe
+- libopenblas.dll
+- leelaz_opencl_tuning (This file contains tuning parameters calculated for your GPU, and is created automatically on the first run of the training. It can also be created by manually running lczero.exe --tune-only or --full-tuner, see above)
+- The network file you want the engine to use (either copy it over from the training instance you're running locally, or download it from [[http://lczero.org/networks][here]].
+Alternatively, you can copy the LCZero training instance folder to the 'Engines' folder, it should contain the required files mentioned above.
+
+Once you have the required files in place, add the engine to Arena:
+- In Arena, press <F11>
+- Select 'Details', click 'Installation wizard'
+- Click 'Forward >>', and in the next dialog make sure Arena's 'Engines' folder is selected
+- Click 'Forward >>' again, then select the lczero.exe you've installed earlier from the list
+- Click 'Forward >>' twice, then in the last dialog select 'UCI' and click 'Forward >>' one more time
+The engine you just added should now be selected in 'Details'. Now add the following configuration information:
+- Name: LCZero <version/build> <network id/name>
+- Author: Linscott, Huizinga, Olsen, Diamond
+- Command Line Parameters: -w <path_to_network_file> (optional: additional parameters according to the list provided above, for example --noponder)
+- Country: Europe
+- Type: UCI
+- (Optional) Logo file: If you want LCZero to use a logo file, you can use this one:
+[[https://i.imgur.com/bGIyVun.png]]
+
+and in tab 'Special:
+- Website of the author: http://lczero.org
+
+Now to finalize and verify the process, click 'Apply', then click 'Start this engine right now!'.
+LCZero should be started, and by pressing <F4> you can verify its output in the engine log.
