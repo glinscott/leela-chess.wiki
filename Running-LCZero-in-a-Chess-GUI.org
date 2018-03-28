@@ -21,7 +21,7 @@ Currently, the engine supports the following command line parameters:
 |--full-tuner|Try harder to find an optimal OpenCL tuning.|
 |--tune-only|Tune OpenCL only and then exit.|
 
-To run the engine in a Chess GUI, the following files are required:
+To run the engine in a Windows-based Chess GUI, the following files are required:
 - lczero.exe*
 - libopenblas.dll*
 - leelaz_opencl_tuning (This file contains tuning parameters calculated for your GPU, and is created automatically on the first run of the training. It can also be created by manually running lczero.exe --tune-only or --full-tuner from the command line, see above)
