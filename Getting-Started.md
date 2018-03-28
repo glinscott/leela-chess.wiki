@@ -40,7 +40,7 @@ If this is the first time you are running the client, lczero has to tune your GP
 These are being updated frequently, download the latest one from the top of the list here: 
   * http://lczero.org/networks
 * Unzip the file and put it in the same folder as lczero.exe. 
-For convience you can rename the file latest.txt.
+For convenience you can rename the file latest.txt.
 * Use this command line in your chess GUI
   * `lczero.exe -w latest.txt`
 * If the engine doesn't work, open a Command Prompt window, cd to the directory of lczero, and run the same command as above. You can see the raw program output to help debug the problem.
