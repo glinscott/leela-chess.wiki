@@ -1,6 +1,6 @@
 * Introduction
 
-Leela-chess utilizes the UCI (Universal Chess Interface) protocol, and hence can be run in any Chess GUI that supports that protocol. Engine-specific settings have to be provided via the command line, since the facility to do so via the GUI isn't available yet.
+Leela-chess (LCZero) utilizes the UCI (Universal Chess Interface) protocol, and hence can be run in any Chess GUI that supports that protocol. Engine-specific settings have to be provided via the command line, since the facility to do so via the GUI isn't available yet.
 
 Currently, the engine supports the following command line parameters:
 
