@@ -46,7 +46,7 @@ The engine you just added should now be selected in 'Details'. Now add the follo
 - Command Line Parameters: -w <filepath_to_network_file> (optional: additional parameters according to the list provided above, for example --noponder)
 - Country: Europe
 - Type: UCI
-- (Optional) Logo file: If you want the engine to use a logo file, you can use this one:
+- (Optional) Logo file: If you want the engine to use a logo file, you can download and use this one:
 [[https://i.imgur.com/bGIyVun.png]]
 
 and in tab 'Special:
