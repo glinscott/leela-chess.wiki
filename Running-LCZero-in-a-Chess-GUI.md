@@ -4,7 +4,9 @@ LCZero utilizes the UCI (Universal Chess Interface) protocol, and hence can be r
 Engine-specific settings have to be provided via the command line, since the facility to do so via the GUI isn't available yet.
 
 Currently, the engine supports the following command line parameters:
--h [ --help ]                Show command line options.
+|---|---|
+|-h [ --help ]|Show command line options.|
+|---|---|
 -t [ --threads ] arg (=2)    Number of threads to use.
 -p [ --playouts ] arg        Weaken engine by limiting the number of playouts. Requires --noponder.
 -r [ --resignpct ] arg (=10) Resign when winrate is less than x%.
