@@ -53,4 +53,4 @@ and in tab 'Special:
 - Website of the author: http://lczero.org
 
 Now to finalize and verify the process, click 'Apply', then click 'Start this engine right now!'.
-LCZero should be started, and by pressing <F4> you can verify its output in the engine log.
+LCZero should be started, and by pressing <F4> you can verify her output in the engine log.
