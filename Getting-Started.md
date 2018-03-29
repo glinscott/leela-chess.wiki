@@ -14,11 +14,8 @@ Right now there is not a single zip with all files together. You need to downloa
 three separate pieces and put them all in the same folder. Two pieces are LZChess
 specific, and one piece is from LZGo, the sister project LZChess is based on.
 
-* Download the latest client.exe and lczero.exe:
+* Download the latest client.exe and lczero.exe, it comes with the needed dlls :
   * https://github.com/glinscott/leela-chess/releases
-* Download LZGo:
-  * https://github.com/gcp/leela-zero/releases/download/v0.12/leela-zero-0.12-win64.zip
-* Unzip LZGo, and copy LZChess client.exe and lczero.exe into the same folder.
 
 ## Running the client for training
 
