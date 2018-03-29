@@ -10,10 +10,6 @@ and then Using the engine.
 
 ### Windows
 
-Right now there is not a single zip with all files together. You need to download
-three separate pieces and put them all in the same folder. Two pieces are LZChess
-specific, and one piece is from LZGo, the sister project LZChess is based on.
-
 * Download the latest client.exe and lczero.exe, it comes with the needed dlls :
   * https://github.com/glinscott/leela-chess/releases
 
