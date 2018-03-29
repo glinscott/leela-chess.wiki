@@ -5,7 +5,7 @@ Leela-chess (LCZero) utilizes the UCI (Universal Chess Interface) protocol, and 
 Currently, the engine supports the following command line parameters:
 
 |-h [ --help ]|Show command line options.|
-|-t [ --threads ] arg|Number of threads to use, default and highest value currently supported = 2.|
+|-t [ --threads ] arg|Number of threads to use, default = 2.|
 |-p [ --playouts ] arg|Weaken engine by limiting the number of playouts. Requires --noponder.|
 |-r [ --resignpct ] arg|Resign when winrate is less than x%, default = 10.|
 |-n [ --noise ]|Apply dirichlet noise to root.|
