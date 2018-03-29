@@ -12,6 +12,10 @@ and then Using the engine.
 
 * Download the latest client.exe and lczero.exe, it comes with the needed dlls :
   * https://github.com/glinscott/leela-chess/releases
+* You may also need to download and install the VC Redistributable 2015 x64 here: 
+https://go.microsoft.com/fwlink/?LinkId=746572 Many other programs rely on this
+library so you may have it already. TODO: Does anyone know a method to find out? 
+Or maybe it doesn't hurt to just install this again?
 
 ## Running the client for training
 
