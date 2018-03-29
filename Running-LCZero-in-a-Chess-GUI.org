@@ -42,7 +42,7 @@ Once you have the required files in place, add the engine to Arena:
 - Click 'Forward >>' twice, then in the last dialog select 'UCI' and click 'Forward >>' one more time
 The engine you just added should now be selected in 'Details'. Now add the following configuration information:
 - Name: LCZero <version/build> <network id/name>
-- Author: Linscott, Huizinga, Olsen, Diamond
+- Author: Linscott, Huizinga, Olsen, Diamond et al.
 - Command Line Parameters: -w <filepath_to_network_file> (optional: additional parameters according to the list provided above, for example --noponder)
 - Country: Europe
 - Type: UCI
