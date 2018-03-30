@@ -56,7 +56,7 @@ The engine you just added should now be selected in 'Details'. Now add the follo
 and in tab 'Special:
 - Website of the author: http://lczero.org
 
-Now to finalize and verify the process, click 'Apply', then click 'Start this engine right now!'.
+To finalize and verify the process, click 'Apply', then click 'Start this engine right now!'.
 LCZero should be started, and by pressing <F4> you can verify her output in the engine log.
 
 **  Cute Chess
@@ -72,7 +72,7 @@ Now add the following configuration information:
 - Working Directory: <filepath_to_LCZero_folder>
 - Protocol: uci
 
-Now to finalize and verify the process, click 'Ok', close the 'Settings' dialog, then select 'Game' > 'New...', and assign the engine to either White or Black by selecting 'CPU' and choosing LCZero from the list of engines. Click 'Ok' to start the game. LCZero should be loaded and begin to play once it is her turn to do so.
+To finalize and verify the process, click 'Ok', close the 'Settings' dialog, then select 'Game' > 'New...', and assign the engine to either White or Black by selecting 'CPU' and choosing LCZero from the list of engines. Click 'Ok' to start the game. LCZero should be loaded and begin to play once it is her turn to do so.
 
 **  Scid vs. PC
 In order to run Leela-chess in Scid vs. PC, create a 'LCZero' subdirectory in Scid vs. PC's 'bin\engines' folder, and copy the aforementioned required files to that folder.
@@ -89,6 +89,6 @@ Now add the following configuration information:
 - Webpage: http://lczero.org
 - Protocol: UCI
 
-Now to finalize and verify the process, click 'Ok', then click 'Start', and close the 'Analysis Engines' dialog. The engine should immediately start, and begin to analyze. To verify gameplay, select 'Play' > 'Tournament', and assign the engine to one of the two engine slots (assign a different one to the other slot), then click 'Ok' to start the tournament. Both engines should be loaded and begin to play.
+To finalize and verify the process, click 'Ok', then click 'Start', and close the 'Analysis Engines' dialog. The engine should immediately start, and begin to analyze. To verify gameplay, select 'Play' > 'Tournament', and assign the engine to one of the two engine slots (assign a different one to the other slot), then click 'Ok' to start the tournament. Both engines should be loaded and begin to play.
 
 Note: All filepaths configured in Scid vs. PC require a slash (/) as filepath separator, not a backslash (\).
