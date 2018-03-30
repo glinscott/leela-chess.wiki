@@ -33,6 +33,8 @@ To run the engine in a Windows-based Chess GUI, the following files are required
 
 **This file might already exist on your machine (for example in %WINDIR%\System32), it's being included in the package just in case it does not.
 
+Note: All filepaths feeded to the engine (for example with the -w option) require a slash (/) as filepath separator, not a backslash (\).
+
 * Setup guides for specific Chess GUI's
 **  Arena
 In order to run Leela-chess in Arena, create a 'LCZero' subdirectory in Arena's 'Engines' folder, and copy the aforementioned required files to that folder.
