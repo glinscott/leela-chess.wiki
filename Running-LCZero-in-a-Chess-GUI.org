@@ -73,3 +73,22 @@ Now add the following configuration information:
 - Protocol: uci
 
 Now to finalize and verify the process, click 'Ok', close the 'Settings' dialog, then select 'Game' > 'New...', and assign the engine to either White or Black by selecting 'CPU' and choosing LCZero from the list of engines. Click 'Ok' to start the game. LCZero should be loaded and begin to play once it is her turn to do so.
+
+**  Scid vs. PC
+In order to run Leela-chess in Scid vs. PC, create a 'LCZero' subdirectory in Scid vs. PC's 'bin\engines' folder, and copy the aforementioned required files to that folder.
+Alternatively, you can copy the Leela-chess training instance folder to the 'bin\engines' folder, since it contains the required files mentioned above.
+
+Once you have the required files in place, add the engine to Scid vs. PC:
+- In Scid vs. PC, select 'Tools' > 'Analysis Engines' to open the 'Analysis Engines' dialog
+- Click 'New' to open the 'Configure Engine' dialog
+Now add the following configuration information:
+- Name: LCZero <version/build> <network id/name>
+- Command: <filepath_to_LCZero_folder>/bin/engines/LCZero/lczero.exe
+- Directory: <filepath_to_LCZero_folder>
+- Parameters: -w <filepath_to_network_file> (optional: additional parameters according to the list above, for example --noponder)
+- Webpage: http://lczero.org
+- Protocol: UCI
+
+Now to finalize and verify the process, click 'Ok', then click 'Start', and close the 'Analysis Engines' dialog. The engine should immediately start, and begin to analyze. To verify gameplay, select 'Play' > 'Tournament', and assign the engine to one of the two engine slots (assign a different one to the other slot), then click 'Ok' to start the tournament. Both engines should be loaded and begin to play.
+
+Note: All filepaths configured in Scid vs. PC require a slash (/) as filepath separator, not a backslash (\).
