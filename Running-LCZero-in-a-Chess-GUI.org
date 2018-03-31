@@ -8,14 +8,14 @@ Currently, the engine supports the following command line parameters:
 |-t [ --threads ] arg|Number of threads to use, default = 2.|
 |-p [ --playouts ] arg|Weaken engine by limiting the number of playouts. Requires --noponder.|
 |-v [ --visits ] arg|Weaken engine by limiting the number of visits.|
-|-r [ --resignpct ] arg|Resign when winrate is less than x%, default = 10. (Currently not supported)|
+|-r [ --resignpct ] arg|Resign when winrate is less than x%, default = 10. (currently not supported)|
 |-n [ --noise ]|Apply dirichlet noise to root.|
 |--randomize|Randomize move selection at root (only useful for training).|
 |-s [ --seed ] arg|Random number generation seed.|
 |-w [ --weights ] arg|File with network weights.|
 |-l [ --logfile ] arg|File to log input/output to.|
 |-q [ --quiet ]|Disable all diagnostic output.|
-|--noponder|Disable thinking on opponent's time. (Currently not supported)|
+|--noponder|Disable thinking on opponent's time. (currently not supported)|
 |--start arg|Start command {train, bench}.|
 |--supervise arg|Dump supervised learning data from the pgn.|
 |--gpu arg|ID of the OpenCL device(s) to use (disables autodetection).|
@@ -94,3 +94,21 @@ Now add the following configuration information:
 To finalize and verify the process, click 'Ok', then click 'Start', and close the 'Analysis Engines' dialog. The engine should immediately start, and begin to analyze. To verify gameplay, select 'Play' > 'Tournament', and assign the engine to one of the two engine slots (assign a different one to the other slot), then click 'Ok' to start the tournament. Both engines should be loaded and begin to play.
 
 Note: All filepaths configured in Scid vs. PC require a slash (/) as filepath separator, not a backslash (\).
+
+**  Lucas Chess
+In order to run Leela-chess in Lucas Chess, create a 'LCZero' subdirectory in Lucas Chess's 'Engines\Windows' folder, and copy the aforementioned required files to that folder.
+Alternatively, you can copy the Leela-chess training instance folder to the 'Engines\Windows' folder, since it contains the required files mentioned above.
+
+Lucas Chess unfortunately doesn't recognize Leela-chess (lczero.exe) as an UCI engine, so a little workaround is required to utilize the engine in this GUI. It is the utility 'InBetween' by Odd Gunnar Malin, which intercepts communication between the GUI and the engine, and allows on-the-fly modification of the transferred data. The utility can be downloaded [[https://www.chess.com/blog/AldoE/the-tale-of-the-lost-wrapper-inbetween-by-odd-gunnar-malin][here]] (scroll down).
+You use it as follows:
+- Extract the files 'InBetween.exe' and 'InBetween.ini' to the aforementioned 'LCZero' subdirectory
+- Edit 'InBetween.ini' and provide the following option: CommandLine := lczero.exe -w <filepath_to_network_file> (optional: additional parameters according to the list above, for example --noponder)
+- Save & Close the file
+
+Once you have the required files in place, add the engine to Lucas Chess:
+- In Lucas Chess, select 'Extras' > 'Engines' > 'External Engines' to open the 'External Engines' dialog
+- Click 'Command', select the 'InBetween.exe' file, then click 'Accept', which will open the engine configuration dialog
+Now add the following configuration information:
+- Name: LCZero <version/build> <network id/name>
+
+To finalize and verify the process, click 'Accept', the engine should now show up in the 'External Engines' list. Close the 'External Engines' dialog. To verify gameplay, select 'Play' > 'Play against an engine of your choice', and assign the engine as your opponent in the 'Basic configuration' tab. Click 'Accept' to close the dialog. The game will begin immediately, and LCZero will make the first move.
