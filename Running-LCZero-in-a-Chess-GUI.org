@@ -111,6 +111,6 @@ Once you have the required files in place, add the engine to Lucas Chess:
 Now add the following configuration information:
 - Name: LCZero <version/build> <network id/name>
 
-To finalize and verify the process, click 'Accept', the engine should now show up in the 'External Engines' list. Close the 'External Engines' dialog. To verify gameplay, select 'Play' > 'Play against an engine of your choice', and assign the engine as your opponent in the 'Basic configuration' tab. Click 'Accept' to close the dialog. The game will begin immediately, and LCZero will make the first move.
+To finalize and verify the process, click 'Accept'; the engine should now show up in the 'External Engines' list. Close the 'External Engines' dialog. To verify gameplay, select 'Play' > 'Play against an engine of your choice', and assign the engine as your opponent in the 'Basic configuration' tab. Click 'Accept' to close the dialog. The game will begin immediately, and LCZero will make the first move.
 
 Note: For the purpose of creating this guide, v1.3 of the 'InBetween' utility has been used.
