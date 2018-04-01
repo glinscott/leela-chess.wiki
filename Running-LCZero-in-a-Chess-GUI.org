@@ -6,7 +6,7 @@ Currently, the engine supports the following command line parameters:
 
 |-h [ --help ]|Show command line options.|
 |-t [ --threads ] arg|Number of threads to use, default = 2.|
-|-p [ --playouts ] arg|Weaken engine by limiting the number of playouts. Requires --noponder.|
+|-p [ --playouts ] arg|Weaken engine by limiting the number of playouts. default = 800. Requires --noponder.|
 |-v [ --visits ] arg|Weaken engine by limiting the number of visits.|
 |-r [ --resignpct ] arg|Resign when winrate is less than x%, default = 10. (currently not supported)|
 |-n [ --noise ]|Apply dirichlet noise to root.|
