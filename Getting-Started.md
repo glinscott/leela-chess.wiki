@@ -61,6 +61,12 @@ For convenience you can rename the file latest.txt.
   * `lczero.exe -w latest.txt`
 * If the engine doesn't work, open a Command Prompt window, cd to the directory of lczero, and run the same command as above. You can see the raw program output to help debug the problem.
 
+## Optimising your setup
+
+Please note, you can run more than one instance of client.exe at the same time - which will speed up game creation.
+
+For example, in the CPU version, you simply run client.exe multiple times and leave them running simultaneously.
+
 ## Support
 
 Use [#88](https://github.com/glinscott/leela-chess/issues/88) for support.
