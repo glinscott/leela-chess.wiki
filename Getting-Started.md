@@ -10,13 +10,32 @@ and then Using the engine.
 
 ### Windows
 
-* Download the latest client.exe and lczero.exe, it comes with the needed dlls :
+* Download the latest client.exe and lczero.exe, it comes with the needed dlls:
   * https://github.com/glinscott/leela-chess/releases
 * You may also need to download and install the VC Redistributable 2015 x64 here: 
 https://go.microsoft.com/fwlink/?LinkId=746572 Many other programs rely on this
-library so you may have it already. TODO: Does anyone know a method to find out? 
-Or maybe it doesn't hurt to just install this again?
+library so you may have it already.
 
+### Mac OS X
+
+* The client is already disponible in the latests releases there:
+  * https://github.com/glinscott/leela-chess/releases
+* Next, you'll have to recompile lczero. To this you will need [git](https://git-scm.com/downloads) and [homebrew](https://brew.sh/).
+
+* First, clone the repo  
+`git clone https://github.com/glinscott/leela-chess.git`
+* then cd into the sources  
+`cd leela-chess/src`
+* The GPU version is bugged for now on mac, so you'll have to compile using cpu only. To do this open "config.h".  
+`nano config.h`
+* And add `#define FEATURE_USE_CPU_ONLY` at the top of the file.  
+* Write the file `Ctrl+W Enter`
+* Install the boost library   
+`brew install boost`
+* Make !  
+`make`
+* Your lczero executable is ready, put it in the same folder as client_mac then  
+`chmod +x client_mac && ./client_mac`
 ## Running the client for training
 
 Double click on client.exe. It will prompt for username and password, 
