@@ -29,7 +29,7 @@ library so you may have it already.
 * The GPU version is bugged for now on mac, so you'll have to compile using cpu only. To do this open "config.h".  
 `nano config.h`
 * And add `#define FEATURE_USE_CPU_ONLY` at the top of the file.  
-* Write the file `Ctrl+W Enter`
+* Write the file `Ctrl+X` then it will ask for confirmation say `y` for yes then `Enter`
 * Install the boost library   
 `brew install boost`
 * Make !  
