@@ -33,7 +33,7 @@ git clone https://github.com/glinscott/leela-chess.git /lczero/leela-chess
 apt-get -qq update
 apt-get install -y cmake g++ libboost-all-dev libopenblas-dev opencl-headers ocl-icd-libopencl1 ocl-icd-opencl-dev zlib1g-dev
 sed -i '0,/\*\//s//\*\/ #define FEATURE_USE_CPU_ONLY/' /lczero/leela-chess/src/config.h
-make -C /lczero/leela-chess/src/
+make -j -C /lczero/leela-chess/src/
 cp /lczero/leela-chess/src/lczero /lczero/lczero
 ```
 * **Preemptibility**:
