@@ -12,7 +12,7 @@ On the **Create an instance** page you have many options. You can ignore most of
 * **Zone**:
     This is where your VM is hosted. Generally, the closer to you the better.
 * **Machine type**:
-    Here you can select your memory and number of CPUs. You can also select machines with GPUs but this is very expensive and is not available pn the free trial.
+    Here you can select your memory and number of CPUs. You can also select machines with GPUs but this is very expensive and is not available pn the free trial. Use minimum amount of memory allowed even several clients can run with only 2GB of memory. 
         Here I'd reccomend between 2vCPUs and 8vCPUs. 
     * 2vCPUs - around $50 a month - can run 2 clients concurrently
     * 4vCPUs - around $100 a month - can run 4 clients concurrently
