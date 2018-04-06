@@ -16,6 +16,7 @@ On the **Create an instance** page you have many options. You can ignore most of
     * 4vCPUs - around $100 a month - can run 4 clients concurrently
     * 8vCPUs - around $200 a month - can run around 8 clients concurrently
     * Note that you get $300 free for the period of the free trial!
+    * Also note that you can get around a 70% reduction in cost if you use preemptibe instances (see below)!
 * **Boot disk**:
     Select 'Ubuntu 16.04 LTS'
             
@@ -34,6 +35,8 @@ make -C /lczero/leela-chess/src/
 cp /lczero/leela-chess/src/lczero /lczero/lczero
 ```
 And that's most of the hard work done. Now grab yourself a drink while the VM boots up and the startup script runs (which should take around 3-5 minutes).
+* **Preemptibility**:
+  Setting 'Preemptibility' as **On**, allows you to save a ton of money (or free trial credits). If you select this option, then you can run the client on an 8vCPUs for only $60 a month! The downside is that these instances expire after 24 hours, so if you want to keep the games coming in, you'll need to create another instance.
 
 ## Starting Leela-chess on your VM
 Once your instance has built itself, you can now SSH into the VM. To do this, click on the **'SSH'** button on the **'VM Instances'** page. This should open up a terminal window for you where you're able to communicate with your VM.
