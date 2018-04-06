@@ -18,7 +18,7 @@ library so you may have it already.
 
 ### Mac OS X
 
-* The client is already disponible in the latests releases there:
+* The client is already available in the latest release here:
   * https://github.com/glinscott/leela-chess/releases
 * Next, you'll have to recompile lczero. To this you will need [git](https://git-scm.com/downloads) and [homebrew](https://brew.sh/).
 
