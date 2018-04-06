@@ -20,6 +20,7 @@ library so you may have it already.
 
 * The client is already available in the latest release here:
   * https://github.com/glinscott/leela-chess/releases
+  * Note that you will need to download the client using another browser than Safari, or else you will get a `.dms` file which will not work.
 * Next, you'll have to recompile lczero. To this you will need [git](https://git-scm.com/downloads) and [homebrew](https://brew.sh/).
 
 * First, clone the repo  
