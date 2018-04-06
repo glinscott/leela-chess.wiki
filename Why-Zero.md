@@ -1,3 +1,5 @@
+Zero means no human knowledge added. No one has ever taught leela even its good to have more pieces instead of less.
+
 There are two schools of thought on that.
 
 One for its possibility and style.
