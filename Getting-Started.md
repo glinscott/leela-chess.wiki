@@ -1,7 +1,9 @@
 * To help the LZChess project get stronger by running self-play training games
 on your own computer, see Downloading the client and engine, 
 and then Running the client for training. The LZChess project depends
-on users like you donating their CPU and GPU time to improve! For a midrange or above GPU, you will need to execute the client twice to fully utilize. A 1080 ti requires 3. For CPU contributors, you have to execute client.exe once for each core you want to use, so a quad core would use 4 (but maybe less if also contributing with GPU in parallel and hyperthreading isn't enough to maintain your game rate).
+on users like you donating their CPU and GPU time to improve! 
+
+* For a midrange or above GPU, you will need to execute the client twice to fully utilize. A 1080 ti requires 3. For CPU contributors, you have to execute client.exe once for each core you want to use, so a quad core would use 4 (but maybe less if also contributing with GPU in parallel and hyperthreading isn't enough to maintain your game rate).
 
 * To use the LZChess engine, see Downloading the client and engine (client is optional),
 and then Using the engine.
