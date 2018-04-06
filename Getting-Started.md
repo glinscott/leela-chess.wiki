@@ -74,4 +74,4 @@ For example, in the CPU version, you simply run client.exe multiple times and le
 
 ## Support
 
-Use [#88](https://github.com/glinscott/leela-chess/issues/88) for support.
+Join the [discord](https://discord.gg/pKujYxD) for quick help, it is usually very active.
