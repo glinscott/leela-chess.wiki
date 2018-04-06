@@ -1,4 +1,4 @@
-This guide should allow you to have Leela-chess clients running in the cloud in 10 minutes or less. In addition, if you've never had Google Cloud account before then this is something you can do for free (for more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions)! This guide is aimed at everyone and assumes no technical understanding.
+This guide should allow you to have Leela-chess clients running in the cloud in 10 minutes or less. In addition, if you've never had Google Cloud account before then this is something you can do for free (for more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions))! This guide is aimed at everyone and assumes no technical understanding.
 
 ## Creating your free Google Cloud Account
 Create a free account on [Google Cloud Platform](https://cloud.google.com/compute/)
