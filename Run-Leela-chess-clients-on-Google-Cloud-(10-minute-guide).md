@@ -53,7 +53,7 @@ This should start the client running and generate the settings.json file so that
 If you get the error: `lczero: no such file or directory`, then the script probably hasn't finished running. If this happens then just wait a couple of minutes and run the commands like you're logging in for the first time again.
 
 ## Running the clients persistently
-To start the client running persistently, run `nohup ./client &`. This will run the client in the background so you'll be able to close the terminal session and the client will continue to run. Each time you run this command a new clinet will start running and on your VM. Be careful to monitor the CPU usage on your VM so that you don't start too many clients!
+To start the client running persistently, run `nohup ./client_linux &`. This will run the client in the background so you'll be able to close the terminal session and the client will continue to run. Each time you run this command a new clinet will start running and on your VM. Be careful to monitor the CPU usage on your VM so that you don't start too many clients!
  To see how many clients you have running you can use the command `jobs -l`. This should show you the clients along with their ID.
  To stop any of these clients use `kill JOB_ID` where JOB_ID is the 4-5 digit ID found when using `jobs -l`.
 
