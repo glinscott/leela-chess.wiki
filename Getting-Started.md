@@ -30,14 +30,15 @@ library so you may have it already.
 * then cd into the sources  
 `cd leela-chess/src`
 * The GPU version is bugged for now on mac, so you'll have to compile using cpu only. To do this open "config.h".  
-`nano config.h`
+`nano config.h`  or  `open -a TextEdit config.h`
 * And add `#define FEATURE_USE_CPU_ONLY` at the top of the file.  
-* Write the file `Ctrl+X` then it will ask for confirmation say `y` for yes then `Enter`
+* (nano) Write the file `Ctrl+X` then it will ask for confirmation say `y` for yes then `Enter`
+* (TextEdit) Paste the line and `Cmd+S`
 * Install the boost library   
 `brew install boost`
 * Make !  
 `make`
-* Your lczero executable is ready, put it in the same folder as client_mac then  
+* Your lczero executable (located at `/leela-chess/src/lczero`) is ready, put it in the same folder as client_mac then  
 `chmod +x client_mac && ./client_mac`
 ## Running the client for training
 
@@ -59,10 +60,11 @@ If this is the first time you are running the client, lczero has to tune your GP
 These are being updated frequently, download the latest one from the top of the list here: 
   * http://lczero.org/networks
 * Unzip the file and put it in the same folder as lczero.exe. 
-For convenience you can rename the file latest.txt.
-* Use this command line in your chess GUI
-  * `lczero.exe -w latest.txt`
-* If the engine doesn't work, open a Command Prompt window, cd to the directory of lczero, and run the same command as above. You can see the raw program output to help debug the problem.
+For convenience, you can rename the file latest.txt.
+* Use this command line in your chess GUI 
+  * `lczero.exe -w latest.txt` (Windows)
+  * `./lczero -w latest.txt` (Mac)
+* (Windows) If the engine doesn't work, open a Command Prompt window, cd to the directory of lczero, and run the same command as above. You can see the raw program output to help debug the problem.
 
 ## Optimising your setup
 
