@@ -50,6 +50,8 @@ If you're logging into the instance for the first time then there are two things
 
 This should start the client running and generate the settings.json file so that you won't need to login when running the client in the future. Once you're sure the client is working correctly and playing games, feel free to stop it using `ctrl + c`.
 
+If you get the error: `lczero: no such file or directory`, then the script probably hasn't finished running. If this happens then just wait a couple of minutes and run the commands like you're logging in for the first time again.
+
 ## Running the clients persistently
 To start the client running persistently, run `nohup ./client &`. This will run the client in the background so you'll be able to close the terminal session and the client will continue to run. Each time you run this command a new clinet will start running and on your VM. Be careful to monitor the CPU usage on your VM so that you don't start too many clients!
  To see how many clients you have running you can use the command `jobs -l`. This should show you the clients along with their ID.
