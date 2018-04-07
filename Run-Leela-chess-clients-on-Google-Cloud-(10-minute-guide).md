@@ -63,6 +63,8 @@ You can monitor your VMs by double clicking on your instance name on the **'VM i
 ## Running on Microsoft Azure
 The scripts above can also be used with Azure, Microsoft's version of Google Cloud. Azure has [$200 in free trial credits](https://azure.microsoft.com/en-us/offers/ms-azr-0044p/) for new users, but be aware that they expire in 1 month. 
 
+**Warning**: It appears Microsoft will **disable Azure accounts for TOS violation for constant 100% CPU usage**. This has not been reported with Google Cloud. If you want to try Azure even with this warning, try limiting overall CPU usage to <=25% per server (one client on a 4-core server) to avoid detection. 
+
 The following is a simple guide to Azure's interface:
 
 1. Go to the Azure dashboard after signing up.
