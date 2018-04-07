@@ -60,3 +60,14 @@ To start the client running persistently, run `nohup ./client_linux &`. This wil
 ## Monitoring your VMs performance
 You can monitor your VMs by double clicking on your instance name on the **'VM instances'** page. This will direct you to the **'VM Settings'** page where you can see how much of your instances CPU is being used up (along with many other things).
 
+## Running on Microsoft Azure
+The scripts above can also be used with Azure, Microsoft's version of Google Cloud. Azure has [$200 in free trial credits](https://azure.microsoft.com/en-us/offers/ms-azr-0044p/) for new users, but be aware that they expire in 1 month. 
+
+The following is a simple guide to Azure's interface:
+
+1. Go to the Azure dashboard after signing up.
+2. Click "Create a Resource". Search for "Ubuntu 16.04 LTS," select it, and click Create. 
+3. Put in a random name, user/password of your choice, resource group name of your choice, and region.
+4. Choose F- or F_v2-series server (these have the fastest CPU).
+5. Click OK for optional features tab, and click Create to deploy.
+6. Once deployed, click the VPS tile, copy IP address, and use an SSH client like PuTTY to login to your server: `ssh <user>@<ip>`. Once logged in, type `sudo -s` to become the root user. Open the nano text editor and create a file called "script" with `nano script`. Copy-paste the Google Cloud "Startup script" in the first section above, `CTRL-X` to exit and `Y` to save. Type `./script` to run the script and install everything. Then, everything proceeds as above in the "Starting Leela-Chess" section. 
