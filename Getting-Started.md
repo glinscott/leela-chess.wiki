@@ -61,8 +61,11 @@ These are being updated frequently, download the latest one from the top of the 
   * http://lczero.org/networks
 * Unzip the file and put it in the same folder as lczero.exe. 
 For convenience, you can rename the file latest.txt.
+* Set up in Arena, Engine--->Install new engine-->choose Leela--> Engine type is Uci. 
+* After setting up Engine,Engine---> Engine management 
 * Use this command line in your chess GUI 
   * `lczero.exe -w latest.txt` (Windows)
+![](https://ibb.co/jgsEux)
   * `./lczero -w latest.txt` (Mac)
 * (Windows) If the engine doesn't work, open a Command Prompt window, cd to the directory of lczero, and run the same command as above. You can see the raw program output to help debug the problem.
 
