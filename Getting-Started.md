@@ -65,6 +65,8 @@ These are being updated frequently, download the latest one from the top of the 
   * http://lczero.org/networks
 * Unzip the file and put it in the same folder as lczero.exe. 
 For convenience, you can rename the file latest.txt.
+![](https://user-images.githubusercontent.com/22065315/38469271-8f054cb6-3b84-11e8-916e-d67ed55c2558.PNG)
+
 * Set up in Arena, Engine--->Install new engine-->choose Leela--> Engine type is Uci. 
 * After setting up Engine,Engine---> Engine management 
 ![](https://user-images.githubusercontent.com/22065315/38463425-34cada60-3b2d-11e8-9b78-21f557f22ab5.PNG)
