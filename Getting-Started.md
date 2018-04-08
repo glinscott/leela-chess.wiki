@@ -64,7 +64,7 @@ http://www.playwitharena.com/?Download:Arena_3.5.1
 These are being updated frequently, download the latest one from the top of the list here: 
   * http://lczero.org/networks
 * Unzip the file and put it in the same folder as lczero.exe. 
-For convenience, you can rename the file latest.txt.
+For convenience, you can rename the downloaded file name to "latest"
 ![](https://user-images.githubusercontent.com/22065315/38469271-8f054cb6-3b84-11e8-916e-d67ed55c2558.PNG)
 
 * Set up in Arena, Engine--->Install new engine-->choose Leela--> Engine type is Uci. 
