@@ -1,4 +1,6 @@
 # Summary of major changes to the project.
+
+2018-4-7: Promotion gating changed from -50 to -150.
  
 2018-4-6, Network ID 94: Self play games changed from -v800 to -v1600. This will produce higher quality games but run twice as slow. The main motivation for this change is to balance the rate of new games coming in to new networks being trained.
 
