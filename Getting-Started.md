@@ -54,9 +54,13 @@ https://go.microsoft.com/fwlink/?LinkId=746572
 
 If this is the first time you are running the client, lczero has to tune your GPU for max performance, don't worry and just wait for about 5 minutes.
 
-## Using the engine
+## Setting up Leela (to play with Leela) in your computer(windows version)
+* Currently Arena chess 3.5.1 is the best GUI to install Leela as it supports command line
+1. Download Arena 3.5.1, it is free.
 
-* To use the engine you need to download one more file, the network weights.
+2. Download Leela GPU or CPU.
+ https://github.com/glinscott/leela-chess/releases
+3. Download  the network weights.
 These are being updated frequently, download the latest one from the top of the list here: 
   * http://lczero.org/networks
 * Unzip the file and put it in the same folder as lczero.exe. 
