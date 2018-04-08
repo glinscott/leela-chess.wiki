@@ -38,8 +38,10 @@ library so you may have it already.
 `brew install boost`
 * Make !  
 `make`
-* Your lczero executable (located at `/leela-chess/src/lczero`) is ready, put it in the same folder as client_mac then  
+* Your lczero executable (located at `/leela-chess/src/lczero`) is ready, put it in the same folder as client_mac, then you need to cd into the same folder as client_mac and lczero.
+* Now to run the client, do:
 `chmod +x client_mac && ./client_mac`
+
 ## Running the client for training
 
 Double click on client.exe. It will prompt for username and password, 
