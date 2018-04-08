@@ -63,6 +63,7 @@ These are being updated frequently, download the latest one from the top of the 
 For convenience, you can rename the file latest.txt.
 * Set up in Arena, Engine--->Install new engine-->choose Leela--> Engine type is Uci. 
 * After setting up Engine,Engine---> Engine management 
+![](https://user-images.githubusercontent.com/22065315/38463425-34cada60-3b2d-11e8-9b78-21f557f22ab5.PNG)
 * Use this command line in your chess GUI 
   * `lczero.exe -w latest.txt` (Windows)
   * `./lczero -w latest.txt` (Mac)
