@@ -68,10 +68,9 @@ For convenience, you can rename the file latest.txt.
 ![](https://user-images.githubusercontent.com/22065315/38469271-8f054cb6-3b84-11e8-916e-d67ed55c2558.PNG)
 
 * Set up in Arena, Engine--->Install new engine-->choose Leela--> Engine type is Uci. 
-* After setting up Engine,Engine---> Engine management 
+* After setting up Engine,Engine---> Engine management, click Details, type "-w latest" in command line box.
 ![](https://user-images.githubusercontent.com/22065315/38463425-34cada60-3b2d-11e8-9b78-21f557f22ab5.PNG)
-* Use this command line in your chess GUI 
-  * `lczero.exe -w latest.txt` (Windows)
+* Use this command line in your chess GUI (Mac)
   * `./lczero -w latest.txt` (Mac)
 * (Windows) If the engine doesn't work, open a Command Prompt window, cd to the directory of lczero, and run the same command as above. You can see the raw program output to help debug the problem.
 
