@@ -57,7 +57,7 @@ If this is the first time you are running the client, lczero has to tune your GP
 ## Setting up Leela (to play with Leela) in your computer(windows version)
 * Currently Arena chess 3.5.1 is the best GUI to install Leela as it supports command line
 1. Download Arena 3.5.1, it is free.
-
+http://www.playwitharena.com/?Download:Arena_3.5.1
 2. Download Leela GPU or CPU.
  https://github.com/glinscott/leela-chess/releases
 3. Download  the network weights.
