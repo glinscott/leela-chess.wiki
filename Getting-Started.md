@@ -65,7 +65,6 @@ For convenience, you can rename the file latest.txt.
 * After setting up Engine,Engine---> Engine management 
 * Use this command line in your chess GUI 
   * `lczero.exe -w latest.txt` (Windows)
-![](https://ibb.co/jgsEux)
   * `./lczero -w latest.txt` (Mac)
 * (Windows) If the engine doesn't work, open a Command Prompt window, cd to the directory of lczero, and run the same command as above. You can see the raw program output to help debug the problem.
 
