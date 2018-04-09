@@ -67,9 +67,9 @@ library so you may have it already.
 * Check OpenCL compatibility  
 `sudo apt install clinfo && clinfo`
 * Build and make  
-`mkdir build && cd build`
-`cmake ..`
-`make`
+`mkdir build && cd build`  
+`cmake ..`  
+`make`  
 * Your lczero executable (located at `leela-chess/build/lczero`) is ready, put it in the same folder as client_linux
 * Then you need to cd into the same folder as client_linux and lczero.
 * Now run the client!  
