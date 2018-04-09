@@ -23,7 +23,7 @@ library so you may have it already.
 * The client is already available in the latest release here:
   * https://github.com/glinscott/leela-chess/releases
   * Note that you will need to download the client using another browser than Safari, or else you will get a `.dms` file which will not work.
-* Next, you'll have to recompile lczero. To this you will need [git](https://git-scm.com/downloads) and [homebrew](https://brew.sh/).
+* Next, you'll have to recompile lczero. To do this you will need [git](https://git-scm.com/downloads) and [homebrew](https://brew.sh/).
 
 * First, clone the repo  
 `git clone https://github.com/glinscott/leela-chess.git`
@@ -38,10 +38,42 @@ library so you may have it already.
 `brew install boost`
 * Make !  
 `make`
-* Your lczero executable (located at `/leela-chess/src/lczero`) is ready, put it in the same folder as client_mac
+* Your lczero executable (located at `leela-chess/src/lczero`) is ready, put it in the same folder as client_mac
 * Then you need to cd into the same folder as client_mac and lczero.
-* Now to run the client!
+* Now run the client!
 `chmod +x client_mac && ./client_mac`
+
+### Linux
+
+* The client is already available in the latest release here:
+  * https://github.com/glinscott/leela-chess/releases
+* Next, you'll have to recompile lczero. To do this you will need git.  
+`sudo apt-get install git-all`
+
+* First, clone the repo  
+`git clone https://github.com/glinscott/leela-chess.git`
+* then cd into the repo  
+`cd leela-chess`
+* Import missing gtest folder
+`git submodule update --init --recursive`
+* To make a CPU only lczero, you will need to do this modification. 
+  * cd into the sources `cd src`
+  * open "config.h". `nano config.h` 
+  * And add `#define FEATURE_USE_CPU_ONLY` at the top of the file.  
+  * Write the file `Ctrl+X` then it will ask for confirmation say `y` for yes then `Enter`
+  * Come back to main folder `cd ..`
+* Install dependencies
+`sudo apt install libboost-all-dev libopenblas-dev opencl-headers ocl-icd-libopencl1 ocl-icd-opencl-dev zlib1g-dev`
+* Check OpenCL compatibility
+`sudo apt install clinfo && clinfo`
+* Build and make 
+`mkdir build && cd build`
+`cmake ..`
+`make`
+* Your lczero executable (located at `leela-chess/build/lczero`) is ready, put it in the same folder as client_linux
+* Then you need to cd into the same folder as client_linux and lczero.
+* Now run the client!
+`chmod +x client_linux && ./client_linux`
 
 ## Running the client for training
 
