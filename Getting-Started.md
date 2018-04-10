@@ -87,23 +87,10 @@ https://go.microsoft.com/fwlink/?LinkId=746572
 ### Nothing is happening after I create my account ?
 
 If this is the first time you are running the client, lczero has to tune your GPU for max performance, don't worry and just wait for about 5 minutes.
-
-## Setting up Leela (to play with Leela) in your computer(windows version)
-* Currently Arena chess 3.5.1 is the best GUI to install Leela as it supports command line
-1. Download Arena 3.5.1, it is free.
-http://www.playwitharena.com/?Download:Arena_3.5.1
-2. Download Leela GPU or CPU.
- https://github.com/glinscott/leela-chess/releases
-3. Download  the network weights.
 These are being updated frequently, download the latest one from the top of the list here: 
   * http://lczero.org/networks
 * Unzip the file and put it in the same folder as lczero.exe. 
 For convenience, you can rename the downloaded file name to "latest"
-![](https://user-images.githubusercontent.com/22065315/38469271-8f054cb6-3b84-11e8-916e-d67ed55c2558.PNG)
-
-* Set up in Arena, Engine--->Install new engine-->choose Leela--> Engine type is Uci. 
-* After setting up Engine,Engine---> Engine management, click Details, type "-w latest" in command line box.
-![](https://user-images.githubusercontent.com/22065315/38463425-34cada60-3b2d-11e8-9b78-21f557f22ab5.PNG)
 * Use this command line in your chess GUI (Mac)
   * `./lczero -w latest.txt` (Mac)
 * (Windows) If the engine doesn't work, open a Command Prompt window, cd to the directory of lczero, and run the same command as above. You can see the raw program output to help debug the problem.
