@@ -45,7 +45,7 @@ library so you may have it already.
 
 ### Linux
 
-* Download the latest version of `client_linux` from [here](https://github.com/glinscott/leela-chess/releases), or build it yourself by following the instructions given [here](https://github.com/glinscott/leela-chess/blob/master/go/src/client/).
+* Get the latest version of `client_linux`: [Download it](https://github.com/glinscott/leela-chess/releases) or [build it yourself](https://github.com/glinscott/leela-chess/blob/master/go/src/client/).
 
 * Next, you'll have to recompile lczero. To do this you will need git.  
 `sudo apt-get install git-all`
