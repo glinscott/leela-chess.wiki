@@ -44,16 +44,13 @@ And that's most of the hard work done. Now grab yourself a drink while the VM bo
 
 ## Starting Leela-chess on your VM
 Once your instance has built itself, you can now SSH into the VM. To do this, click on the **'SSH'** button on the **'VM Instances'** page. This should open up a terminal window for you where you're able to communicate with your VM.
-If you're logging into the instance for the first time then there are two things that you need to do.
+If you're logging into the instance for the first time then there is one thing you need to do.
 1. Run the command `sudo cp /lczero/* .` (with the full stop included).
-2. Run `./client_linux` and enter your username and password as prompted.
-
-This should start the client running and generate the settings.json file so that you won't need to login when running the client in the future. Once you're sure the client is working correctly and playing games, feel free to stop it using `ctrl + c`.
 
 If you get the error: `lczero: no such file or directory`, then the script probably hasn't finished running. If this happens then just wait a couple of minutes and run the commands like you're logging in for the first time again.
 
 ## Running the clients persistently
-To start the client running persistently, run `nohup ./client_linux &`. This will run the client in the background so you'll be able to close the terminal session and the client will continue to run. Each time you run this command a new clinet will start running and on your VM. Be careful to monitor the CPU usage on your VM so that you don't start too many clients!
+To start the client running persistently, run `nohup ./client_linux -user YOUR_USERNAME -password YOUR_PASSWORD &`. This will run the client in the background so you'll be able to close the terminal session and the client will continue to run. Each time you run this command a new clinet will start running and on your VM. Be careful to monitor the CPU usage on your VM so that you don't start too many clients!
  To see how many clients you have running you can use the command `jobs -l`. This should show you the clients along with their ID.
  To stop any of these clients use `kill JOB_ID` where JOB_ID is the 4-5 digit ID found when using `jobs -l`. (If you have reconnected after logging out use `ps ax | grep client_linux` instead.)
 
