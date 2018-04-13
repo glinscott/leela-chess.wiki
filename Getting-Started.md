@@ -55,19 +55,14 @@ library so you may have it already.
 `cd leela-chess`
 * Import missing gtest folder  
 `git submodule update --init --recursive`
-* To make a CPU only lczero, you will need to do this modification. 
-  * cd into the sources `cd src`
-  * open "config.h". `nano config.h` 
-  * And add `#define FEATURE_USE_CPU_ONLY` at the top of the file.  
-  * Write the file `Ctrl+X` then it will ask for confirmation say `y` for yes then `Enter`
-  * Come back to main folder `cd ..`
 * Install dependencies  
 `sudo apt install libboost-all-dev libopenblas-dev opencl-headers ocl-icd-libopencl1 ocl-icd-opencl-dev zlib1g-dev`
 * Check OpenCL compatibility  
 `sudo apt install clinfo && clinfo`
 * Build and make  
 `mkdir build && cd build`  
-`cmake ..`  
+To build with OpenCL (GPU support): `cmake ..`  
+To build without OpenCL: `cmake -DFEATURE_USE_CPU_ONLY=On ..`  
 `make`  
 * Your lczero executable (located at `leela-chess/build/lczero`) is ready, put it in the same folder as client_linux
 * Then you need to cd into the same folder as client_linux and lczero.
