@@ -116,3 +116,26 @@ Now add the following configuration information:
 To finalize and verify the process, click 'Accept'; the engine should now show up in the 'External Engines' list. Close the 'External Engines' dialog. To verify gameplay, select 'Play' > 'Play against an engine of your choice', and assign the engine as your opponent in the 'Basic configuration' tab. Click 'Accept' to close the dialog. The game will begin immediately, and LCZero will make the first move.
 
 Note: For the purpose of creating this guide, v1.3 of the 'InBetween' utility has been used.
+
+**  Fritz
+Note: Utilization of Leela-chess in Fritz requires either v0.6+ (not released yet), or a fixed build of v0.5 (build 269 or higher) of the engine. Previous versions don't work in Fritz.
+
+In order to run Leela-chess in Fritz, create a 'LCZero' subdirectory in Fritz's installation folder, and copy the aforementioned required files to that folder.
+Alternatively, you can copy the Leela-chess training instance folder to the aforementioned folder, since it contains the required files mentioned above.
+The network file for Leela-chess should also reside in the aforementioned directory, and be named 'weights.txt' (this is so auto-detection of that file works).
+
+Fritz unfortunately doesn't accept any command line parameters for external engines, so a little workaround is required to utilize the engine in this GUI. It is the utility ‘InBetween’ by Odd Gunnar Malin, which intercepts communication between the GUI and the engine, and allows on-the-fly modification of the transferred data. The utility can be downloaded [[https://www.chess.com/blog/AldoE/the-tale-of-the-lost-wrapper-inbetween-by-odd-gunnar-malin][here]] (scroll down). You use it as follows:
+- Extract the files ‘InBetween.exe’ and ‘InBetween.ini’ to the aforementioned ‘LCZero’ subdirectory
+- Edit ‘InBetween.ini’ and provide the following option in the [InBetween] section: CommandLine := lczero.exe --uci (optional: additional parameters according to the list above, for example –noponder)
+- Save & Close the file
+
+Once you have the required files in place, add the engine to Fritz:
+- In the Fritz start menu, click 'Enter & Analyse'
+- Select the 'Engine' tab, click 'Create UCI Engine'
+- In the 'Set up UCI Engine' dialog, select the 'InBetween.exe' file located in the aforementioned folder via the respective file selection dialog
+Name and Author should be filled in automatically, and no further configuration is required.
+
+To finalize and verify the process, click 'Ok', then click 'Change Main Engine' and select LCZero from the list. Now start a new game by selecting 'Home' > 'New Game', and make the first move.
+LCZero should begin to play once it is her turn to do so.
+
+Note: For the purpose of creating this guide, v1.3 of the ‘InBetween’ utility has been used.
