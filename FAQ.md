@@ -16,7 +16,7 @@ See [[Getting-Started]] and follow the instructions for running the engine. See 
 Many people are keeping their own rating lists, here are some examples:
 * [LCZ vs Stockfish](https://docs.google.com/spreadsheets/d/18UWR4FVhPi0vNwwPreu_avd9ycujGQ5ayR2LzJOWP4s)
 * [LCZ CCRL Estimate](https://docs.google.com/spreadsheets/d/1XSJiCcQpCLv0fNwrUn7jXjdkZFU63YFEWpdXv6dSSg0)
-* [CCLS Rating for LCZ](https://discordapp.com/channels/425419482568196106/425419999096733706)
+* [CCLS Rating for LCZ](https://cdn.discordapp.com/attachments/425419999096733706/434536786748899329/unknown.png)
 
 # Leela Chess output terms
 
