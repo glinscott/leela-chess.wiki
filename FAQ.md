@@ -20,6 +20,13 @@ Many people are keeping their own rating lists, here are some examples:
 * [LCZ Basic Checkmates](https://docs.google.com/spreadsheets/d/1uY7fplZzeXi8H52LK0L6Do2oYgF1v5VW3K_AjNS8l0M)
 * [LCZ vs SF Time Handicap](https://docs.google.com/spreadsheets/d/1zcXqNzLNBT8RjTHO_AppL6WN0j8TGmOIh6osLPmaB6E)
 
+## Can I watch LCZero play somewhere?
+Some people stream test matches against other engines frequently, notable streams include:
+* [CMCanacessi](https://twitch.tv/ccls)
+* [jjosh](https://www.twitch.tv/jjoshua2)
+* [Edosan](https://www.twitch.tv/edosani)
+
+
 # Leela Chess output terms
 
 ## How does Leela Chess calculate the cp eval?
