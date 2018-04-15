@@ -31,4 +31,4 @@ Some people stream test matches against other engines frequently, notable stream
 # Leela Chess output terms
 
 ## How does Leela Chess calculate the cp eval?
-Leela uses a winrate score in the range [0,1]. Winrate is actually an expected score, including draws. This expected score is converted to a tranditional centi-pawn (cp) eval. Release v0.4 uses the formula: [`cp = -91 * log(1 / expected_score - 1)`](https://github.com/glinscott/leela-chess/blob/master/src/UCTSearch.cpp#L198). Future releases will tune this formula to match traditional cp evals.
+Leela uses a winrate score in the range [0,1]. Winrate is actually an expected score, including draws. This expected score is converted to a traditional centi-pawn (cp) eval. Release v0.6 uses the formula: [`cp = 162 * tan(3.14 * (expected_score - 0.5))`](https://github.com/glinscott/leela-chess/blob/master/src/UCTSearch.cpp#L198). Future releases will tune this formula to match traditional cp evals.
