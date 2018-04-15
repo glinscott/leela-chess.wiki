@@ -12,7 +12,7 @@ See [[Getting Started]] and follow the instructions for running the engine. See 
 1) The chart is not calibrated to CCRL or any other common list. Instead it sets random play = 0 Elo.
 2) The different points are calculated from self-play matches. Self-play tends to exaggerate gains in Elo compared to gains when playing other chess engines.
 
-## Where can I find Leela Chess Zero's current ELO?
+## Where can I find Leela Chess Zero's current Elo?
 Many people are keeping their own rating lists, here are some examples:
 * [LCZ vs Stockfish](https://docs.google.com/spreadsheets/d/18UWR4FVhPi0vNwwPreu_avd9ycujGQ5ayR2LzJOWP4s)
 * [LCZ CCRL Estimate](https://docs.google.com/spreadsheets/d/1XSJiCcQpCLv0fNwrUn7jXjdkZFU63YFEWpdXv6dSSg0)
