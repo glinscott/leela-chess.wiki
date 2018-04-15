@@ -22,8 +22,9 @@ Many people are keeping their own rating lists, here are some examples:
 
 ## Can I watch LCZero play somewhere?
 Some people stream test matches against other engines frequently, notable streams include:
-* [CMCanacessi](https://twitch.tv/ccls)
+* [CMCanavessi](https://twitch.tv/ccls)
 * [jjosh](https://www.twitch.tv/jjoshua2)
+* [y_Sensei](https://www.twitch.tv/y_sensei)
 * [Edosan](https://www.twitch.tv/edosani)
 
 
