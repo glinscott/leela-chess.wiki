@@ -1,4 +1,4 @@
-This guide should allow you to have Leela-chess clients running in the cloud in 10 minutes or less. In addition, if you've never had Google Cloud account before then this is something you can do for free (for more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions))! This guide is aimed at everyone and assumes no technical understanding.
+This guide should allow you to have Leela Chess Zero clients running in the cloud in 10 minutes or less. In addition, if you've never had Google Cloud account before then this is something you can do for free (for more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions))! This guide is aimed at everyone and assumes no technical understanding.
 
 Note, that if you're on the free trial you will **NOT** be charged if you run out of credits and forget to stop the trial (see 'Do I pay anything for the free trial?' [here](https://cloud.google.com/free/docs/frequently-asked-questions)).
 
@@ -42,7 +42,7 @@ cp /lczero/leela-chess/src/lczero /lczero/lczero
 And that's most of the hard work done. Now grab yourself a drink while the VM boots up and the startup script runs (which should take around 3-5 minutes).
 
 
-## Starting Leela-chess on your VM
+## Starting Leela Chess Zero on your VM
 Once your instance has built itself, you can now SSH into the VM. To do this, click on the **'SSH'** button on the **'VM Instances'** page. This should open up a terminal window for you where you're able to communicate with your VM.
 If you're logging into the instance for the first time then there is one thing you need to do.
 1. Run the command `sudo cp /lczero/* .` (with the full stop included).
@@ -69,4 +69,4 @@ The following is a simple guide to Azure's interface:
 3. Put in a random name, user/password of your choice, resource group name of your choice, and region.
 4. Choose F- or F_v2-series server (these have the fastest CPU).
 5. Click OK for optional features tab, and click Create to deploy.
-6. Once deployed, click the VPS tile, copy IP address, and use an SSH client like PuTTY to login to your server: `ssh <user>@<ip>`. Once logged in, type `sudo -s` to become the root user. Open the nano text editor and create a file called "script" with `nano script`. Using right-click menu (not keyboard shortcut), Paste the Google Cloud "Startup script" in the first section above into nano, `CTRL-X` to exit and `Y` to save. Type `./script` to run the script and install everything. Then, everything proceeds as above in the "Starting Leela-Chess" section. 
+6. Once deployed, click the VPS tile, copy IP address, and use an SSH client like PuTTY to login to your server: `ssh <user>@<ip>`. Once logged in, type `sudo -s` to become the root user. Open the nano text editor and create a file called "script" with `nano script`. Using right-click menu (not keyboard shortcut), Paste the Google Cloud "Startup script" in the first section above into nano, `CTRL-X` to exit and `Y` to save. Type `./script` to run the script and install everything. Then, everything proceeds as above in the "Starting Leela Chess Zero" section. 
