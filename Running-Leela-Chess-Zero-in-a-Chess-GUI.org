@@ -1,6 +1,6 @@
 * Introduction
 
-Leela-chess (LCZero) utilizes the UCI (Universal Chess Interface) protocol, and hence can be run in any Chess GUI that supports that protocol. Engine-specific settings have to be provided via the command line, since the facility to do so via the GUI isn't available yet.
+Leela Chess Zero (LCZero) utilizes the UCI (Universal Chess Interface) protocol, and hence can be run in any Chess GUI that supports that protocol. Engine-specific settings have to be provided via the command line, since the facility to do so via the GUI isn't available yet.
 
 Currently, the engine supports the following command line parameters:
 
@@ -27,27 +27,31 @@ Currently, the engine supports the following command line parameters:
 To run the engine in a Windows-based Chess GUI, the following files are required:
 - lczero.exe*
 - libopenblas.dll*
+- libgcc_s_seh-1.dll*
+- libgfortran-3.dll*
+- libquadmath-0.dll*
+- libwinpthread-1.dll*
 - OpenCL.dll**
 - leelaz_opencl_tuning (This file contains tuning parameters calculated for your GPU, and is created automatically on the first run of the training. It can also be created by manually running lczero.exe --tune-only or --full-tuner from the command line, see above. Please note that the initial creation of the file can take several minutes, because the tuning probes your hardware which takes time. Also note that this file is not required if you run the CPU-only version of LCZero.)
 - The network file you want the engine to use* (Can be downloaded from [[http://lczero.org/networks][here]], has to be unpacked in order to be used; if taken from an existing local LCZero training instance, unpacking is not necessary, because the client already took care of that.)
 
 *These files can either be downloaded from this site, or be taken from an existing local LCZero instance used to run the network training.
 
-**This file might already exist on your machine (for example in %WINDIR%\System32), it's being included in the package just in case it does not.
+**This file might already exist on your machine (for example in %WINDIR%\SysWOW64), it's being included in the package just in case it does not.
 
 Note: All filepaths feeded to the engine (for example with the -w option) require a slash (/) as filepath separator, not a backslash (\).
 
 * Setup guides for specific Chess GUI's
 **  Fritz
-Note: Utilization of Leela-chess in Fritz requires either v0.6 (or higher) of the engine. Previous versions don't work in Fritz.
+Note: Utilization of Leela-chess in Fritz requires v0.6 (or higher) of the engine. Previous versions don't work in Fritz.
 
-In order to run Leela-chess in Fritz, create a 'LCZero' subdirectory in Fritz's installation folder, and copy the aforementioned required files to that folder.
-Alternatively, you can copy the Leela-chess training instance folder to the aforementioned folder, since it contains the required files mentioned above.
-The network file for Leela-chess should also reside in the aforementioned directory, and be named 'weights.txt' (this is so auto-detection of that file works).
+In order to run Leela Chess Zero in Fritz, create a 'LCZero' subdirectory in Fritz's installation folder, and copy the aforementioned required files to that folder.
+Alternatively, you can copy the Leela Chess Zero training instance folder to the aforementioned folder, since it contains the required files mentioned above.
+The network file for Leela Chess Zero should also reside in the aforementioned directory, and be named 'weights.txt' (this is so auto-detection of that file works).
 
 Fritz unfortunately doesn't accept any command line parameters for external engines, so a little workaround is required to utilize the engine in this GUI. It is the utility ‘InBetween’ by Odd Gunnar Malin, which intercepts communication between the GUI and the engine, and allows on-the-fly modification of the transferred data. The utility can be downloaded [[https://www.chess.com/blog/AldoE/the-tale-of-the-lost-wrapper-inbetween-by-odd-gunnar-malin][here]] (scroll down). You use it as follows:
 - Extract the files ‘InBetween.exe’ and ‘InBetween.ini’ to the aforementioned ‘LCZero’ subdirectory
-- Edit ‘InBetween.ini’ and provide the following option in the [InBetween] section: CommandLine := lczero.exe --uci (optional: additional parameters according to the list above, for example –noponder), don't forget to remove =;= at the beginning of the line to activate the command
+- Edit ‘InBetween.ini’ and provide the following option in the [InBetween] section: CommandLine := lczero.exe --uci (optional: additional parameters according to the list above, for example –noponder; don't forget to remove =;= at the beginning of the line to activate the command)
 Example:
 #+BEGIN_EXAMPLE
 CommandLine := lczero.exe --uci --noponder
@@ -66,8 +70,8 @@ LCZero should begin to play once it is her turn to do so.
 Note: For the purpose of creating this guide, v1.3 of the ‘InBetween’ utility has been used.
 
 **  Arena
-In order to run Leela-chess in Arena, create a 'LCZero' subdirectory in Arena's 'Engines' folder, and copy the aforementioned required files to that folder.
-Alternatively, you can copy the Leela-chess training instance folder to the 'Engines' folder, since it contains the required files mentioned above.
+In order to run Leela Chess Zero in Arena, create a 'LCZero' subdirectory in Arena's 'Engines' folder, and copy the aforementioned required files to that folder.
+Alternatively, you can copy the Leela Chess Zero training instance folder to the 'Engines' folder, since it contains the required files mentioned above.
 
 Once you have the required files in place, add the engine to Arena:
 - In Arena, press <F11>
@@ -91,8 +95,8 @@ To finalize and verify the process, click 'Apply', then click 'Start this engine
 LCZero should be started, and by pressing <F4> you can verify her output in the engine log.
 
 **  Cute Chess
-In order to run Leela-chess in the GUI version of Cute Chess, create a 'LCZero' subdirectory in Cute Chess' engines folder, and copy the aforementioned required files to that folder.
-Alternatively, you can copy the Leela-chess training instance folder to the engines folder, since it contains the required files mentioned above.
+In order to run Leela Chess Zero in the GUI version of Cute Chess, create a 'LCZero' subdirectory in Cute Chess' engines folder, and copy the aforementioned required files to that folder.
+Alternatively, you can copy the Leela Chess Zero training instance folder to the engines folder, since it contains the required files mentioned above.
 
 Once you have the required files in place, add the engine to Cute Chess:
 - In Cute Chess, select 'Tools' > 'Settings', then click the 'Engines' tab
@@ -106,8 +110,8 @@ Now add the following configuration information:
 To finalize and verify the process, click 'Ok', close the 'Settings' dialog, then select 'Game' > 'New...', and assign the engine to either White or Black by selecting 'CPU' and choosing LCZero from the list of engines. Click 'Ok' to start the game. LCZero should be loaded and begin to play once it is her turn to do so.
 
 **  Scid vs. PC
-In order to run Leela-chess in Scid vs. PC, create a 'LCZero' subdirectory in Scid vs. PC's 'bin\engines' folder, and copy the aforementioned required files to that folder.
-Alternatively, you can copy the Leela-chess training instance folder to the 'bin\engines' folder, since it contains the required files mentioned above.
+In order to run Leela Chess Zero in Scid vs. PC, create a 'LCZero' subdirectory in Scid vs. PC's 'bin\engines' folder, and copy the aforementioned required files to that folder.
+Alternatively, you can copy the Leela Chess Zero training instance folder to the 'bin\engines' folder, since it contains the required files mentioned above.
 
 Once you have the required files in place, add the engine to Scid vs. PC:
 - In Scid vs. PC, select 'Tools' > 'Analysis Engines' to open the 'Analysis Engines' dialog
@@ -125,13 +129,17 @@ To finalize and verify the process, click 'Ok', then click 'Start', and close th
 Note: All filepaths configured in Scid vs. PC require a slash (/) as filepath separator, not a backslash (\).
 
 **  Lucas Chess
-In order to run Leela-chess in Lucas Chess, create a 'LCZero' subdirectory in Lucas Chess's 'Engines\Windows' folder, and copy the aforementioned required files to that folder.
-Alternatively, you can copy the Leela-chess training instance folder to the 'Engines\Windows' folder, since it contains the required files mentioned above.
+In order to run Leela Chess Zero in Lucas Chess, create a 'LCZero' subdirectory in Lucas Chess's 'Engines\Windows' folder, and copy the aforementioned required files to that folder.
+Alternatively, you can copy the Leela Chess Zero training instance folder to the 'Engines\Windows' folder, since it contains the required files mentioned above.
 
-Lucas Chess unfortunately doesn't recognize Leela-chess (lczero.exe) as an UCI engine, so a little workaround is required to utilize the engine in this GUI. It is the utility 'InBetween' by Odd Gunnar Malin, which intercepts communication between the GUI and the engine, and allows on-the-fly modification of the transferred data. The utility can be downloaded [[https://www.chess.com/blog/AldoE/the-tale-of-the-lost-wrapper-inbetween-by-odd-gunnar-malin][here]] (scroll down).
+Lucas Chess unfortunately doesn't recognize Leela Chess Zero (lczero.exe) as an UCI engine, so a little workaround is required to utilize the engine in this GUI. It is the utility 'InBetween' by Odd Gunnar Malin, which intercepts communication between the GUI and the engine, and allows on-the-fly modification of the transferred data. The utility can be downloaded [[https://www.chess.com/blog/AldoE/the-tale-of-the-lost-wrapper-inbetween-by-odd-gunnar-malin][here]] (scroll down).
 You use it as follows:
 - Extract the files 'InBetween.exe' and 'InBetween.ini' to the aforementioned 'LCZero' subdirectory
-- Edit 'InBetween.ini' and provide the following option: CommandLine := lczero.exe -w <filepath_to_network_file> (optional: additional parameters according to the list above, for example --noponder)
+- Edit 'InBetween.ini' and provide the following option: CommandLine := lczero.exe -w <filepath_to_network_file> (optional: additional parameters according to the list above, for example --noponder; don't forget to remove =;= at the beginning of the line to activate the command)
+Example:
+#+BEGIN_EXAMPLE
+CommandLine := lczero.exe -w networks/id124 --noponder
+#+END_EXAMPLE
 - Save & Close the file
 
 Once you have the required files in place, add the engine to Lucas Chess:
