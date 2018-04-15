@@ -27,10 +27,10 @@ Currently, the engine supports the following command line parameters:
 To run the engine in a Windows-based Chess GUI, the following files are required:
 - lczero.exe*
 - libopenblas.dll*
-- libgcc_s_seh-1.dll (new with 0.6)*
-- libgfortran-3.dll (new with 0.6)*
-- libquadmath-0.dll (new with 0.6)*
-- libwinpthread-1.dll (new with 0.6)*
+- libgcc_s_seh-1.dll (new with v0.6)*
+- libgfortran-3.dll (new with v0.6)*
+- libquadmath-0.dll (new with v0.6)*
+- libwinpthread-1.dll (new with v0.6)*
 - OpenCL.dll**
 - leelaz_opencl_tuning (This file contains tuning parameters calculated for your GPU, and is created automatically on the first run of the training. It can also be created by manually running lczero.exe --tune-only or --full-tuner from the command line, see above. Please note that the initial creation of the file can take several minutes, because the tuning probes your hardware which takes time. Also note that this file is not required if you run the CPU-only version of LCZero.)
 - The network file you want the engine to use* (Can be downloaded from [[http://lczero.org/networks][here]], has to be unpacked in order to be used; if taken from an existing local LCZero training instance, unpacking is not necessary, because the client already took care of that.)
