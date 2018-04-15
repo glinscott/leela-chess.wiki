@@ -118,7 +118,7 @@ To finalize and verify the process, click 'Accept'; the engine should now show u
 Note: For the purpose of creating this guide, v1.3 of the 'InBetween' utility has been used.
 
 **  Fritz
-Note: Utilization of Leela-chess in Fritz requires either v0.6+ (not released yet), or a fixed build of v0.5 (build 269 or higher) of the engine. Previous versions don't work in Fritz.
+Note: Utilization of Leela-chess in Fritz requires either v0.6 (or higher) of the engine. Previous versions don't work in Fritz.
 
 In order to run Leela-chess in Fritz, create a 'LCZero' subdirectory in Fritz's installation folder, and copy the aforementioned required files to that folder.
 Alternatively, you can copy the Leela-chess training instance folder to the aforementioned folder, since it contains the required files mentioned above.
