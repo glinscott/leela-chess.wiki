@@ -48,11 +48,10 @@ The network file for Leela-chess should also reside in the aforementioned direct
 Fritz unfortunately doesn't accept any command line parameters for external engines, so a little workaround is required to utilize the engine in this GUI. It is the utility ‘InBetween’ by Odd Gunnar Malin, which intercepts communication between the GUI and the engine, and allows on-the-fly modification of the transferred data. The utility can be downloaded [[https://www.chess.com/blog/AldoE/the-tale-of-the-lost-wrapper-inbetween-by-odd-gunnar-malin][here]] (scroll down). You use it as follows:
 - Extract the files ‘InBetween.exe’ and ‘InBetween.ini’ to the aforementioned ‘LCZero’ subdirectory
 - Edit ‘InBetween.ini’ and provide the following option in the [InBetween] section: CommandLine := lczero.exe --uci (optional: additional parameters according to the list above, for example –noponder), don't forget to remove =;= at the beginning of the line to activate the command
-- Example:
+Example:
 #+BEGIN_EXAMPLE
 CommandLine := lczero.exe --uci --noponder
 #+END_EXAMPLE
-- Save & Close the file
 - Save & Close the file
 
 Once you have the required files in place, add the engine to Fritz:
