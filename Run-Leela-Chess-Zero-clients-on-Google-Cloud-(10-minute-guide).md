@@ -1,24 +1,21 @@
-This guide should allow you to have Leela Chess Zero clients running in the cloud in 10 minutes or less. In addition, if you've never had Google Cloud account before then this is something you can do for free (for more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions))! This guide is aimed at everyone and assumes no technical understanding.
+This guide will allow you to have Leela Chess Zero clients running in the cloud in 10 minutes or less. These clients will run self-play training games and help make Leela stronger. This guide is aimed at everyone and assumes no technical understanding.
+
+If you've never had Google Cloud account before then this is something you can do for free. (For more information about the free trial click [here](https://cloud.google.com/free/docs/frequently-asked-questions))! 
 
 Note, that if you're on the free trial you will **NOT** be charged if you run out of credits and forget to stop the trial (see 'Do I pay anything for the free trial?' [here](https://cloud.google.com/free/docs/frequently-asked-questions)).
 
 ## Creating your free Google Cloud Account
 Create a free account on [Google Cloud Platform](https://cloud.google.com/compute/)
-Once you've created an account, navigate to [Google Cloud Compute](https://console.cloud.google.com/compute).
+Once you've created an account, navigate to [Google Cloud Compute](https://console.cloud.google.com/compute). In the interface, this is also listed as "Compute Engine."
 
 ## Create a VM
 Here you should have the option to create a VM instance. Click **Create**.
 On the **Create an instance** page you have many options. You can ignore most of these for now. Here are the ones you need to modify:
-* **Zone**:
-    This is where your VM is hosted. Generally, the closer to you the better.
 * **Machine type**:
-    Here you can select your memory and number of CPUs. You can also select machines with GPUs but this is very expensive and is not available pn the free trial. Use custom machine with minimum amount of memory allowed to save money; even several clients can run with only 2GB of memory. 
-        Here I'd reccomend between 2vCPUs and 8vCPUs. 
-    * 2vCPUs - around $50 a month - can run 2 clients concurrently
-    * 4vCPUs - around $100 a month - can run 4 clients concurrently
-    * 8vCPUs - around $200 a month - can run around 8 clients concurrently
-    * Note that you get $300 free for the period of the free trial!
-    * Also note that you can get around a 70% reduction in cost if you use preemptibe instances (see below)!
+    Here you can select your memory and number of CPUs. Click "Customize," change the number of cores (CPUs) to 8 (the maximum), and the allotted memory to 7.2 GB (the minimum). 
+
+Note that you get $300 in credit free for the period of the free trial. With these settings, your virtual machine will cost about $150 per month, meaning the free trial will help you train Leela for about two whole months!
+
 * **Boot disk**:
     Select 'Ubuntu 16.04 LTS'
             
@@ -36,11 +33,8 @@ sed -i '0,/\*\//s//\*\/ #define FEATURE_USE_CPU_ONLY/' /lczero/leela-chess/src/c
 make -j -C /lczero/leela-chess/src/
 cp /lczero/leela-chess/src/lczero /lczero/lczero
 ```
-* **Preemptibility**:
-  Setting 'Preemptibility' as **On**, allows you to save a ton of money (or free trial credits). If you select this option, then you can run the client on an 8vCPUs for only $60 a month! The downside is that these instances expire after 24 hours, so if you want to keep the games coming in, you'll need to create another instance.
 
 And that's most of the hard work done. Now grab yourself a drink while the VM boots up and the startup script runs (which should take around 3-5 minutes).
-
 
 ## Starting Leela Chess Zero on your VM
 Once your instance has built itself, you can now SSH into the VM. To do this, click on the **'SSH'** button on the **'VM Instances'** page. This should open up a terminal window for you where you're able to communicate with your VM.
@@ -50,12 +44,27 @@ If you're logging into the instance for the first time then there is one thing y
 If you get the error: `lczero: no such file or directory`, then the script probably hasn't finished running. If this happens then just wait a couple of minutes and run the commands like you're logging in for the first time again.
 
 ## Running the clients persistently
-To start the client running persistently, run `nohup ./client_linux -user YOUR_USERNAME -password YOUR_PASSWORD &`. This will run the client in the background so you'll be able to close the terminal session and the client will continue to run. Each time you run this command a new clinet will start running and on your VM. Be careful to monitor the CPU usage on your VM so that you don't start too many clients!
+First, to check that everything is working, run `./client_linux'. You will be prompted to create a username and password. This username will allow you to track the number of games you've contributed on the main page.
+
+Wait a few seconds, and you'll see some startup text appear, and then after a few more seconds you'll see a line that begins "info depth..." and contains a list of chess moves. If you see this, then everyone is working properly. Success! 
+
+You'll now want to start the client persistently, so you can exit the SSH window and the the client will play training games without any input from you. To do this, first exit the current client by pressing control-C.
+
+To start the client running persistently, run `nohup ./client_linux &`. This will run the client in the background so you'll be able to close the terminal session and the client will continue to run. Each time you run this command a new client will start running and on your VM. With the above settings you will be able to run 7 clients simultaneously, so enter the command 6 more times.
+
  To see how many clients you have running you can use the command `jobs -l`. This should show you the clients along with their ID.
  To stop any of these clients use `kill JOB_ID` where JOB_ID is the 4-5 digit ID found when using `jobs -l`. (If you have reconnected after logging out use `ps ax | grep client_linux` instead.)
 
 ## Monitoring your VMs performance
-You can monitor your VMs by double clicking on your instance name on the **'VM instances'** page. This will direct you to the **'VM Settings'** page where you can see how much of your instances CPU is being used up (along with many other things).
+You can monitor your VMs by double clicking on your instance name on the **'VM instances'** page. This will direct you to the **'VM Settings'** page where you can see how much of your instances CPU is being used up (along with many other things). With 7 clients, you should be at about 90% CPU. 
+
+## Monitoring your contributed games
+
+After about 20-30 minutes, games from your clients will complete. After this happens, you'll be able to see the number of games you've contributed on the main page, lczero.org. To do this, navigate to the main page and ctrl-f for the username you entered earlier.
+
+That's it! You can close all the windows and go on with your life. You will continue contributing training games until your free trial runs out.
+
+Occasionally, bugs or client version updates will require the client to be restarted. You can check to see if this is needed by monitoring the main page. At the time of writing, the client is on version 6. If a new version is released, simply delete the current instance on Google Cloud and repeat the steps above. 
 
 ## Running on Microsoft Azure
 The scripts above can also be used with Azure, Microsoft's version of Google Cloud. Azure has [$200 in free trial credits](https://azure.microsoft.com/en-us/offers/ms-azr-0044p/) for new users, but be aware that they expire in 1 month. 
