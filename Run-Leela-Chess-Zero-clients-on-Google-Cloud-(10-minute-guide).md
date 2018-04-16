@@ -13,7 +13,7 @@ Once you've created an account, navigate to [Google Cloud Compute](https://conso
 Here you should have the option to create a VM instance. Click **Create**.
 On the **Create an instance** page you have many options. You can ignore most of these for now. Here are the ones you need to modify:
 * **Machine type**:
-    Here you can select your memory and number of CPUs. Click on the dropdown and select **n1-highcpu-8**. This will change the number of cores (CPUs) to 8 (the free trial maximum), and the allotted memory to 7.2 GB (the minimum). 
+    Here you can select your memory and number of CPUs. Click on the dropdown and select 8 vCPUs / 7.2GB memory / **n1-highcpu-8**. This will change the number of cores (CPUs) to 8 (the free trial maximum), and the allotted memory to 7.2 GB (the minimum). 
 
 Note that you get $300 in credit free for the period of the free trial. With these settings, your virtual machine will cost about $150 per month, meaning the free trial will help you train Leela for about two whole months!
 
