@@ -67,7 +67,7 @@ That's it! You can close all the windows and go on with your life. You will cont
 
 Occasionally, bugs or client version updates will require the client to be restarted. You can check to see if this is needed by monitoring the main page. At the time of writing, the client is on version 6. If a new version is released, simply delete the current instance on Google Cloud and repeat the steps above. 
 
-##Preemptible VM Instances (Advanced)
+## Preemptible VM Instances (Advanced)
 Advanced users who want to maximize their Google Cloud credits will want to consider using "preemptible" instances, which Google offers for an ~80% discount. The downside is that Google can turn off these instances when they please, and each instance will only run for a maximum 24 hours before being turned off. However, restarting the preemptible instance after a shutdown is a 1-click operation (or one command using Google Cloud Shell), and a cron job to automatically restart the Leela client on reboot should be simple to set up.
 
 ## Running on Microsoft Azure
