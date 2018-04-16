@@ -15,3 +15,6 @@ If everything has gone well, you should see similar output as shown in the image
 ![Example working client](https://i.imgur.com/pdSgckZ.png)
 
 Note: Google offers **unlimited access to the GPU**, but each session will **stop running after 12 hours of use and need to be restarted**. The animated spinning "stop" symbol will turn into a static red "play" symbol when the cell has stopped. You can restart with **Runtime** -> **Restart Runtime** followed by **Runtime** -> **Run All**. A simple macro would work to automate the restarting process. 
+
+## Troubleshooting
+ * If you get a "core dumped" error when running the client, this means there are no GPUs available on Google Colab. Try restarting the runtime and trying again, or try again another time.
