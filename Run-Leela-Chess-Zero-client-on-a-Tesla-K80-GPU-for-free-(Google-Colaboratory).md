@@ -6,7 +6,7 @@ This example shows how to run an **LCZero client on the K80 GPU to contribute tr
 
 * Signed in to your Google account, open [Google Colab](https://colab.research.google.com).
 * Click **New Notebook** -> **New Python 3 Notebook**. A blank notebook will open.
-* Download the following [notebook file](https://drive.google.com/file/d/1wDISC5MwpTVlq0HBOJblUgQuVqW0UrIc/view
+* Download the following [notebook file](https://drive.google.com/open?id=1nGIZyvmGdyOXGLnBGx0JqSSt6PsXeim1
 ) to your PC.
 * **File** -> **Upload Notebook** and select the downloaded notebook file.
 * When the uploaded notebook opens, click **Runtime** -> **Run All**, which will run each of the cells in order. This will take around 10 minutes to complete.
