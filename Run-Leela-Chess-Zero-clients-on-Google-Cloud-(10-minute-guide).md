@@ -5,7 +5,8 @@ If you've never had Google Cloud account before then this is something you can d
 Note, that if you're on the free trial you will **NOT** be charged if you run out of credits and forget to stop the trial (see 'Do I pay anything for the free trial?' [here](https://cloud.google.com/free/docs/frequently-asked-questions)).
 
 ## Creating your free Google Cloud Account
-Create a free account on [Google Cloud Platform](https://cloud.google.com/compute/)
+Create a free account on [Google Cloud Platform](https://cloud.google.com/compute/).
+
 Once you've created an account, navigate to [Google Cloud Compute](https://console.cloud.google.com/compute). In the interface, this is also listed as "Compute Engine."
 
 ## Create a VM
