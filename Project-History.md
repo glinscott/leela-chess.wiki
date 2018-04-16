@@ -1,4 +1,4 @@
-# Summary of major changes to the project.
+# Summary of major changes and milestones.
 
 2018-4-15,16, ID 125: First match on TCEC, a rapid match vs Scorpio: `+4 =3 -13` https://lichess.org/study/MFUV2n3I (games 5 & 6 are a highlight, as Leela won both sides of the opening)
 
