@@ -14,4 +14,4 @@ This example shows how to run an **LCZero client on the K80 GPU to contribute tr
 If everything has gone well, you should see similar output as shown in the image below. If you'd like to change your username/password, you can stop the last cell to stop the client, edit the command, and start it again. 
 ![Example working client](https://i.imgur.com/pdSgckZ.png)
 
-Note: Google offers **unlimited access to the GPU**, but each session will **stop running after 12 hours of use and need to be restarted**. As this takes just one click/keypress, a simple macro would work to automate the restarting process. 
+Note: Google offers **unlimited access to the GPU**, but each session will **stop running after 12 hours of use and need to be restarted**. The animated spinning "stop" symbol will turn into a static red "play" symbol when the cell has stopped. You can restart with **Runtime** -> **Restart Runtime** followed by **Runtime** -> **Run All**. A simple macro would work to automate the restarting process. 
