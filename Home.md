@@ -6,6 +6,7 @@ Welcome to the Leela Chess Zero wiki!
   * [See recent self-play training games](http://lczero.org) - Scroll to "Active Users", pick someone, then pick a game. These games are how Leela Chess Zero trains herself. They are played with extra randomness turned on so it can discover new good (and bad) moves. This means the quality of these games is lower than the match games.
   * [Running Leela Chess Zero in a Chess GUI](https://github.com/glinscott/leela-chess/wiki/Running-Leela-Chess-Zero-in-a-Chess-GUI)
   * [Running Leela Chess Zero clients on Google Cloud (10 minute guide)](https://github.com/glinscott/leela-chess/wiki/Run-Leela-Chess-Zero-clients-on-Google-Cloud-(10-minute-guide))
+  * [Running Leela Chess Zero client on a Tesla K80 GPU for free (Google Colaboratory)](https://github.com/glinscott/leela-chess/wiki/Run-Leela-Chess-Zero-client-on-a-Tesla-K80-GPU-for-free-(Google-Colaboratory))
   * [[FAQ]]
 
 * For developers
