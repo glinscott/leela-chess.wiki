@@ -2,6 +2,8 @@
 
 2018-4-15,16, ID 125: First match on TCEC, a rapid match vs Scorpio: `+4 =3 -13` https://lichess.org/study/MFUV2n3I (games 5 & 6 are a highlight, as Leela won both sides of the opening)
 
+2018-4-14, ID 125: An informal match on Lichess vs IM lovlas: `+9 =2 -0` https://lichess.org/study/kLXrkT4M
+
 2018-4-12, ID 123: Increase net size from 6x64 to 10x128, and architecture changes. Revert from -v1600 back to -v800.
 
 2018-4-7: Promotion gating changed from -50 to -150.
