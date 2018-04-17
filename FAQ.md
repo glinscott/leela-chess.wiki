@@ -38,7 +38,7 @@ Leela Chess Zero uses a winrate score in the range [0,1]. Winrate is actually an
 * Playouts: Number of playouts from this node down, excluding tree reuse
 * V: Average expected value of all searches for this move
 * N: Raw network's policy output (probability this is the best move)
-* PV: Principle Variation
+* PV: Principal Variation
 * Depth: An approximation `log(float(m_nodes)) / log(1.8)`
 * Nodes: Nodes with at least 1 visit (Note the actual tree m_nodes is one level deeper than you would expect, because m_nodes also includes children of nodes with only 1 visit.)
 * NPS: Nodes per second, including NNCache hits, but excluding nodes carried over from tree reuse.
@@ -49,7 +49,7 @@ Leela Chess Zero uses a winrate score in the range [0,1]. Winrate is actually an
 
 Example debug output
 ```
-              Move     Visits   Avg_Value    Policy     Principle Variation
+              Move     Visits   Avg_Value    Policy     Principal Variation
 info string    f3 ->      23   (V: 46.59%) (N:  0.63%) PV: f3 e5 c4 Nf6 Nc3 c6 d4 exd4
 info string    g4 ->      32   (V: 47.29%) (N:  0.74%) PV: g4 d5 h3 e5 d3 h5 g5 Nc6 Bg2 Be6
 info string   Na3 ->      51   (V: 49.10%) (N:  0.88%) PV: Na3 e5 e4 Nf6 Nc4 Nxe4 Nxe5 d6 Nef3
