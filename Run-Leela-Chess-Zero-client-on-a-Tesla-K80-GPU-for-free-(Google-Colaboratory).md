@@ -21,4 +21,5 @@ Note: Google offers **unlimited access to the GPU**, but each session will **sto
 A session will also stop if you close the browser tab running Colab (about ~1.5 hours after closing the tab). To ensure the client runs for the full 12 hours, please **keep the tab open**.
 
 ## Troubleshooting
+ * If the notebook appears to be stuck in "Initializing" and won't run, try **Runtime** -> **Restart Runtime**. After restart, you should see "Connected" with a green checkmark. 
  * If you get a "core dumped" error when running the client, this means there are no GPUs available on Google Colab. Try restarting the runtime and trying again, or try again another time.
