@@ -56,8 +56,9 @@ library so you may have it already.
 * Import missing gtest folder  
 `git submodule update --init --recursive`
 * Install dependencies  
-`sudo apt install cmake libboost-all-dev libopenblas-dev opencl-headers ocl-icd-libopencl1 ocl-icd-opencl-dev zlib1g-dev`
-* Check OpenCL compatibility  
+`sudo apt install cmake libboost-all-dev libopenblas-dev opencl-headers zlib1g-dev`  
+For GPU support: `sudo apt install ocl-icd-libopencl1 ocl-icd-opencl-dev`
+* Check OpenCL compatibility (only required for GPU support)  
 `sudo apt install clinfo && clinfo`
 * Build and make  
 `mkdir build && cd build`  
