@@ -2,6 +2,8 @@
 
 2018-04-17, ID 125: Leela 125 vs Fruit 2.1 on TCEC, 6 15+10 games. `+2 =1 -2` https://lichess.org/study/CmnpSyrx
 
+2018-04-17, ID 125: Leela 125 vs Stockfish 1.0 on TCEC, 20 15+10 games. `+7 =3 -10` https://lichess.org/study/6cDZXrjY
+
 2018-04-17, ID 125: An informal bullet match against IM lovlas `+17 =0 -0` https://lichess.org/study/YlP9Chea
 
 2018-4-15,16, ID 125: First match on TCEC, a rapid match vs Scorpio 2.79: `+4 =3 -13` https://lichess.org/study/MFUV2n3I (games 5 & 6 are a highlight, as Leela won both sides of the opening)
