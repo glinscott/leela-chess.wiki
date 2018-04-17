@@ -1,6 +1,6 @@
 [Google Colaboratory](https://colab.research.google.com) (Colab) is a free tool for machine learning education and research. It's a cloud Python notebook environment on a personal virtual machine with access to an NVIDIA Tesla K80 GPU. Using Colab requires **no installation and runs in your browser**.
 
-This example shows how to run an **LCZero client on the K80 GPU to contribute training games**. At ~1000 nps, a single K80 client is faster than a fast 16-core CPU server on Google Cloud (50-60 nps/core). 
+This example shows how to run an **LCZero client on the K80 GPU to contribute training games**. At ~1000 nps, a single Colab client is faster than a speedy 16-CPU server on Google Cloud (50 nps/core). You can expect to contribute 1,000-1,500 games/day.
 
 Note: Google offers **free and unlimited access to the GPU**, but each session will **stop running after 12 hours of use and need to be restarted**. You must also keep the browser tab open. More details are below.
 
