@@ -23,8 +23,14 @@ Note: Google offers **unlimited access to the GPU**, but each session will **sto
 A session will also stop if you close the browser tab running Colab (about ~1.5 hours after closing the tab). To ensure the client runs for the full 12 hours, please **keep the tab open**.
 
 ## Troubleshooting
- * If the notebook appears to be stuck in "Initializing" and won't run, try **Runtime** -> **Restart Runtime**. After restart, you should see "Connected" with a green checkmark. If this doesn't work, you can kill the entire VM with `!kill -9 -1`, after which it might take 5 minutes to restart.
- * If you get a **"core dumped" error** when running the client, this means there are no GPUs available on Google Colab. Try restarting the runtime and trying again, or try again another time.
+ * If you get a **"signal: aborted (core dumped)" error** when running the client or **"failed to assign a backend"** popup (examples below), there are no GPUs available on Google Colab. Try **Runtime** -> **Restart Runtime** and running again, or **kill the entire VM** with `!kill -9 -1` and try again (VM may take 5 minutes to restart after being killed). 
+```
+cl::Error
+what():  clGetPlatformIDs
+2018/04/18 14:52:31 signal: aborted (core dumped)
+```
+![No GPUs](https://i.imgur.com/UI63IrA.png)
+ * If the notebook appears to be stuck in "Initializing" and won't run, try restarting as above. After restart, you should see "Connected" with a green checkmark.
 
 ## Other Platforms
  * Other paid platforms offer a similar service as Google Colab (Jupyter notebook Python environment for machine learning). For example, [FloydHub](https://www.floydhub.com/) offers a free 2-hour Tesla K80 GPU trial, and a [working Jupyter notebook is available here](https://drive.google.com/open?id=1c0rxfB5r-5-JhfNAjJfvjDFBSVYIFOq7) (developed by @scs-ben).
