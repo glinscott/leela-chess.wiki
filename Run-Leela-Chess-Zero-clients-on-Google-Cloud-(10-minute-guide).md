@@ -25,7 +25,7 @@ Now click on the **'Management, disks, networking, SSH keys'** drop-down.
 ```
 #! /bin/bash
 mkdir /lczero
-wget https://github.com/glinscott/leela-chess/releases/download/v0.6/client_linux -P /lczero/
+wget https://github.com/glinscott/leela-chess/releases/download/v0.7/client_linux -P /lczero/
 chmod +x /lczero/client_linux
 git clone https://github.com/glinscott/leela-chess.git /lczero/leela-chess
 apt-get -qq update
