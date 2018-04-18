@@ -25,7 +25,8 @@ Now click on the **'Management, disks, networking, SSH keys'** drop-down.
 ```
 #! /bin/bash
 mkdir /lczero
-wget https://github.com/glinscott/leela-chess/releases/download/v0.7/client_linux -P /lczero/
+rm -rf /lczero/*
+curl -s -L https://github.com/glinscott/leela-chess/releases/latest | egrep -o '/glinscott/leela-chess/releases/download/[v][0-9.]*/client_linux' | head -n 1 | wget --base=http://github.com/ -i - -O /lczero/client_linux
 chmod +x /lczero/client_linux
 git clone https://github.com/glinscott/leela-chess.git /lczero/leela-chess
 apt-get -qq update
@@ -68,21 +69,12 @@ That's it! You can close all the windows and go on with your life. You will cont
 Occasionally, bugs or client version updates will require the client to be restarted. You can check to see if this is needed by monitoring the main page. At the time of writing, the client is on version 6. If a new version is released, simply delete the current instance on Google Cloud and repeat the steps above. 
 
 ## Preemptible VM Instances
-Users who want to maximize their Google Cloud credits should use "preemptible" instances, which Google offers at an **~80% discount**. The downside is that Google can turn off these instances when they please, and each instance will only run for a maximum 24 hours before being turned off. However, restarting the preemptible instance after a shutdown is a 1-click operation from the Google management page (or one command using Google Cloud Shell) -- the disk and instance do not get deleted, just turned off.
+Users who want to maximize their Google Cloud credits should use "preemptible" instances, which Google offers at an **~80% discount**. The downside is that Google can turn off these instances when they please, and each instance will only run for a maximum 24 hours before being turned off. 
 
-The following startup script is ideal for preemptible instances; it will **automatically update to the latest release and start 8 LCZero clients on starting the VM**, saving you the trouble of having to SSH in.
+However, restarting the preemptible instance after a shutdown is a 1-click operation from the Google management page (or one command using Google Cloud Shell) -- the disk and instance do not get deleted, just turned off.
+
+Add the following two lines to the above startup script for your preemptible instance. This will **automatically start 8 LCZero clients on starting the VM**, so you do not need to SSH. Restarting the VM will also upgrade you to the latest LCZero version. 
 ```
-#! /bin/bash
-mkdir /lczero
-rm -rf /lczero/*
-curl -s -L https://github.com/glinscott/leela-chess/releases/latest | egrep -o '/glinscott/leela-chess/releases/download/[v]?[0-9.]*/client_linux' | head -n 1 | wget --base=http://github.com/ -i - -O /lczero/client_linux
-chmod +x /lczero/client_linux
-git clone https://github.com/glinscott/leela-chess.git /lczero/leela-chess
-apt-get -qq update
-apt-get install -y cmake g++ libboost-all-dev libopenblas-dev opencl-headers ocl-icd-libopencl1 ocl-icd-opencl-dev zlib1g-dev
-sed -i '0,/\*\//s//\*\/ #define FEATURE_USE_CPU_ONLY/' /lczero/leela-chess/src/config.h
-make -j -C /lczero/leela-chess/src/
-cp /lczero/leela-chess/src/lczero /lczero/lczero
 cd /lczero
 for i in {1..8}; do screen -dm ./client_linux -user XXX -password XXX; done
 ```
