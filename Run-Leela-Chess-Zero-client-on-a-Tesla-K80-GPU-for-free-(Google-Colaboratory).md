@@ -23,7 +23,7 @@ Note: Google offers **unlimited access to the GPU**, but each session will **sto
 A session will also stop if you close the browser tab running Colab (about ~1.5 hours after closing the tab). To ensure the client runs for the full 12 hours, please **keep the tab open**.
 
 ## Troubleshooting
- * If you get a **"signal: aborted (core dumped)" error** when running the client or **"failed to assign a backend"** popup (examples below), there are no GPUs available on Google Colab. Try **Runtime** -> **Restart Runtime** and running again, or **kill the entire VM** with `!kill -9 -1` and try again (VM may take 5 minutes to restart after being killed). 
+ * If you get a **"signal: aborted (core dumped)" error** when running the client or **"failed to assign a backend"** popup (examples below), there are no GPUs available on Google Colab. Try **Runtime** -> **Restart Runtime** and running again, or **kill the entire VM** with `!kill -9 -1` and try again (VM may take 5 minutes to restart after being killed). **As Google Colab has a limited number of free GPUs, you may just have to try again another time.**
 ```
 cl::Error
 what():  clGetPlatformIDs
