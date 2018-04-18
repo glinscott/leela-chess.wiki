@@ -7,6 +7,7 @@ Welcome to the Leela Chess Zero wiki!
   * [Running Leela Chess Zero in a Chess GUI](https://github.com/glinscott/leela-chess/wiki/Running-Leela-Chess-Zero-in-a-Chess-GUI)
   * [Running Leela Chess Zero clients on Google Cloud (10 minute guide)](https://github.com/glinscott/leela-chess/wiki/Run-Leela-Chess-Zero-clients-on-Google-Cloud-(10-minute-guide))
   * [Running Leela Chess Zero client on a Tesla K80 GPU for free (Google Colaboratory)](https://github.com/glinscott/leela-chess/wiki/Run-Leela-Chess-Zero-client-on-a-Tesla-K80-GPU-for-free-(Google-Colaboratory))
+  * [Script for testing new networks against old ones](https://github.com/glinscott/leela-chess/wiki/Script-for-testing-new-nets-versus-old-nets-on-Google-Colab)
   * [[FAQ]]
 
 * For developers
