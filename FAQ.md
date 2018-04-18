@@ -42,7 +42,7 @@ Leela Chess Zero uses a winrate score in the range [0,1]. Winrate is actually an
 * Depth: An approximation `log(float(m_nodes)) / log(1.8)`
 * Nodes: Nodes with at least 1 visit (Note the actual tree m_nodes is one level deeper than you would expect, because m_nodes also includes children of nodes with only 1 visit.)
 * NPS: Nodes per second, including NNCache hits, but excluding nodes carried over from tree reuse.
-* Score cp: `162 * tan(3.14 * (expected_score - 0.5))` where expected_score is the average expected value of all searches from the root.
+* Score cp: `cp = 290.680623072 * tan(3.096181612 * (expected_score - 0.5))` where expected_score is the average expected value of all searches from the root.
 * Time: Thinking time in milliseconds
 * Bestmove: Picks the move with the most visits. `randomize` or `tempdecay` options allow picking lower moves for variety.
 
