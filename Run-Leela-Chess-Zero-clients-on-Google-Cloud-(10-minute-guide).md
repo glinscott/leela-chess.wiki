@@ -67,8 +67,25 @@ That's it! You can close all the windows and go on with your life. You will cont
 
 Occasionally, bugs or client version updates will require the client to be restarted. You can check to see if this is needed by monitoring the main page. At the time of writing, the client is on version 6. If a new version is released, simply delete the current instance on Google Cloud and repeat the steps above. 
 
-## Preemptible VM Instances (Advanced)
-Advanced users who want to maximize their Google Cloud credits will want to consider using "preemptible" instances, which Google offers for an ~80% discount. The downside is that Google can turn off these instances when they please, and each instance will only run for a maximum 24 hours before being turned off. However, restarting the preemptible instance after a shutdown is a 1-click operation (or one command using Google Cloud Shell), and a cron job to automatically restart the Leela client on reboot should be simple to set up.
+## Preemptible VM Instances
+Users who want to maximize their Google Cloud credits should use "preemptible" instances, which Google offers at an **~80% discount**. The downside is that Google can turn off these instances when they please, and each instance will only run for a maximum 24 hours before being turned off. However, restarting the preemptible instance after a shutdown is a 1-click operation from the Google management page (or one command using Google Cloud Shell) -- the disk and instance do not get deleted, just turned off.
+
+The following startup script is ideal for preemptible instances; it will **automatically update to the latest release and start 8 LCZero clients on starting the VM**, saving you the trouble of having to SSH in.
+```
+#! /bin/bash
+mkdir /lczero
+rm -rf /lczero/*
+curl -s -L https://github.com/glinscott/leela-chess/releases/latest | egrep -o '/glinscott/leela-chess/releases/download/[v]?[0-9.]*/client_linux' | head -n 1 | wget --base=http://github.com/ -i - -O /lczero/client_linux
+chmod +x /lczero/client_linux
+git clone https://github.com/glinscott/leela-chess.git /lczero/leela-chess
+apt-get -qq update
+apt-get install -y cmake g++ libboost-all-dev libopenblas-dev opencl-headers ocl-icd-libopencl1 ocl-icd-opencl-dev zlib1g-dev
+sed -i '0,/\*\//s//\*\/ #define FEATURE_USE_CPU_ONLY/' /lczero/leela-chess/src/config.h
+make -j -C /lczero/leela-chess/src/
+cp /lczero/leela-chess/src/lczero /lczero/lczero
+cd /lczero
+for i in {1..8}; do screen -dm ./client_linux -user XXX -password XXX; done
+```
 
 ## Running on Microsoft Azure
 The scripts above can also be used with Azure, Microsoft's version of Google Cloud. Azure has [$200 in free trial credits](https://azure.microsoft.com/en-us/offers/ms-azr-0044p/) for new users, but be aware that they expire in 1 month. 
