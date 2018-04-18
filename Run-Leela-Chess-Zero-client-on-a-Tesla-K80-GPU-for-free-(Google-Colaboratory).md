@@ -25,3 +25,6 @@ A session will also stop if you close the browser tab running Colab (about ~1.5 
 ## Troubleshooting
  * If the notebook appears to be stuck in "Initializing" and won't run, try **Runtime** -> **Restart Runtime**. After restart, you should see "Connected" with a green checkmark. If this doesn't work, you can kill the entire VM with `!kill -9 -1`, after which it might take 5 minutes to restart.
  * If you get a **"core dumped" error** when running the client, this means there are no GPUs available on Google Colab. Try restarting the runtime and trying again, or try again another time.
+
+## Other Platforms
+ * Other paid platforms offer a similar service as Google Colab (Jupyter notebook Python environment for machine learning). For example, [FloydHub](https://www.floydhub.com/) offers a free 2-hour Tesla K80 GPU trial, and a [working Jupyter notebook is available here](https://drive.google.com/open?id=1c0rxfB5r-5-JhfNAjJfvjDFBSVYIFOq7) (developed by @scs-ben).
