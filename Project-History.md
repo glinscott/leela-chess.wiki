@@ -1,6 +1,6 @@
 # Summary of major changes and milestones.
 
-2018-04-18: v0.7 will be released soon to fix a bug in the code for black pawn promotions. See [PR#351](https://github.com/glinscott/leela-chess/pull/351).
+2018-04-18: v0.7 fixed a bug in the code for black pawn promotions. See [PR#351](https://github.com/glinscott/leela-chess/pull/351).
 
 2018-04-17, ID 125: Leela 125 vs Fruit 2.1 on TCEC, 6 15+10 games. `+4 =1 -1` https://lichess.org/study/CmnpSyrx
 
