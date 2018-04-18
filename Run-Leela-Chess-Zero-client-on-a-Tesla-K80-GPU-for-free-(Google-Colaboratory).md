@@ -2,7 +2,9 @@
 
 This example shows how to run an **LCZero client on the K80 GPU to contribute training games**. You can expect to contribute 1,000-1,500 games/day. At ~1000 nps, a single Colab client is faster than a speedy 16-CPU server (50 nps/core on Google Cloud). 
 
-Note: Google offers **free and unlimited access to the GPU**, but each session will **stop running after 12 hours of use and need to be restarted**. You must also keep the browser tab open. More details are below.
+Google offers **free and unlimited access to the GPU**, but each session will **stop running after 12 hours of use and need to be restarted**. You must also keep the browser tab open. More details are below.
+
+**Do not use multiple accounts for training.** Google has notified us they will block users for this.
 
 ## Running the GPU client
 
