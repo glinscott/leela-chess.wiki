@@ -1,1 +1,1 @@
-Free Leela Now!
+[Free Leela Now!](https://discordapp.com/invite/pKujYxD)
