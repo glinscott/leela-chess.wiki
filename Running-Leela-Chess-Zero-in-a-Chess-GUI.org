@@ -9,9 +9,9 @@ Currently, the engine supports the following command line parameters:
 |-p [ --playouts ] arg|Weaken engine by limiting the number of playouts. Requires --noponder.|
 |-v [ --visits ] arg|Weaken engine by limiting the number of visits.|
 |-r [ --resignpct ] arg|Resign when winrate is less than x%, default = 10. (currently not supported)|
-|-n [ --noise ]|Apply dirichlet noise to root.|
-|-m [--randomize]|Randomize move selection at root.|
-|-d [--tempdecay] arg|Use decay schedule for move selection temperature.|
+|-n [ --noise ]|Before a playout, add Dirichlet noise to the root node's move probabilities.|
+|-m [--randomize]|During final move selection, select the move in proportion to estimated values (rather than 'best').|
+|-d [--tempdecay] arg|During final move selection, adjust move probabilities to the power of  1/temperature. Temp goes as ~ 1/(1+log(1+plies*decay/50)). Examples: -d 0 (temp=1) is equivalent to --randomize; -d 1 gives a move-50-temp of ~0.47; -d 10000 gives a move-50-temp of ~0.12.|
 |-s [ --seed ] arg|Random number generation seed.|
 |-w [ --weights ] arg|File with network weights.|
 |-l [ --logfile ] arg|File to log input/output to.|
