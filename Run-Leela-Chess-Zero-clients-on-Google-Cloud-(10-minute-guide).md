@@ -46,7 +46,7 @@ If you're logging into the instance for the first time then there is one thing y
 If you get the error: `lczero: no such file or directory`, then the script probably hasn't finished running. If this happens then just wait a couple of minutes and run the commands like you're logging in for the first time again.
 
 ## Running the clients persistently
-First, to check that everything is working, run `./client_linux'. You will be prompted to create a username and password. This username will allow you to track the number of games you've contributed on the main page.
+First, to check that everything is working, run `./client_linux`. You will be prompted to create a username and password. This username will allow you to track the number of games you've contributed on the main page.
 
 Wait a few seconds, and you'll see some startup text appear, and then after a few more seconds you'll see a line that begins "info depth..." and contains a list of chess moves. If you see this, then everyone is working properly. Success! 
 
