@@ -6,6 +6,8 @@ See [[Getting Started]] and follow the instructions for running self-play traini
 ## How do I just run the engine?
 See [[Getting Started]] and follow the instructions for running the engine. See also [[Running Leela Chess Zero in a Chess GUI]] for instruction on various popular GUIs.
 
+***
+
 # Current strength of Leela Chess Zero
 
 ## The [Elo chart](http://lczero.org) seems inflated.
@@ -27,6 +29,7 @@ Some people stream test matches against other engines frequently, notable stream
 * [y_Sensei](https://www.twitch.tv/y_sensei)
 * [Edosan](https://www.twitch.tv/edosani)
 
+***
 
 # Leela Chess Zero output terms
 
@@ -78,3 +81,16 @@ Final move information
 info depth 22 nodes 17749 nps 4205 score cp -15 time 4220 pv e6 d4 d5 e5 c5 c3 Qa5 dxc5 Qc7 Nf3 Bxc5 b4 Bb6 a4 a6 a5 Ba7
 bestmove e7e6
 ```
+
+***
+
+# Details of the program algorithms
+
+## What kind of search does Lc0 use?
+
+We use the same search specified by the AGZ paper, PUCT (Predictor + Upper Confidence Bound tree search). Many people call this [MCTS](https://hal.archives-ouvertes.fr/hal-00747575v4/document) (Monte-Carlo Tree Search), because it is very similar to the search algorithm the Go programs started using in 2006. But the PUCT used in AGZ and Lc0 does not do game rollouts (sampling playouts to a terminal game state).
+
+## What about using a different search algorithm?
+
+There is an active discussion in the LZGo github in [#860](https://github.com/gcp/leela-zero/issues/860). So far nothing has been proven better than PUCT.
+
