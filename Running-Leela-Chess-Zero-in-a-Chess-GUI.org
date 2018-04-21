@@ -16,7 +16,7 @@ Currently, the engine supports the following command line parameters:
 |-w [ --weights ] arg|File with network weights.|
 |-l [ --logfile ] arg|File to log input/output to.|
 |-q [ --quiet ]|Disable all diagnostic output.|
-|--noponder|Disable thinking on opponent's time. (currently not supported)|
+|--noponder|Disable thinking on opponent's time. (ponder is currently not supported)|
 |--uci|Don't initialize the engine until "isready" command is sent. Use this if your GUI is freezing on startup.|
 |--start arg|Start command {train, bench}.|
 |--supervise arg|Dump supervised learning data from the pgn.|
@@ -39,7 +39,7 @@ To run the engine in a Windows-based Chess GUI, the following files are required
 
 **This file might already exist on your machine (for example in %WINDIR%\SysWOW64), it's being included in the package just in case it does not.
 
-Note: All file paths fed to the engine (for example with the -w option) require a slash (/) as file path separator, not a backslash (\). If a file path contains spaces, you have to quote it.
+Note: If a file path that's being fed to the engine contains spaces, you have to quote it.
 Example:
 #+BEGIN_EXAMPLE
 "C:/Program Files (x86)/Chess/Engines/LCZero/networks/id132"
