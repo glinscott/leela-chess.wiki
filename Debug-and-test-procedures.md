@@ -6,6 +6,8 @@
  -each proto=uci
 ```
 
+***
+
 ## Analysis of positions
 (I think with some upcoming patches we can do this in GUIs together with `-l lzcdebug.log`).
 
@@ -20,9 +22,18 @@ go
 quit
 ```
 
+***
+
 Generate logfiles for different gen nets:
 ```
 rm gen006_de1d.log; cat missmate.cmd | ./lczero -w ~/lcnetworks/gen006_de1d -t1 -s1 -p800 --noponder &>> gen006_de1d.log
 rm gen009_b91f.log; cat missmate.cmd | ./lczero -w ~/lcnetworks/gen009_b91f -t1 -s1 -p800 --noponder &>> gen009_b91f.log
 rm gen011_6d2e.log; cat missmate.cmd | ./lczero -w ~/lcnetworks/gen011_6d2e -t1 -s1 -p800 --noponder &>> gen011_6d2e.log
 ```
+
+***
+
+## Test FENs
+* [g1=Q](https://docs.google.com/spreadsheets/d/1FG4EHjhtRK6itsOpPktW0ad9-_Ib8q04rcwqBf3ZcsY/edit#gid=0) * `8/R7/8/5b2/5k2/K7/6p1/8 b - - 0 1`
+* [Rook exchange + Q](https://docs.google.com/spreadsheets/d/1884-iHTzR73AgFm19YYymg2yKnwhtHdaGyHLVnffLag/edit#gid=0) `6R1/1p1r1p1p/3n1k2/3R4/p2N2p1/4P3/r4PK1/8 b - - 0 42`
+* Rook sac + fork from TCEC: `8/p7/3N2R1/P7/5K1k/1r3B2/1Pr4p/8 b - -`
