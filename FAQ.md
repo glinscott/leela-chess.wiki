@@ -31,9 +31,9 @@ Some people stream test matches against other engines frequently, notable stream
 
 ***
 
-# Leela Chess Zero methods and output terms
+# Leela Chess Zero methods and input/output terms
 
-## Chess engine basics
+## Basics
 
 Like all other Chess (or Go) engines, Leela maintains a tree of potential future moves and game states. Each potential game state is called a *node* in the tree, and each node has a list of child nodes corresponding to the potential moves for that board position. Nodes are first created with an estimated win value for that position, as well as a list of potential continuing moves to consider (called the *policy* for that position). Traditional chess engines have a very finely crafted-by-humans win valuation and policy generation system; unlike traditional engines, Leela uses its neural network trained without human knowledge for both win valuation and policy generation. Then, by some means or another, the engines expand the tree to get a better understanding of the root node, the current on-the-board position.
 
@@ -46,15 +46,15 @@ More technically, we use the same search specified by the AGZ paper, [PUCT](http
 ## What are the meaning of the terms used in debug output?
 * *Visits*: Total number of playouts that have traversed this node; in particular, since one playout = one new node, this is equivalent to the total size of the tree below this node
 * *Playouts*: In the debug output and engine options, "playouts" means the number of playouts that *started* from this node, which excludes playouts that started from higher nodes (previous moves) that happened to traverse this node. This meaning is an unfortunate overload of the word "playout", but is already thoroughly embedded into the codebase and documentation. (Another way to think about it: "visits" includes the nodes reused from prior moves, while "playouts" only counts the nodes *added* during the current move)
-* V: Average expected value of all searches for this move (*not* to be confused with the neural network's original estimate of the value of this move)
-* N: Neural network's original, raw policy output (probability this is the best move)
-* PV: Principal Variation
-* Depth: An approximation `log(float(m_nodes)) / log(1.8)` (improvements TBD)
-* Nodes: Nodes with at least 1 visit (Note the actual tree m_nodes is one level deeper than you would expect, because m_nodes also includes children of nodes with only 1 visit.)
-* NPS: Nodes per second, including NNCache hits, but excluding nodes carried over from tree reuse. In other words, total playouts *generated* during this move divided by time
-* Score cp: formulaically converted from the average expected win value of all searches from the root (see below).
-* Time: Thinking time in milliseconds
-* Bestmove: Picks the move with the most visits. `randomize` or `tempdecay` options allow picking lower moves for variety.
+* *V*: Average expected value of all searches for this move (*not* to be confused with the neural network's original estimate of the value of this move)
+* *N*: Neural network's original, raw policy output (probability this is the best move)
+* *PV*: Principal Variation
+* *Depth*: An approximation `log(float(m_nodes)) / log(1.8)` (improvements TBD)
+* *Nodes*: Nodes with at least 1 visit (Note the actual tree m_nodes is one level deeper than you would expect, because m_nodes also includes children of nodes with only 1 visit.)
+* *NPS*: Nodes per second, including NNCache hits, but excluding nodes carried over from tree reuse. In other words, total playouts *generated* during this move divided by time
+* *Score cp*: formulaically converted from the average expected win value of all searches from the root (see below).
+* *Time*: Thinking time in milliseconds
+* *Bestmove*: Picks the move with the most visits. `randomize` or `tempdecay` options allow picking lower moves for variety.
 
 
 Example debug output
