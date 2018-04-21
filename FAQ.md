@@ -31,21 +31,28 @@ Some people stream test matches against other engines frequently, notable stream
 
 ***
 
-# Leela Chess Zero output terms
+# Leela Chess Zero methods and output terms
 
-## How does Leela Chess Zero calculate the cp eval?
-Leela Chess Zero uses a winrate score in the range [0,1]. Winrate is actually an expected score, including draws. This expected score is converted to a traditional centi-pawn (cp) eval. Release v0.7 uses the formula: [`cp = 290.680623072 * tan(3.096181612 * (expected_score - 0.5))`](https://github.com/glinscott/leela-chess/blob/master/src/UCTSearch.cpp#L198). Future releases will tune this formula to match traditional cp evals.
+## Chess engine basics
+
+Like all other Chess (or Go) engines, Leela maintains a tree of potential future moves and game states. Each potential game state is called a *node* in the tree, and each node has a list of child nodes corresponding to the potential moves for that board position. Nodes are first created with an estimated win value for that position, as well as a list of potential continuing moves to consider (called the *policy* for that position). Traditional chess engines have a very finely crafted-by-humans win valuation and policy generation system; unlike traditional engines, Leela uses its neural network trained without human knowledge for both win valuation and policy generation. Then, by some means or another, the engines expand the tree to get a better understanding of the root node, the current on-the-board position.
+
+## Leela's search methods
+
+In the particular tree search algorithm used by Leela (see below), we add new nodes, and gain better understanding of existing nodes, by doing what's called a *playout*: start from the root node (the current, actually-on-the-board position), pick a potential move/child node (according to the existing moves policy for the node), move to that child and repeat all the way down the tree until you reach a board state that hasn't been examined yet; then you *expand* that new node by using the neural network to create a first estimate of its win value (and policy of potential continuing moves), and use that new information to update the root node all the way back at the top of the tree. So, for Leela, one *playout* adds exactly one new node to the tree, and all nodes already in the tree were first created by some previous specific playout. One playout, one new node. When a move is actually played on the board, the child nodes corresponding to alternative moves are erased from the tree, and the child node of the move played becomes the new root node.
+
+More technically, we use the same search specified by the AGZ paper, [PUCT](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.172.9450&rep=rep1&type=pdf) (Predictor + Upper Confidence Bound tree search). Many people call this [MCTS](https://hal.archives-ouvertes.fr/hal-00747575v4/document) (Monte-Carlo Tree Search), because it is very similar to the search algorithm the Go programs started using in 2006. But the PUCT used in AGZ and Lc0 does not do game rollouts (sampling playouts to a terminal game state). Other search algorithms are under consideration on the Githubs of both Leela Go ([#860](https://github.com/gcp/leela-zero/issues/860)) and Leela Chess, but no real consensus as yet that something else is demonstrably better than PUCT. This is something of an active research topic in the overlap of the AI+Game Theory fields. 
 
 ## What are the meaning of the terms used in debug output?
-* Visits: Number of playouts from this node down, including tree reuse
-* Playouts: Number of playouts from this node down, excluding tree reuse
-* V: Average expected value of all searches for this move
-* N: Raw network's policy output (probability this is the best move)
+* *Visits*: Total number of playouts that have traversed this node; in particular, since one playout = one new node, this is equivalent to the total size of the tree below this node
+* *Playouts*: In the debug output and engine options, "playouts" means the number of playouts that *started* from this node, which excludes playouts that started from higher nodes (previous moves) that happened to traverse this node. This meaning is an unfortunate overload of the word "playout", but is already thoroughly embedded into the codebase and documentation. (Another way to think about it: "visits" includes the nodes reused from prior moves, while "playouts" only counts the nodes *added* during the current move)
+* V: Average expected value of all searches for this move (*not* to be confused with the neural network's original estimate of the value of this move)
+* N: Neural network's original, raw policy output (probability this is the best move)
 * PV: Principal Variation
-* Depth: An approximation `log(float(m_nodes)) / log(1.8)`
+* Depth: An approximation `log(float(m_nodes)) / log(1.8)` (improvements TBD)
 * Nodes: Nodes with at least 1 visit (Note the actual tree m_nodes is one level deeper than you would expect, because m_nodes also includes children of nodes with only 1 visit.)
-* NPS: Nodes per second, including NNCache hits, but excluding nodes carried over from tree reuse.
-* Score cp: `cp = 290.680623072 * tan(3.096181612 * (expected_score - 0.5))` where expected_score is the average expected value of all searches from the root.
+* NPS: Nodes per second, including NNCache hits, but excluding nodes carried over from tree reuse. In other words, total playouts *generated* during this move divided by time
+* Score cp: formulaically converted from the average expected win value of all searches from the root (see below).
 * Time: Thinking time in milliseconds
 * Bestmove: Picks the move with the most visits. `randomize` or `tempdecay` options allow picking lower moves for variety.
 
@@ -82,15 +89,8 @@ info depth 22 nodes 17749 nps 4205 score cp -15 time 4220 pv e6 d4 d5 e5 c5 c3 Q
 bestmove e7e6
 ```
 
+
+## How does Leela Chess Zero calculate the cp eval?
+Leela Chess Zero uses a winrate score in the range [0,1]. Winrate is actually an expected score, including draws. This expected score is converted to a traditional centi-pawn (cp) eval. Release v0.7 uses the formula: [`cp = 290.680623072 * tan(3.096181612 * (expected_score - 0.5))`](https://github.com/glinscott/leela-chess/blob/master/src/UCTSearch.cpp#L198). Future releases will tune this formula to match traditional cp evals.
+
 ***
-
-# Details of the program algorithms
-
-## What kind of search does Lc0 use?
-
-We use the same search specified by the AGZ paper, [PUCT](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.172.9450&rep=rep1&type=pdf) (Predictor + Upper Confidence Bound tree search). Many people call this [MCTS](https://hal.archives-ouvertes.fr/hal-00747575v4/document) (Monte-Carlo Tree Search), because it is very similar to the search algorithm the Go programs started using in 2006. But the PUCT used in AGZ and Lc0 does not do game rollouts (sampling playouts to a terminal game state).
-
-## What about using a different search algorithm?
-
-There is an active discussion in the LZGo github in [#860](https://github.com/gcp/leela-zero/issues/860). So far nothing has been proven better than PUCT.
-
