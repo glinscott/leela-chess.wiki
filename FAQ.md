@@ -44,7 +44,7 @@ In the particular tree search algorithm used by Leela (see below), we add new no
 
 More technically, we use the same search specified by the AGZ paper, [PUCT](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.172.9450&rep=rep1&type=pdf) (Predictor + Upper Confidence Bound tree search). Many people call this [MCTS](https://hal.archives-ouvertes.fr/hal-00747575v4/document) (Monte-Carlo Tree Search), because it is very similar to the search algorithm the Go programs started using in 2006. But the PUCT used in AGZ and Lc0 does not do game rollouts (sampling playouts to a terminal game state). Other search algorithms are under consideration on the Githubs of both Leela Go ([#860](https://github.com/gcp/leela-zero/issues/860)) and Leela Chess, but no real consensus as yet that something else is demonstrably better than PUCT. This is something of an active research topic in the overlap of the AI+Game Theory fields.
 
-\* *(Technical exception: a terminal node (checkmate or various draws) can't be expanded, so when a playout hits a terminal node, the tree is not expanded, however "playouts" and "visits" are incremented as if the tree had expanded anyways.)*
+\* *(Technical exception: a terminal node (checkmate or various draws) can't be expanded, so when a playout hits a terminal node, the tree doesn't grow, however "playouts" and "visits" are incremented as if the tree had grown anyways.)*
 
 ## What are the meaning of the terms used in debug output?
 * *Visits*: Total number of playouts that have traversed this node; in particular, since one playout = one new node, this is equivalent to the total size of the tree below this node
