@@ -23,11 +23,12 @@ Many people are keeping their own rating lists, here are some examples:
 * [LCZ vs SF Time Handicap](https://docs.google.com/spreadsheets/d/1zcXqNzLNBT8RjTHO_AppL6WN0j8TGmOIh6osLPmaB6E)
 
 ## Can I watch Leela Chess Zero play somewhere?
-Some people stream test matches against other engines frequently, notable streams include:
+Some people stream test matches against other engines or itself frequently, notable streams include:
 * [CMCanavessi](https://twitch.tv/ccls)
 * [jjosh](https://www.twitch.tv/jjoshua2)
 * [y_Sensei](https://www.twitch.tv/y_sensei)
 * [Edosan](https://www.twitch.tv/edosani)
+* [Dubslow](https://twitch.tv/dubslow)
 
 ***
 
