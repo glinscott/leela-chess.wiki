@@ -136,6 +136,15 @@ Note: All file paths configured in Scid vs. PC require a slash (/) as file path 
 In order to run Leela Chess Zero in Lucas Chess, create a 'LCZero' subdirectory in Lucas Chess's 'Engines\Windows' folder, and copy the aforementioned required files to that folder.
 Alternatively, you can copy the Leela Chess Zero training instance folder to the 'Engines\Windows' folder, since it contains the required files mentioned above.
 
+**** From version 0.7:
+
+Once you have the required files in place, add the engine to Lucas Chess:
+- In Lucas Chess, select 'Extras' > 'Engines' > 'External Engines' to open the 'External Engines' dialog
+- Click 'Command', select the 'lczero.exe' file, and in the 'Argument 1' field, enter the following argument: --uci (if you want to enter more arguments, enter them in the following 'Argument x' fields, one argument per field)
+- Click 'Accept' to close the dialog. The engine is being detected, and its configuration dialog will open.
+Now enter the configuration options as desired (UCI options are also configured here).
+
+**** Up to version 0.6:
 Lucas Chess unfortunately doesn't recognize Leela Chess Zero (lczero.exe) as an UCI engine, so a little workaround is required to utilize the engine in this GUI. It is the utility 'InBetween' by Odd Gunnar Malin, which intercepts communication between the GUI and the engine, and allows on-the-fly modification of the transferred data. The utility can be downloaded [[https://www.chess.com/blog/AldoE/the-tale-of-the-lost-wrapper-inbetween-by-odd-gunnar-malin][here]] (scroll down).
 You use it as follows:
 - Extract the files 'InBetween.exe' and 'InBetween.ini' to the aforementioned 'LCZero' subdirectory
@@ -152,6 +161,8 @@ Once you have the required files in place, add the engine to Lucas Chess:
 Now add the following configuration information:
 - Name: LCZero <version/build> <network id/name>
 
-To finalize and verify the process, click 'Accept'; the engine should now show up in the 'External Engines' list. Close the 'External Engines' dialog. To verify gameplay, select 'Play' > 'Play against an engine of your choice', and assign the engine as your opponent in the 'Basic configuration' tab. Click 'Accept' to close the dialog. The game will begin immediately, and LCZero will make the first move.
-
 Note: For the purpose of creating this guide, v1.3 of the 'InBetween' utility has been used.
+
+**** All versions:
+
+To finalize and verify the process, click 'Accept'; the engine should now show up in the 'External Engines' list. Close the 'External Engines' dialog. To verify gameplay, select 'Play' > 'Play against an engine of your choice', and assign the engine as your opponent in the 'Basic configuration' tab. Click 'Accept' to close the dialog. The game will begin immediately, and LCZero will make the first move.
