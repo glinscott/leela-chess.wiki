@@ -23,12 +23,16 @@ Many people are keeping their own rating lists, here are some examples:
 * [LCZ vs SF Time Handicap](https://docs.google.com/spreadsheets/d/1zcXqNzLNBT8RjTHO_AppL6WN0j8TGmOIh6osLPmaB6E)
 
 ## Can I watch Leela Chess Zero play somewhere?
-Some people stream test matches against other engines or itself frequently, notable streams include:
-* [CMCanavessi](https://twitch.tv/ccls)
-* [jjosh](https://www.twitch.tv/jjoshua2)
-* [y_Sensei](https://www.twitch.tv/y_sensei)
-* [Edosan](https://www.twitch.tv/edosani)
-* [Dubslow](https://twitch.tv/dubslow)
+* Several people run Lc0 on lichess:
+  * https://lichess.org/@/LeelaChess/tv
+* Some people stream test matches against other engines or itself frequently, notable streams include:
+  * [CMCanavessi](https://twitch.tv/ccls)
+  * [jjosh](https://www.twitch.tv/jjoshua2)
+  * [y_Sensei](https://www.twitch.tv/y_sensei)
+  * [Edosan](https://www.twitch.tv/edosani)
+  * [Dubslow](https://twitch.tv/dubslow)
+* [See recent test match games](http://lczero.org/matches) - Click on the first row, first column, then pick a game. These games are played between recent versions of the engine to measure progress. They are blitz games played with 800 playouts (around 1 second) per move.
+* [See recent self-play training games](http://lczero.org/) - Scroll to "Active Users", pick someone, then pick a game. These games are how Leela Chess Zero trains herself. They are played with extra randomness turned on so it can discover new good (and bad) moves. This means the quality of these games is lower than the match games.
 
 ***
 
