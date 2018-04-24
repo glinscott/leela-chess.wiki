@@ -3,7 +3,7 @@
 * 2018-04-18: v0.7 fixed a bug in the code for black pawn promotions. 
   * See [PR#351](https://github.com/glinscott/leela-chess/pull/351). This bug started affecting ID125. Training out of the bug started around ID145. 
   * A [direct black queening test position](https://docs.google.com/spreadsheets/d/1FG4EHjhtRK6itsOpPktW0ad9-_Ib8q04rcwqBf3ZcsY/edit#gid=0) shows recovery by ID149, with continued improvement afterwards. 
-  * A [3 ply deep black queening test position](https://docs.google.com/spreadsheets/d/1884-iHTzR73AgFm19YYymg2yKnwhtHdaGyHLVnffLag/edit#gid=0) showed recovery by ID170, but with some variance into ID177.
+  * A [3 ply deep black queening test position](https://docs.google.com/spreadsheets/d/1884-iHTzR73AgFm19YYymg2yKnwhtHdaGyHLVnffLag/edit#gid=0) shows recovery by ID170.
 
 * 2018-04-17, ID 125: Leela 125 vs Fruit 2.1 on TCEC, 6 15+10 games. `+4 =1 -1` https://lichess.org/study/CmnpSyrx
 
