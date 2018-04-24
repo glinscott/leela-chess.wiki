@@ -1,4 +1,4 @@
-Run go infinite from start position and abort after depth 26.
+Run go infinite from start position and abort after depth 26 and report NPS output.
 
 # GPU
 1080 ti @ 2ghz | v7 | 10x128 | Windows openCL | 2500 nps
