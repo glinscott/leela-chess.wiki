@@ -1,9 +1,9 @@
 Run go infinite from start position and abort after depth 26 and report NPS output.
 
 # GPU
-| GPU @ stock or OC frequency| Engine version|
-| ------------- | ------------- |
-|1080 ti @ 2ghz | v7 | 10x128 | Windows openCL | 2500 nps|
+| GPU @ stock or OC frequency| Engine version | Engine type | Neural Net size | Speed |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|1080 ti @ 2ghz | v7 | Windows openCL | 10x128 | 2500 nps|
 
 # CPU
 |i6700 stock | v7 | 10x128 | Windows intel_mkl | 500 nps|
