@@ -13,7 +13,8 @@ Google docs of bench results here. Easier to maintain/prettier? https://docs.goo
 # CPU
 | CPU @ stock or OC frequency| Engine version/type | Neural Net size | Username | Speed |
 | ------------- | ---- | ------------- | ------------- |------------- |
+|i7-6800K @ 3.6GHz -t 12 | v7 Linux openblas | 10x128 | | 1010 nps|
+|i7-8700 stock -t 12 | v7 Windows openblas | 10x128 | | 818 nps|
 |i6700 stock -t 4 | v7 Windows intel_mkl | 10x128 | | 500 nps|
 |i6700 stock -t 4 | v7 Windows openblas | 10x128 | | 320 nps|
 |Ryzen 3 1200 stock -t 4 | v7 Windows openblas | 10x128 | | 300 nps|
-|i7-6800K @ 3.6GHz -t 12 | v7 Linux openblas | 10x128 | | 1010 nps|
