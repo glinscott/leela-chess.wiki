@@ -12,3 +12,4 @@ _I put some sample ones from memory. Please put your own bench scores here in so
 | ------------- | ---- | ------------- | ------------- |
 |i6700 stock -t 4 | v7 Windows intel_mkl | 10x128 | 500 nps|
 |i6700 stock -t 4 | v7 Windows openblas | 10x128 | 320 nps|
+|Ryzen 3 1200 stock -t 4 | v7 Windows openblas | 10x128 | 290 nps|
