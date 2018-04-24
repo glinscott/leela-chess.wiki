@@ -14,4 +14,4 @@ _I put some sample ones from memory. Please put your own bench scores here in so
 |i6700 stock -t 4 | v7 Windows intel_mkl | 10x128 | 500 nps|
 |i6700 stock -t 4 | v7 Windows openblas | 10x128 | 320 nps|
 |Ryzen 3 1200 stock -t 4 | v7 Windows openblas | 10x128 | 300 nps|
-|i7-6800K @ 4.6GHz -t 12 | v7 Linux openblas | 10x128 | 1010 nps|
+|i7-6800K @ 3.6GHz -t 12 | v7 Linux openblas | 10x128 | 1010 nps|
