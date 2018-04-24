@@ -8,5 +8,5 @@ Run go infinite from start position and abort after depth 26 and report NPS outp
 # CPU
 | CPU @ stock or OC frequency| Engine version | Engine type | Neural Net size | Speed |
 | ------------- | ---- | ------------- | ------------- | ------------- |
-|i6700 stock | v7 | 10x128 | Windows intel_mkl | 500 nps|
-|i6700 stock | v7 | 10x128 | Windows openblas | 320 nps|
+|i6700 stock | v7 | Windows intel_mkl | 10x128 | 500 nps|
+|i6700 stock | v7 | Windows openblas | 10x128 | 320 nps|
