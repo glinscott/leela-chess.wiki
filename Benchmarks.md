@@ -6,7 +6,7 @@ _I put some sample ones from memory. Please put your own bench scores here in so
 | GPU @ stock or OC frequency| Engine version/type | Neural Net size | Speed |
 | ------------- | ---- | ------------- | ------------- |
 |1080 ti @ 2ghz -t 3 | v7 Windows openCL | 10x128 | 2500 nps|
-
+|GTX 470 @ stock -t 2 | v7 Windows openCL | 10x128 | 600 nps|
 # CPU
 | CPU @ stock or OC frequency| Engine version/type | Neural Net size | Speed |
 | ------------- | ---- | ------------- | ------------- |
