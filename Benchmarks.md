@@ -7,9 +7,11 @@ _I put some sample ones from memory. Please put your own bench scores here in so
 | ------------- | ---- | ------------- | ------------- | ------------- |
 |1080 ti @ 2ghz -t 3 | v7 Windows openCL | 10x128 | 2500 nps|
 |GTX 470 @ stock -t 2 | v7 Windows openCL | 10x128 | 600 nps|
+|GTX 1060 @ stock -t 3 | v7 Linux openCL | 10x128 | 2650 nps|
 # CPU
 | CPU @ stock or OC frequency| Engine version/type | Neural Net size | Username | Speed |
 | ------------- | ---- | ------------- | ------------- |------------- |
 |i6700 stock -t 4 | v7 Windows intel_mkl | 10x128 | 500 nps|
 |i6700 stock -t 4 | v7 Windows openblas | 10x128 | 320 nps|
 |Ryzen 3 1200 stock -t 4 | v7 Windows openblas | 10x128 | 300 nps|
+|i7-6800K @ 4.6GHz -t 12 | v7 Linux openblas | 10x128 | 1010 nps|
