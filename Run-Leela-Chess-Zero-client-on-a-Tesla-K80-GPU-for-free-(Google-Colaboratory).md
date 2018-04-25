@@ -1,40 +1,69 @@
-[Google Colaboratory](https://colab.research.google.com) (Colab) is a free tool for machine learning research. It's a Python notebook environment on a personal VM with an NVIDIA Tesla K80 GPU. Using Colab requires **no installation and runs in your browser**.
+[Google Colaboratory](https://colab.research.google.com) (Colab) is a free tool for machine learning research. It is a Python notebook running in a Virtual Machine using an NVIDIA Tesla K80 GPU (a graphics processor developed by the NVIDIA Corporation).
 
-This example shows how to run an **LCZero client on the K80 GPU to contribute training games**. You can expect to contribute 1,000-1,500 games/day. At ~1000 nps, a single Colab client is faster than a speedy 16-CPU server (50 nps/core on Google Cloud). 
+Or, in dummy language, Colab is processing power located on Google servers - not on your local computer - and people who have a google account can use this in order to contribute training games for Leela. It is a service by Google.
 
-Google offers **free and unlimited access to the GPU**, but each session will **stop running after 12 hours of use and need to be restarted**. You must also keep the browser tab open. More details are below.
+Using Colab requires **no installation and runs in your browser. It will not use your processor and it will not exhaust your internet connection**. You can freely use your computer while running training games.
+
+This example shows how to run an **LCZero client on Colab to contribute training games**. You can expect to contribute 1,000-1,500 games/day. At ~1000 Nodes per Second (nps), a single Colab client is faster than a speedy 16-CPU server.
+
+Each session will **stop running after 12 hours of use and need to be restarted**. You must also keep the browser tab open. More details are below.
 
 **Do not use multiple accounts for training.** Google has notified us they will block users for this.
 
 ## Running the GPU client
 
 * Sign in to your Google account and [open the notebook in Google Colab](https://colab.research.google.com/drive/1nGIZyvmGdyOXGLnBGx0JqSSt6PsXeim1).
-* **File** -> **Save a copy in Drive…**.
-* When the copied notebook opens, click **Runtime** -> **Run All**, which will run each of the cells in order. This will take around 10 minutes to complete.
 
-If everything has gone well, you should see similar output as shown in the image below. If you'd like to change your username/password, you can stop the last cell to stop the client, edit the command, and start it again. 
+  ![Screenshot of the Notebook](https://i.imgur.com/WFpn2FO.jpg)
+* In the menu, choose **File** -> **Save a copy in Drive…**.
+* When the copied notebook has opened in a new tab (you may have to retry one or two times), scroll down to the very last cell and there replace ...
+
+  `!cd leela-chess/build && ./client_linux --user 'Google Colab' --password googlecolab`
+
+  ... with ...
+
+  `!cd leela-chess/build && ./client_linux --user 'yournick' --password yourpassword`
+
+  Here `yournick` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed.
+  
+* If you also want to keep the internet traffic between Colab and your computer as low as possible, add ` > dontneed.txt` at the end:
+
+  `!cd leela-chess/build && ./client_linux --user 'yournick' --password yourpassword > dontneed.txt`
+
+  This will log all moves into the file `dontneed.txt`, instead of sending them to your webbrowser, which causes quite a lot internet traffic - around 20 GB per month if you let it run nonstop.
+  
+  You will then only see one message per completed game, something like `018/04/25 12:10:56 Completed 1 games in 1m13.46851091s time`.
+* finally, click **Runtime** -> **Run All**, which will run each of the cells in order. This will take around 10 minutes to complete.
+
+If everything has gone well, you should see similar output as shown in the image below.
+
 ![Example working client](https://i.imgur.com/pdSgckZ.png)
 
-Note: Google offers **unlimited access to the GPU**, but each session will **stop running after 12 hours of use and need to be restarted**. The animated spinning "stop" symbol will turn into a static red "play" symbol when the cell has stopped. You can restart with **Runtime** -> **Restart Runtime** followed by **Runtime** -> **Run All**. A simple macro would work to automate the restarting process. 
+Or, if you have added ` > dontneed.txt` it looks like this:
+
+![Screenshot of running games with > dontneed.txt added](https://i.imgur.com/WuqN1W5.jpg)
+
+Note: Google offers **unlimited access to its GPUs**, but each session will **stop running after 12 hours of use and need to be restarted**. The animated spinning "stop" symbol will turn into a static red "play" symbol when the cell has stopped. You can restart with **Runtime** -> **Restart Runtime** followed by **Runtime** -> **Run All**. A simple macro would work to automate the restarting process. 
 
 A session will also stop if you close the browser tab running Colab (about ~1.5 hours after closing the tab). To ensure the client runs for the full 12 hours, please **keep the tab open**.
 
 ## Troubleshooting
- * If you get a **"signal: aborted (core dumped)" error** when running the client ...
 
-```
-cl::Error
-what():  clGetPlatformIDs
-2018/04/18 14:52:31 signal: aborted (core dumped)
-```
+* If you get a **"signal: aborted (core dumped)" error** when running the client ...
 
-... or **"failed to assign a backend"** popup ...
+  ```
+  cl::Error
+  what():  clGetPlatformIDs
+  2018/04/18 14:52:31 signal: aborted (core dumped)
+  ```
 
-![No GPUs](https://i.imgur.com/UI63IrA.png)
+  ... or **"failed to assign a backend"** popup ...
 
-... then this means there are no GPUs available on Google Colab. Try **Runtime** -> **Restart Runtime** and running again, or **kill the entire VM** with `!kill -9 -1` and try again (VM may take 5 minutes to restart after being killed). **As Google Colab has a limited number of free GPUs, you may just have to try again another time.**
+  ![No GPUs](https://i.imgur.com/UI63IrA.png)
 
- * If the notebook appears to be stuck in "Initializing" and won't run, try restarting as above. After restart, you should see "Connected" with a green checkmark.
+  ... then this means there are no GPUs available on Google Colab. Try **Runtime** -> **Restart Runtime** and running again, or **kill the entire VM** with `!kill -9 -1` and try again (VM may take 5 minutes to restart after being killed). **As Google Colab has a limited number of free GPUs, you may just have to try again another time.**
+
+* If the notebook appears to be stuck in "Initializing" and won't run, try restarting as above. After restart, you should see "Connected" with a green checkmark.
 
 ## Other Platforms
  * Other paid platforms offer a similar service as Google Colab (Jupyter notebook Python environment for machine learning). For example, [FloydHub](https://www.floydhub.com/) offers a free 2-hour Tesla K80 GPU trial, and a [working Jupyter notebook is available here](https://drive.google.com/open?id=1c0rxfB5r-5-JhfNAjJfvjDFBSVYIFOq7) (developed by @scs-ben).
