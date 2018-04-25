@@ -26,22 +26,22 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
   Here `yournick` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed.
   
-* If you also want to keep the internet traffic between Colab and your computer as low as possible, add ` > dontneed.txt` at the end:
+* If you also want to keep the internet traffic between Colab and your computer as low as possible, add ` > /dev/null` at the end:
 
-  `!cd leela-chess/build && ./client_linux --user 'yournick' --password yourpassword > dontneed.txt`
+  `!cd leela-chess/build && ./client_linux --user 'yournick' --password yourpassword > /dev/null`
 
-  This will log all moves into the file `dontneed.txt`, instead of sending them to your webbrowser, which causes quite a lot internet traffic - around 20 GB per month if you let it run nonstop.
+  This will not send each single ponder line to your webbrowser, which causes a lot internet traffic - around 20 GB per month if you let it run nonstop.
   
-  You will then only see one message per completed game, something like `018/04/25 12:10:56 Completed 1 games in 1m13.46851091s time`.
+  Instead you will only see one message per completed game, something like `018/04/25 12:10:56 Completed 1 games in 1m13.46851091s time`.
 * finally, click **Runtime** -> **Run All**, which will run each of the cells in order. This will take around 10 minutes to complete.
 
 If everything has gone well, you should see similar output as shown in the image below.
 
 ![Example working client](https://i.imgur.com/pdSgckZ.png)
 
-Or, if you have added ` > dontneed.txt` it looks like this:
+Or, if you have added ` > /dev/null` it looks like this (it takes a minute or two until you see the first line):
 
-![Screenshot of running games with > dontneed.txt added](https://i.imgur.com/WuqN1W5.jpg)
+![Screenshot of running games with > /dev/null added](https://i.imgur.com/EI7FY1D.jpg)
 
 Note: Google offers **unlimited access to its GPUs**, but each session will **stop running after 12 hours of use and need to be restarted**. The animated spinning "stop" symbol will turn into a static red "play" symbol when the cell has stopped. You can restart with **Runtime** -> **Restart Runtime** followed by **Runtime** -> **Run All**. A simple macro would work to automate the restarting process. 
 
