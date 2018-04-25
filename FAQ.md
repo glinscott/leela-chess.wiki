@@ -18,7 +18,7 @@ See [[Getting Started]] and follow the instructions for running the engine. See 
 Many people are keeping their own rating lists, here are some examples:
 * [LCZ vs Stockfish](https://docs.google.com/spreadsheets/d/18UWR4FVhPi0vNwwPreu_avd9ycujGQ5ayR2LzJOWP4s)
 * [LCZ CCRL Estimate](https://docs.google.com/spreadsheets/d/1XSJiCcQpCLv0fNwrUn7jXjdkZFU63YFEWpdXv6dSSg0)
-* [CCLS Rating for LCZ](https://cdn.discordapp.com/attachments/425419999096733706/434536786748899329/unknown.png)
+* [CCLS Rating for LCZ](https://media.discordapp.net/attachments/425419999096733706/438672026010517516/unknown.png?width=1120&height=615)
 * [LCZ Basic Checkmates](https://docs.google.com/spreadsheets/d/1uY7fplZzeXi8H52LK0L6Do2oYgF1v5VW3K_AjNS8l0M)
 * [LCZ vs SF Time Handicap](https://docs.google.com/spreadsheets/d/1zcXqNzLNBT8RjTHO_AppL6WN0j8TGmOIh6osLPmaB6E)
 
