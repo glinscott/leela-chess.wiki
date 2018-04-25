@@ -24,7 +24,7 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
   `!cd leela-chess/build && ./client_linux --user 'yournick' --password yourpassword`
 
-  Here `yournick` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed.
+  Here `yournick` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed. You dont need to change the nick and password. If you keep it as it is the games will be appended to [The Google Colab User on lczero.org](http://lczero.org/user/Google%20Colab). Changing the password is just helpful the first time to test if your games are actually relayed.
   
 * If you also want to keep the internet traffic between Colab and your computer as low as possible, add ` > /dev/null` at the end:
 
