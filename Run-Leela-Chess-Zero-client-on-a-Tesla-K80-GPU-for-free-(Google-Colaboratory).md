@@ -4,9 +4,9 @@ Or, in dummy language, Colab is processing power located on Google servers - not
 
 Using Colab requires **no installation and runs in your browser. It will not use your processor and it will not exhaust your internet connection**. You can freely use your computer while running training games.
 
-This example shows how to run an **LCZero client on Colab to contribute training games**. You can expect to contribute 1,000-1,500 games/day. At ~1000 Nodes per Second (nps), a single Colab client is faster than a speedy 16-CPU server.
+This example shows how to run an **LCZero client on Colab to contribute training games**. You can expect to contribute 1000 to 1500 games per day. At approximately 1000 nodes per second (nps), a single Colab client is faster than a speedy 16-CPU server.
 
-Each session will **stop running after 12 hours of use and need to be restarted**. You must also keep the browser tab open. More details are below.
+Each session will **stop running after 12 hours of use and needs to be restarted**. You must also keep the browser tab open. More details are below.
 
 **Do not use multiple accounts for training.** Google has notified us they will block users for this.
 
