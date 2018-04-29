@@ -6,7 +6,7 @@ Currently, the engine supports the following command line parameters:
 
 |-h [ --help ]|Show command line options.|
 |-t [ --threads ] arg|Number of threads to use, default = 2.|
-|-p [ --playouts ] arg|Weaken engine by limiting the number of playouts. Requires --noponder.|
+|-p [ --playouts ] arg|Weaken engine by limiting the number of playouts.|
 |-v [ --visits ] arg|Weaken engine by limiting the number of visits.|
 |-r [ --resignpct ] arg|Resign when winrate is less than x%, default = 10. (currently not supported)|
 |-n [ --noise ]|Before a playout, add Dirichlet noise to the root node's move probabilities.|
@@ -16,7 +16,6 @@ Currently, the engine supports the following command line parameters:
 |-w [ --weights ] arg|File with network weights.|
 |-l [ --logfile ] arg|File to log input/output to.|
 |-q [ --quiet ]|Disable all diagnostic output.|
-|--noponder|Disable thinking on opponent's time. (ponder is currently not supported)|
 |--uci|Don't initialize the engine until "isready" command is sent. Use this if your GUI is freezing on startup.|
 |--start arg|Start command {train, bench}.|
 |--supervise arg|Dump supervised learning data from the pgn.|
