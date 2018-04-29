@@ -23,6 +23,9 @@ Currently, the engine supports the following command line parameters:
 |--gpu arg|ID of the OpenCL device(s) to use (disables autodetection).|
 |--full-tuner|Try harder to find an optimal OpenCL tuning.|
 |--tune-only|Tune OpenCL only and then exit.|
+|--puct arg||
+|--fpu_reduction arg||
+|--softmax_temp arg||
 
 To run the engine in a Windows-based Chess GUI, the following files are required:
 - lczero.exe*
