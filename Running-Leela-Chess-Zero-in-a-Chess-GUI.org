@@ -8,10 +8,9 @@ Currently, the engine supports the following command line parameters:
 |-t [ --threads ] arg|Number of threads to use, default = 2.|
 |-p [ --playouts ] arg|Weaken engine by limiting the number of playouts.|
 |-v [ --visits ] arg|Weaken engine by limiting the number of visits.|
-|-r [ --resignpct ] arg|Resign when winrate is less than x%, default = 10. (currently not supported)|
-|-n [ --noise ]|Before a playout, add Dirichlet noise to the root node's move probabilities.|
-|-m [--randomize]|During final move selection, select the move in proportion to estimated values (rather than 'best').|
-|-d [--tempdecay] arg|During final move selection, adjust move probabilities to the power of  1/temperature. Temp goes as ~ 1/(1+log(1+plies*decay/50)). Examples: -d 0 (temp=1) is equivalent to --randomize; -d 1 gives a move-50-temp of ~0.47; -d 10000 gives a move-50-temp of ~0.12.|
+|-n [ --noise ]|Before search begins, add Dirichlet noise to the root node policy's move probabilities.|
+|-m [--randomize]|After search is complete, select from the moves in proportion to their relative values (rather than 'best only').|
+|-d [--tempdecay] arg|After search is complete, sometimes pick weaker moves for variety. Larger tempdecay values will do this less often, and the effect is reduced for moves later in the game. '0' is equivalent to --randomize and results in more random moves. This is used by self-play games to explore new moves. '10' is a reasonable value, and is used by test matches on the server for variety.|
 |-s [ --seed ] arg|Random number generation seed.|
 |-w [ --weights ] arg|File with network weights.|
 |-l [ --logfile ] arg|File to log input/output to.|
