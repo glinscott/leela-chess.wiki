@@ -8,5 +8,6 @@ The "2" means it searched Qxh7+ twice. First it evaluated `Qxh7+`, then it evalu
 
 Even when it does evaluate that move, it will score 100%, but that will be averaged in with the previous 32.72% score (`1*1 + 0.3272*2)/3 = 55.1%`).
 
+See also [leela search methods](https://github.com/glinscott/leela-chess/wiki/FAQ#leelas-search-methods)
 
 
