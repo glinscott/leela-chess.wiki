@@ -22,6 +22,11 @@ Many people are keeping their own rating lists, here are some examples:
 * [LCZ Basic Checkmates](https://docs.google.com/spreadsheets/d/1uY7fplZzeXi8H52LK0L6Do2oYgF1v5VW3K_AjNS8l0M)
 * [LCZ vs SF Time Handicap](https://docs.google.com/spreadsheets/d/1zcXqNzLNBT8RjTHO_AppL6WN0j8TGmOIh6osLPmaB6E)
 
+## Where can I track LCZero's progress on tactics?
+Here are links to various tactical test positions people are tracking:
+* [Reinfeld's Win at Chess](https://docs.google.com/spreadsheets/d/1CZTRoxn3kEpXzOvj12wvWoJFz4SIbfCcuqcAJlLuRiM/edit#gid=1971603993)
+
+
 ## Can I watch Leela Chess Zero play somewhere?
 * Several people run Lc0 on lichess:
   * https://lichess.org/@/LeelaChess/tv
