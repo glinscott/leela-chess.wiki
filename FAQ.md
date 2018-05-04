@@ -43,7 +43,6 @@ Here are links to various tactical test positions people are tracking:
 ## Where can I find PGNs of played games?
 Links to PGNs can be placed here by editing this Wiki and linking them below.                                             
 Opponent:     Scorpio 2.8                                                                                                 
-Time Control: Various 
 Leela ID:     240                                                                                                         
 User:         Edosani                                                                                                     
 Link:         http://s000.tinyupload.com/index.php?file_id=71717869477580896599
