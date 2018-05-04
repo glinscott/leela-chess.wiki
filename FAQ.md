@@ -52,7 +52,7 @@ Download link: http://s000.tinyupload.com/index.php?file_id=71717869477580896599
 Provided by:     y_Sensei
 LC0 version:     0.1-current version, TF version, cuDNN version
 LC0 network ID:  13-current version
-Opponent:        Stockfish 8, 9 (various skill levels), OpenTal 1.1, Rodent III 0.172 (various chess personalities)
+Opponent:        Stockfish 8 + 9, OpenTal 1.1, Rodent III 0.172
 ```
 Download link: http://bit.ly/ys-chess
 ***
