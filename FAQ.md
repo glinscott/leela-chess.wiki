@@ -40,6 +40,13 @@ Here are links to various tactical test positions people are tracking:
 * [See recent test match games](http://lczero.org/matches) - Click on the first row, first column, then pick a game. These games are played between recent versions of the engine to measure progress. They are blitz games played with 800 playouts (around 1 second) per move.
 * [See recent self-play training games](http://lczero.org/) - Scroll to "Active Users", pick someone, then pick a game. These games are how Leela Chess Zero trains herself. They are played with extra randomness turned on so it can discover new good (and bad) moves. This means the quality of these games is lower than the match games.
 
+## Where can I find PGNs of played games?
+Links to PGNs can be placed here by editing this Wiki and linking them below.                                             
+Opponent      Scorpio 2.8                                                                                                 
+Time Control  Various                                                                                                     
+ID            240
+User          Edosani                                                                                                     
+Link         http://s000.tinyupload.com/index.php?file_id=71717869477580896599
 ***
 
 # Leela Chess Zero methods and input/output terms
@@ -106,11 +113,5 @@ bestmove e7e6
 ## How does Leela Chess Zero calculate the cp eval?
 Leela Chess Zero uses a winrate score in the range [0,1]. Winrate is actually an expected score, including draws. This expected score is converted to a traditional centi-pawn (cp) eval. Release v0.7 uses the formula: [`cp = 290.680623072 * tan(3.096181612 * (expected_score - 0.5))`](https://github.com/glinscott/leela-chess/blob/master/src/UCTSearch.cpp#L247). Future releases will tune this formula to match traditional cp evals.
 
-## Where can I find PGNs of played games?
-Links to PGNs can be placed here by editing this Wiki and linking them below.
-Opponent      Scorpio 2.8
-Time Control  Various
-ID            240
-User          Edosani
-Link         http://s000.tinyupload.com/index.php?file_id=71717869477580896599
+
 ***
