@@ -26,7 +26,7 @@ Now click on the **'Management, disks, networking, SSH keys'** drop-down.
 #! /bin/bash
 mkdir /lczero
 rm -rf /lczero/*
-curl -s -L https://github.com/glinscott/leela-chess/releases/latest | egrep -o '/glinscott/leela-chess/releases/download/[v][0-9.]*/client_linux' | head -n 1 | wget --base=http://github.com/ -i - -O /lczero/client_linux
+curl -s -L https://github.com/glinscott/leela-chess/releases/latest | egrep -o '/glinscott/leela-chess/releases/download/v.*/client_linux' | head -n 1 | wget --base=http://github.com/ -i - -O /lczero/client_linux
 chmod +x /lczero/client_linux
 git clone https://github.com/glinscott/leela-chess.git /lczero/leela-chess
 apt-get -qq update
