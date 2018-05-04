@@ -108,6 +108,9 @@ Leela Chess Zero uses a winrate score in the range [0,1]. Winrate is actually an
 
 ## Where can I find PGNs of played games?
 Links to PGNs can be placed here by editing this Wiki and linking them below.
-
+Opponent      Scorpio 2.8
+Time Control  Various
+ID            240
+User          Edosani
 Link         http://s000.tinyupload.com/index.php?file_id=71717869477580896599
 ***
