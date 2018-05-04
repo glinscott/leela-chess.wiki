@@ -41,11 +41,20 @@ Here are links to various tactical test positions people are tracking:
 * [See recent self-play training games](http://lczero.org/) - Scroll to "Active Users", pick someone, then pick a game. These games are how Leela Chess Zero trains herself. They are played with extra randomness turned on so it can discover new good (and bad) moves. This means the quality of these games is lower than the match games.
 
 ## Where can I find PGNs of played games?
-Links to PGNs can be placed here by editing this Wiki and linking them below.                                             
-Opponent:     Scorpio 2.8                                                                                                 
-Leela ID:     240                                                                                                         
-User:         Edosani                                                                                                     
-Link:         http://s000.tinyupload.com/index.php?file_id=71717869477580896599
+```
+Provided by:     Edosan
+LC0 network ID:  240
+Opponent:        Scorpio 2.8
+```
+Download link: http://s000.tinyupload.com/index.php?file_id=71717869477580896599
+
+```
+Provided by:     y_Sensei
+LC0 version:     0.1-current version, TF version, cuDNN version
+LC0 network ID:  13-current version
+Opponent:        Stockfish 8, 9 (various skill levels), OpenTal 1.1, Rodent III 0.172 (various chess personalities)
+```
+Download link: http://bit.ly/ys-chess
 ***
 
 # Leela Chess Zero methods and input/output terms
