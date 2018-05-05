@@ -55,6 +55,14 @@ LC0 network ID:  13-current version
 Opponent:        Stockfish 8 + 9, OpenTal 1.1, Rodent III 0.172
 ```
 Download link: http://bit.ly/ys-chess
+
+```
+Provided by:     Edosan
+LC0 network ID:  247 GPU v8 W/ TB
+Opponent:        Houdini 6.03
+```
+Download link:https://lichess.org/BHgy4azy
+
 ***
 
 # Leela Chess Zero methods and input/output terms
