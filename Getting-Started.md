@@ -1,8 +1,8 @@
-* To help the LCZero project get stronger by running self-play training games on your own computer, see [Downloading the client and engine](#Downloading-the-client-and-engine), and then [Running the client for training](#Running-the-client-for-training). The LCZero project depends on users like you donating their CPU and GPU time to improve! 
+* To help the LCZero project get stronger by running self-play training games on your own computer, see [Downloading the client and engine](#downloading-the-client-and-engine), and then [Running the client for training](#running-the-client-for-training). The LCZero project depends on users like you donating their CPU and GPU time to improve! 
 
 * For a midrange or above GPU, you will need to execute the client twice to fully utilize. A 1080 Ti requires 3. For CPU contributors, you have to execute client once for each core you want to use, so a quad core would use 4 (but maybe less if also contributing with GPU in parallel and hyperthreading isn't enough to maintain your game rate).
 
-* To use the engine, first download as below in [Downloading the client and engine](#Downloading-the-client-and-engine) (client is optional), then see [[Running Leela Chess Zero in a Chess GUI]].
+* To use the engine, first download as below in [Downloading the client and engine](#downloading-the-client-and-engine) (client is optional), then see [[Running Leela Chess Zero in a Chess GUI]].
 
 ## Downloading the client and engine
 
@@ -66,7 +66,7 @@ To build without OpenCL: `cmake -DFEATURE_USE_CPU_ONLY=On ..`
 
 ## Running the client for training
 
-Doubleclick on client.exe. It will prompt for username and password. Your account will be set up automatically and you are good to go!
+Double-click on client.exe. It will prompt for username and password. Your account will be set up automatically and you are good to go!
 
 
 ### Missing MSVCP140.dll/ Weird exit code/ Client just shuts down
