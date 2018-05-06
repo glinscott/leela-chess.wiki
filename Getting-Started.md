@@ -1,22 +1,16 @@
-* To help the LZChess project get stronger by running self-play training games
-on your own computer, see Downloading the client and engine, 
-and then Running the client for training. The LZChess project depends
-on users like you donating their CPU and GPU time to improve! 
+* To help the LCZero project get stronger by running self-play training games on your own computer, see [Downloading the client and engine](#Downloading-the-client-and-engine), and then [Running the client for training](#Running-the-client-for-training). The LCZero project depends on users like you donating their CPU and GPU time to improve! 
 
 * For a midrange or above GPU, you will need to execute the client twice to fully utilize. A 1080 Ti requires 3. For CPU contributors, you have to execute client once for each core you want to use, so a quad core would use 4 (but maybe less if also contributing with GPU in parallel and hyperthreading isn't enough to maintain your game rate).
 
-* To use the LZChess engine, see Downloading the client and engine (client is optional),
-and then Using the engine.
+* To use the engine, first download as below in [Downloading the client and engine](#Downloading-the-client-and-engine) (client is optional), then see [[Running Leela Chess Zero in a Chess GUI]].
 
 ## Downloading the client and engine
 
 ### Windows
 
-* Download the latest client.exe and lczero.exe, it comes with the needed dlls:
+* Download and unzip the latest client.exe and lczero.exe, along with the needed DLLs, from either `cpu-win.zip` or `gpu-win.zip' (for running leela on your CPU or GPU, respectively):
   * https://github.com/glinscott/leela-chess/releases
-* You may also need to download and install the VC Redistributable 2015 x64 here: 
-https://go.microsoft.com/fwlink/?LinkId=746572 Many other programs rely on this
-library so you may have it already.
+* You may also need to download and install the [Microsoft Visual C++ Redistributable for Visual Studio 2017](https://go.microsoft.com/fwlink/?LinkId=746572). Many other programs rely on this library, so you may have it already.
 
 ### Mac OS X
 
@@ -72,13 +66,12 @@ To build without OpenCL: `cmake -DFEATURE_USE_CPU_ONLY=On ..`
 
 ## Running the client for training
 
-Double click on client.exe. It will prompt for username and password, 
-and account will be setup automatically and you are good to go!
+Doubleclick on client.exe. It will prompt for username and password. Your account will be set up automatically and you are good to go!
 
 
 ### Missing MSVCP140.dll/ Weird exit code/ Client just shuts down
-Download and install the VC Redistributable 2015 x64 here: 
-https://go.microsoft.com/fwlink/?LinkId=746572
+* Download and install the [Microsoft Visual C++ Redistributable for Visual Studio 2017](https://go.microsoft.com/fwlink/?LinkId=746572)
+* Ensure client.exe has permission to write into the directory it is in.  (For example, on Windows, run from a directory inside your documents, or as admin.)
 
 ### Nothing is happening after I create my account ?
 
