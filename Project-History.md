@@ -1,5 +1,6 @@
 # Summary of major changes and milestones.
 
+* 2018-05-02, ID 237: v0.8 fix a bug in FPU, tune FPU and PUCT.
 * 2018-04-30, ID 227: Increased network size from 10x128 to 15x192.
 * 2018-04-18: v0.7 fixed a bug in the code for black pawn promotions. 
   * See [PR#351](https://github.com/glinscott/leela-chess/pull/351). This bug started affecting ID125. Training out of the bug started around ID145. 
