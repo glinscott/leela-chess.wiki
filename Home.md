@@ -11,4 +11,4 @@ Welcome to the Leela Chess Zero wiki!
   * [[FAQ]]
 
 * For developers
-  * [[Debug and test procedures]]
+  * [[Debug and test procedures]] 
