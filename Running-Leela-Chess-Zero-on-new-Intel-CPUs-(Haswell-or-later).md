@@ -1,4 +1,4 @@
-If you have an newer intel CPU and no GPU, you can boost your nps by using intel's Math Kernel Library.
+If you have an newer intel CPU and no dedicated GPU, you can boost your nps by using Intel's Math Kernel Library.
 
 1) Head over to https://software.intel.com/en-us/mkl
 2) Register
