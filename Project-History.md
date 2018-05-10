@@ -1,7 +1,9 @@
 # Summary of major changes and milestones.
 
+* 2018-05-10, ID 271: Set `--fpu_reduction=0` for training games.
+* 2018-05-08, ID 267: v0.9 disable tree reuse in self-play (wider search at root).
 * 2018-05-02, ID 237: v0.8 fix a bug in FPU, tune FPU and PUCT.
-* 2018-04-30, ID 227: Increased network size from 10x128 to 15x192.
+* 2018-04-30, ID 227: Increased network size from 10x128 to 15x192. Self play games will be about twice as slow now.
 * 2018-04-18: v0.7 fixed a bug in the code for black pawn promotions. 
   * See [PR#351](https://github.com/glinscott/leela-chess/pull/351). This bug started affecting ID125. Training out of the bug started around ID145. 
   * A [direct black queening test position](https://docs.google.com/spreadsheets/d/1FG4EHjhtRK6itsOpPktW0ad9-_Ib8q04rcwqBf3ZcsY/edit#gid=0) shows recovery by ID149, with continued improvement afterwards. 
