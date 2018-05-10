@@ -1,9 +1,9 @@
-#Option 1 (Sanity): Use Docker
+# Option 1 (Sanity): Use Docker
 * `sudo apt install docker.io`
 * `sudo docker pull rcostheta/leelachesszero-mkl`
 * `sudo  sudo docker exec -it $(sudo docker run -it -d -p 52062:22 rcostheta/leelachesszero-mkl) /file.sh <username> <password> <number of processes>`
 
-##Option 2 (the hard road)
+## Option 2 (the hard road)
 Install MKL Library
 
     cd /tmp
