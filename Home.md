@@ -10,6 +10,7 @@ Welcome to the Leela Chess Zero wiki!
   * [Running Leela Chess Zero on Intel CPUs (Haswell or later)](https://github.com/glinscott/leela-chess/wiki/Running-Leela-Chess-Zero-on-Intel-CPUs-(Haswell-or-later))
   * [Script for testing new networks against old ones](https://github.com/glinscott/leela-chess/wiki/Script-for-testing-new-nets-versus-old-nets-on-Google-Colab) 
   * [[FAQ]]
-
+* Contributed tools by the lczero community
+  * [lczero_tools](https://github.com/so-much-meta/lczero_tools) This allows you to run the network in Python on specific board positions via python-chess, and get policy/value outputs. (Works with pytorch, and is also able to run the network using the tfprocess training module included in Leela).
 * For developers
   * [[Debug and test procedures]]
