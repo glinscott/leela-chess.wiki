@@ -3,6 +3,8 @@
 * `sudo docker pull rcostheta/leelachesszero-mkl`
 * `sudo  sudo docker exec -it $(sudo docker run -it -d -p 52062:22 rcostheta/leelachesszero-mkl) /file.sh <username> <password> <number of processes>`
 
+Note that the docker image is fairly large (911 MB)
+
 ## Option 2 (the hard road)
 Install MKL Library
 
