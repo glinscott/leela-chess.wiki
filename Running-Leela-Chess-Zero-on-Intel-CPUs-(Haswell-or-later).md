@@ -12,7 +12,7 @@ If you have an newer intel CPU and no dedicated GPU, you can boost your nps by u
 
 6. Go to your installation directory (usually C:\Program Files (x86)\IntelSWTools\compilers_and_libraries_2018.2.185\windows\redist\intel64_win\mkl) and find three dlls: mkl_avx2.dll, mkl_core.dll, and mkl_sequential.dll
 7. Copy them to your cpu-win folder
-8. Extract and replace lczero.exe with the one from [lczero_v0.9_avx2_mkl.zip](https://github.com/glinscott/leela-chess/releases/download/v0.9rc1/lczero_v0.9_avx2_mkl.zip)
+8. Extract and replace lczero.exe with the one from [lczero10_mkl_bmi2_and_popcnt.zip](https://github.com/glinscott/leela-chess/releases/download/v0.10rc1/lczero10_mkl_bmi2_and_popcnt.zip)
 9. Run client.exe
 
 ***
