@@ -18,7 +18,7 @@ crem's summary:
 Error323's plan:
 Thanks. Given all that's happened, may I propose the following. (Please correct me if I missed something).
 
-1. Adjust trainingpipeline to same position samplingrate as A0.
+1. Adjust training pipeline to same position sampling rate as A0.
 2. Roll back from last high perf net with sane value head
 3. Let v0.10 fill 500k window
 4. Resume training
