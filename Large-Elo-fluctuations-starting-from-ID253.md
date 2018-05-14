@@ -3,7 +3,7 @@ Below is a brief summary of our investigation into the issues that started showi
 crem's summary:
 * It was discovered that lczero.exe doesn't use rule50 and last all-ones plane (since flip bugfix), but it was filled during training. That was fixed in v0.10, rating jumped for one epoch, then started to fall down.
 * Learning rate changed to 0.0005 / 0.0001 (from 0.001 / 0.0005). Helped a bit for a few epochs, but then it started to drop again.
-* value_loss_weight changed to 0.25. Helped for one epoch so far
+* value_loss_weight changed to 0.25. Helped for one epoch so far (UPD 2018-05-14: for 4 epochs so far)
 * FPU reduction is disabled in training games (in command line sent from server)
 * Another thing which was introduced in v0.8 but not reverted is Cpuct change from 0.85 to 0.6
 
