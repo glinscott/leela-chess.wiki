@@ -1,7 +1,10 @@
 # Summary of major changes and milestones.
 
-* 2018-05-10, ID 271: Set `--fpu_reduction=0` for training games.
+* 2018-05-10, ID 271: v0.10
+  * Fix #577 - Two inputs to the Neural Network (rule50 and the all 1s plane) were not connected properly.
+  * Set `--fpu_reduction=0` for training games.
 * 2018-05-08, ID 267: v0.9 disable tree reuse in self-play (wider search at root).
+* 2018-05-06, ID 253: [Large Elo fluctuations](https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253) began.
 * 2018-05-02, ID 237: v0.8 fix a bug in FPU, tune FPU and PUCT.
 * 2018-04-30, ID 227: Increased network size from 10x128 to 15x192. Self play games will be about twice as slow now.
 * 2018-04-18, ID 145: v0.7 fixed a bug in the code for black pawn promotions. 
