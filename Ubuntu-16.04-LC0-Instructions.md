@@ -1,3 +1,7 @@
+# Building instructions for using CUDA backend
+
+TensorFlow build instructions are different and not yet covered here: please add them if you have built TensorFlow support
+
 Create `/etc/apt/sources.list.d/cuda.list` with line:
 `deb http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64 /`
 
