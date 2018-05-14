@@ -57,7 +57,7 @@ this will run the docker container in detached mode and start supervisor.
 
 
 
-# Usefull Docker Commands
+# Useful Docker Commands
 * `docker ps` - list running containers
 * `docker stop container_id` - stop a running container
-* `docker exec it container_id /bin/bash` - get into a running container
+* `docker exec -it container_id /bin/bash` - get into a running container
