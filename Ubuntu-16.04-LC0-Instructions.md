@@ -67,3 +67,15 @@ Comment out test section, starts with `### Tests`
 Build LC0: `./build.sh` when you are in `leela-chess/lc0` directory
 
 Resulting `lc0` is at `leela-chess/lc0/build/lc0`
+
+
+***
+## Troubleshooting
+
+* If you have an older cuda/cudnn build already you may need to uninstall it. 
+* I (killerducky) wasn't able to get this command to work: `sudo apt-get install cuda nvidia-cuda-toolkit`. I had to follow the instruction here https://docs.nvidia.com/cuda/cuda-installation-guide-linux. After downloading the local .deb file, I ran these commands:
+```
+sudo dpkg -i cuda-repo-ubuntu1604-9-1-local_9.1.85-1_amd64.deb 
+sudo apt-get update
+sudo apt-get install cuda-9.1
+```
