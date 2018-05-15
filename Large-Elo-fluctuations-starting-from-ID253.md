@@ -18,9 +18,12 @@ crem's summary:
 Error323's plan:
 Thanks. Given all that's happened, may I propose the following. (Please correct me if I missed something).
 
-1. Adjust training pipeline to same position sampling rate as A0.
-2. Roll back from last high perf net with sane value head
-3. Let v0.10 fill 500k window
-4. Resume training
+0. Normalize 50 rule plane 
+1. Adjust the trainingpipeline to same position samplingrate as A0. 
+2. Roll back from last high perf net with sane value head 
+3. Let v0.10 fill the training window 
+4. Resume training 
 
-Make sure we stay as true to A0 as we can. And get crems' Lc0 version as default in there.
+Enforce lc0 asap, and I mean ASAP. Without OpenCL support. I know this is somewhat controversial and problematic to AMD users. But 1) It's so much faster and getting games is our #1 priority (right after being bugfree) 2) None of the people here are familiar with OpenCL and so we are making ourselves dependent on external factors which is never a good idea. 3) It's easier to maintain and understand for newcomers. 
+
+Take the hyperparameter settings union of A0 and AG0 (in accordance with A0) and make sure we replicate the work by Deepmind as faithfully as possible. I strongly believe this is our best shot at success, as none of us has the amount of compute to scientifically propose superior hyperparameters. Even though we still miss a subset of all parameters, this is still easier to control than also deviating from the ones we do know (even if it will produce faster convergence in theory).
