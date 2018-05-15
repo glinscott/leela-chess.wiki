@@ -1,6 +1,8 @@
 Below is a brief summary of our investigation into the issues that started showing up in the Elo graph from ID253. We have been performing a number of tests that require changing parameters, generating new self-play games, and training on those. This process requires many self-play games, so your help generating them is still invaluable! We have some promising leads, but still require more time and testing. Thank you for your patience.
 
-crem's summary:
+2018-05-15 Update: We have a good theory (oversampling), and we have a temporary workaround in place (value_loss_weight changed to 0.25). Error is working on a permanent fix, see his [plan](https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253/_edit#error323s-plan).
+
+## crem's summary:
 * It was discovered that lczero.exe doesn't use rule50 and last all-ones plane (since flip bugfix), but it was filled during training. That was fixed in v0.10, rating jumped for one epoch, then started to fall down.
 * Learning rate changed to 0.0005 / 0.0001 (from 0.001 / 0.0005). Helped a bit for a few epochs, but then it started to drop again.
 * value_loss_weight changed to 0.25. Helped for one epoch so far (UPD 2018-05-14: for 4 epochs so far)
@@ -15,7 +17,7 @@ crem's summary:
 * There is a discussion that test and training data are not correctly separated. https://github.com/glinscott/leela-chess/issues/595
 * After fixing rule50 plane in lczero, lc0 and lczero return nearly identical results from NN and MCTS. Makes them easy to compare, and means that probably no major bugs are left (or both lczero and Lc0 have the same bugs).
 
-Error323's plan:
+## Error323's plan:
 Thanks. Given all that's happened, may I propose the following. (Please correct me if I missed something).
 
 0. Normalize 50 rule plane 
