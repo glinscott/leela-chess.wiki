@@ -7,24 +7,20 @@ TensorFlow build instructions are different and not yet covered here: please add
 Create `/etc/apt/sources.list.d/cuda.list` with line:
 `deb http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64 /`
 
+Create `/etc/apt/sources.list.d/nvidia-ml.list` with line:
+`deb http://developer.download.nvidia.com/compute/machine-learning/repos/ubuntu1604/x86_64 /`
+
 Add key:
 `sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub`
 
 Install newest driver:
-`sudo apt install nvidia-390 nvidia-390-dev`
+`sudo apt-get install nvidia-390 nvidia-390-dev`
 
 Install CUDA 9.1:
 `sudo apt-get install cuda nvidia-cuda-toolkit`
 
-Download
-- cuDNN v7.1.3 Runtime Library for Ubuntu 16.04 (Deb)
-- cuDNN v7.1.3 Developer Library for Ubuntu 16.04 (Deb)
-- cuDNN v7.1.3 Code Samples and User Guide for Ubuntu 16.04 (Deb)
-
-from: https://developer.nvidia.com/rdp/cudnn-download
-
-Install CUDNN 7.1
-`sudo dpkg -i libcudnn7_7.1.3.16-1+cuda9.1_amd64.deb libcudnn7-dev_7.1.3.16-1+cuda9.1_amd64.deb libcudnn7-doc_7.1.3.16-1+cuda9.1_amd64.deb`
+Install cuDNN 7.1:
+`sudo apt-get install libcudnn7 libcudnn7-dev`
 
 Install ninja and clang:
 `sudo apt install ninja-build clang`
@@ -91,3 +87,14 @@ sudo apt-get install cuda-9.1
   * This is probably only a problem because I'm using Ubuntu 17.10?
   * If there are further issues with Ubuntu 18.04, please edit wiki
 
+Alternative cuDNN install:
+
+Download
+- cuDNN v7.1.3 Runtime Library for Ubuntu 16.04 (Deb)
+- cuDNN v7.1.3 Developer Library for Ubuntu 16.04 (Deb)
+- cuDNN v7.1.3 Code Samples and User Guide for Ubuntu 16.04 (Deb)
+
+from: https://developer.nvidia.com/rdp/cudnn-download
+
+then run
+`sudo dpkg -i libcudnn7_7.1.3.16-1+cuda9.1_amd64.deb libcudnn7-dev_7.1.3.16-1+cuda9.1_amd64.deb libcudnn7-doc_7.1.3.16-1+cuda9.1_amd64.deb`
