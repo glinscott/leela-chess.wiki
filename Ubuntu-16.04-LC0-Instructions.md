@@ -1,5 +1,7 @@
 # Building instructions for using CUDA backend
 
+For Ubuntu 17.10 and 18.04 see [Troubleshooting section](#troubleshooting)
+
 TensorFlow build instructions are different and not yet covered here: please add them if you have built TensorFlow support
 
 Create `/etc/apt/sources.list.d/cuda.list` with line:
@@ -87,5 +89,5 @@ sudo apt-get install cuda-9.1
   * `#error -- unsupported GNU version! gcc versions later than 6 are not supported!`.
   * I just ignored them and did this: `sudo vim /usr/local/cuda-9.1/bin/../targets/x86_64-linux/include/crt/host_config.h` and change it to `#if __GNUC__ > 10`
   * This is probably only a problem because I'm using Ubuntu 17.10?
-
+  * If there are further issues with Ubuntu 18.04, please edit wiki
 
