@@ -79,3 +79,9 @@ sudo dpkg -i cuda-repo-ubuntu1604-9-1-local_9.1.85-1_amd64.deb
 sudo apt-get update
 sudo apt-get install cuda-9.1
 ```
+* Nvidia cuda does not support gcc later than 6: 
+  * `#error -- unsupported GNU version! gcc versions later than 6 are not supported!`.
+  * I just ignored them and did this: `sudo vim /usr/local/cuda-9.1/bin/../targets/x86_64-linux/include/crt/host_config.h` and change it to `#if __GNUC__ > 10`
+  * This is probably only a problem because I'm using Ubuntu 17.10?
+
+
