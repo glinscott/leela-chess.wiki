@@ -14,8 +14,12 @@ Install newest driver:
 Install CUDA 9.1:
 `sudo apt-get install cuda nvidia-cuda-toolkit`
 
-Download CUDNN:
-https://developer.nvidia.com/rdp/cudnn-download
+Download
+- cuDNN v7.1.3 Runtime Library for Ubuntu 16.04 (Deb)
+- cuDNN v7.1.3 Developer Library for Ubuntu 16.04 (Deb)
+- cuDNN v7.1.3 Code Samples and User Guide for Ubuntu 16.04 (Deb)
+
+from: https://developer.nvidia.com/rdp/cudnn-download
 
 Install CUDNN 7.1
 `sudo dpkg -i libcudnn7_7.1.3.16-1+cuda9.1_amd64.deb libcudnn7-dev_7.1.3.16-1+cuda9.1_amd64.deb libcudnn7-doc_7.1.3.16-1+cuda9.1_amd64.deb`
