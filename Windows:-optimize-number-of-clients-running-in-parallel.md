@@ -9,3 +9,4 @@ some note :
 - It is my first time ever I publish some code public
 - I am a super beginner in python, please forgive my awful code
 - I haven't seen anything like that, so I thought I would publish it
+- As it is in python, It might work on other platform, or not, I don't know
