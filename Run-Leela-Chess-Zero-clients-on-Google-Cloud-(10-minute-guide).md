@@ -41,7 +41,7 @@ And that's most of the hard work done. Now grab yourself a drink while the VM bo
 ## Starting Leela Chess Zero on your VM
 Once your instance has built itself, you can now SSH into the VM. To do this, click on the **'SSH'** button on the **'VM Instances'** page. This should open up a terminal window for you where you're able to communicate with your VM.
 If you're logging into the instance for the first time then there is one thing you need to do.
-1. Run the command `sudo cp /lczero/* .` (with the full stop included).
+1. Run the command `sudo cp -r /lczero/* .` (with the full stop included).
 
 If you get the error: `lczero: no such file or directory`, then the script probably hasn't finished running. If this happens then just wait a couple of minutes and run the commands like you're logging in for the first time again.
 
