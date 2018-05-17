@@ -26,7 +26,7 @@ Many people are keeping their own rating lists, here are some examples:
 Here are links to various tactical test positions people are tracking:
 * [Reinfeld's Win at Chess](https://docs.google.com/spreadsheets/d/1CZTRoxn3kEpXzOvj12wvWoJFz4SIbfCcuqcAJlLuRiM/edit#gid=1971603993)
 
-## What other sheets are there?
+## What other metrics are being tracked?
 A list is being collected of all Leela-tracking spreadsheets:
 * [Aggregated list](https://docs.google.com/document/d/1vdmi1TJgPtYo_l-i-wDI_Ki6Hh9Ix26UbUP5HBbaquw)
 
