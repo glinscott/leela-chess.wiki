@@ -30,8 +30,7 @@ Enforce lc0 asap, and I mean ASAP. Without OpenCL support. I know this is somewh
 
 Take the hyperparameter settings union of A0 and AG0 (in accordance with A0) and make sure we replicate the work by Deepmind as faithfully as possible. I strongly believe this is our best shot at success, as none of us has the amount of compute to scientifically propose superior hyperparameters. Even though we still miss a subset of all parameters, this is still easier to control than also deviating from the ones we do know (even if it will produce faster convergence in theory).
 
-## Brief overview of oversampling
-Where oversampling comes from:
+## Where oversampling comes from:
 * ~160'000 games are created daily
 * ~135 positions are there in average game
 * = 21'600'000 positions generated per day.
