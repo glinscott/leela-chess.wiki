@@ -2,7 +2,7 @@ Below is a brief summary of our investigation into the issues that started showi
 
 https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253#where-oversampling-comes-from
 
-2018-05-15 Update: We have a good theory ( [oversampling](https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253/#brief-overview-of-oversampling) ), and we have a temporary workaround in place (value_loss_weight changed to 0.25). Error is working on a permanent fix, see his [plan](https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253#error323s-plan).
+2018-05-15 Update: We have a good theory ( [oversampling](https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253#where-oversampling-comes-from) ), and we have a temporary workaround in place (value_loss_weight changed to 0.25). Error is working on a permanent fix, see his [plan](https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253#error323s-plan).
 
 ## crem's summary:
 * It was discovered that lczero.exe doesn't use rule50 and last all-ones plane (since flip bugfix), but it was filled during training. That was fixed in v0.10, rating jumped for one epoch, then started to fall down.
