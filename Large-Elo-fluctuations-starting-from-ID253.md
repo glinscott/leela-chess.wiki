@@ -1,6 +1,6 @@
 Below is a brief summary of our investigation into the issues that started showing up in the Elo graph from ID253. We have been performing a number of tests that require changing parameters, generating new self-play games, and training on those. This process requires many self-play games, so your help generating them is still invaluable! We have some promising leads, but still require more time and testing. Thank you for your patience.
 
-2018-05-15 Update: We have a good theory (oversampling), and we have a temporary workaround in place (value_loss_weight changed to 0.25). Error is working on a permanent fix, see his [plan](https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253#error323s-plan).
+2018-05-15 Update: We have a good theory ([oversampling](https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253/#brief-overview-of-oversampling)), and we have a temporary workaround in place (value_loss_weight changed to 0.25). Error is working on a permanent fix, see his [plan](https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253#error323s-plan).
 
 ## crem's summary:
 * It was discovered that lczero.exe doesn't use rule50 and last all-ones plane (since flip bugfix), but it was filled during training. That was fixed in v0.10, rating jumped for one epoch, then started to fall down.
@@ -29,3 +29,22 @@ Thanks. Given all that's happened, may I propose the following. (Please correct 
 Enforce lc0 asap, and I mean ASAP. Without OpenCL support. I know this is somewhat controversial and problematic to AMD users. But 1) It's so much faster and getting games is our #1 priority (right after being bugfree) 2) None of the people here are familiar with OpenCL and so we are making ourselves dependent on external factors which is never a good idea. 3) It's easier to maintain and understand for newcomers. 
 
 Take the hyperparameter settings union of A0 and AG0 (in accordance with A0) and make sure we replicate the work by Deepmind as faithfully as possible. I strongly believe this is our best shot at success, as none of us has the amount of compute to scientifically propose superior hyperparameters. Even though we still miss a subset of all parameters, this is still easier to control than also deviating from the ones we do know (even if it will produce faster convergence in theory).
+
+## Brief overview of oversampling
+Where oversampling comes from:
+* ~160'000 games are created daily
+* ~135 positions are there in average game
+* = 21'600'000 positions generated per day.
+
+Training occurs at the following schedule:
+* ~6 networks per day in average
+* x51'200'000 positions per training session (50000 steps * 1024 positions)
+* = 307'200'000 positions used for training per day.
+
+307'200'000 / 21'600'000 = 14.2  -- in average, we use the same position for training so many times.
+Ideally, it should be 1 or slightly less.
+
+How to fix that:
+* Generate more games. That's always welcome. :)
+* Reduce number of positions per training cycle. It's said to reduce training quality (need more information why).
+* Produce new network rarer (daily or less, maybe 14 times rarer). That's the most probable way forward for now. (After rollback)
