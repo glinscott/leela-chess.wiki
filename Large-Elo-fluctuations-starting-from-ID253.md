@@ -49,3 +49,6 @@ How to fix that:
 * Generate more games. That's always welcome. :)
 * Reduce number of positions per training cycle. It's said to reduce training quality (need more information why).
 * Produce new network rarer (daily or less, maybe 14 times rarer). That's the most probable way forward for now. (After rollback)
+
+## Data supporting that overfitting was the problem
+v10 fixed some bugs (rule50, all 1s plane) and was released at around ID271, but the graph continued to go down. value_loss_weight was changed around ID287, and the graph immediately started to go up. This plus many other indicators show the main problem was overfitting, not the bugs (rule50, all 1s) or the other params (puct, fpu).
