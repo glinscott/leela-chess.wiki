@@ -38,27 +38,32 @@ Edit `leela-chess/lc0/meson.build` _(UPD: Should not be needed anymore)_:
 
 Comment out TensorFlow lines:
 
-    # Installed from https://github.com/FloopCZ/tensorflow_cc
-    #tensorflow_cc = declare_dependency(
-    #  include_directories: include_directories(
-    #    '/usr/local/include/tensorflow',
-    #    '/usr/local/include/tensorflow/bazel-genfiles',
-    #    '/usr/local/include/tensorflow/tensorflow/contrib/makefile/downloads',
-    #    '/usr/local/include/tensorflow/tensorflow/contrib/makefile/downloads/eigen',
-    #    '/usr/local/include/tensorflow/tensorflow/contrib/makefile/downloads/gemmlowp',
-    #    '/usr/local/include/tensorflow/tensorflow/contrib/makefile/downloads/nsync/public',
-    #    '/usr/local/include/tensorflow/tensorflow/contrib/makefile/gen/protobuf-host/include',
-    #  ),
-    #  dependencies: [
-    #      cc.find_library('libtensorflow_cc', dirs: '/usr/local/lib/tensorflow_cc/'),
-    #      cc.find_library('dl')
-    #      cc.find_library('pthread'),
-    #      cc.find_library('libprotobuf', dirs: '/usr/local/lib/tensorflow_cc/'),
-    #  ],
-    #)
-
-and `#deps += tensorflow_cc`
-and `#  'src/neural/network_tf.cc',`
+    #############################################################################
+    ## Tensorflow
+    #############################################################################
+    ## Installed from https://github.com/FloopCZ/tensorflow_cc
+    #tensorflow_include = get_option('tensorflow_include')
+    #tensorflow_libdir = get_option('tensorflow_libdir')
+    #tf_dl_lib = cc.find_library('dl', required: false)
+    #tf_tensorflow_lib = cc.find_library('libtensorflow_cc',
+    #          dirs: tensorflow_libdir, required: false)
+    #tf_protobuf_lib = cc.find_library('libprotobuf',
+    #          dirs: tensorflow_libdir, required: false)
+    
+    #if tf_dl_lib.found() and tf_tensorflow_lib.found() and tf_protobuf_lib.found()
+    #  includes += include_directories(
+    #    tensorflow_include,
+    #    tensorflow_include[0] + '/bazel-genfiles',
+    #    tensorflow_include[0] + '/tensorflow/contrib/makefile/downloads',
+    #    tensorflow_include[0] + '/tensorflow/contrib/makefile/downloads/eigen',
+    #    tensorflow_include[0] + '/tensorflow/contrib/makefile/downloads/gemmlowp',
+    #    tensorflow_include[0] + '/tensorflow/contrib/makefile/downloads/nsync/public',
+    #    tensorflow_include[0] + '/tensorflow/contrib/makefile/gen/protobuf-host/include',
+    #    is_system: true
+    #  )
+    #  deps += [tf_dl_lib, tf_tensorflow_lib, tf_protobuf_lib]
+    #  files += 'src/neural/network_tf.cc'
+    #endif
 
 Modify _(UPD: Should not be needed anymore)_:
 `nvcc = find_program('nvcc')`
