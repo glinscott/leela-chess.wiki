@@ -15,7 +15,9 @@ On the **Create an instance** page you have many options. You can ignore most of
 * **Machine type**:
     Here you can select your memory and number of CPUs. Click on the dropdown and select 8 vCPUs / 7.2GB memory / **n1-highcpu-8**. This will change the number of cores (CPUs) to 8 (the free trial maximum), and the allotted memory to 7.2 GB (the minimum). 
 
-Note that you get $300 in credit free for the period of the free trial. With these settings, your virtual machine will cost about $150 per month, meaning the free trial will help you train Leela for about two whole months!
+* **GPUs**
+    If you wish to run a [GPU on your cloud instance](https://cloud.google.com/gpu/), you must first select a [zone that contains GPUS](https://cloud.google.com/compute/docs/gpus/) and then follow the instructions to [add GPUs](https://cloud.google.com/compute/docs/gpus/add-gpus). To reduce the cost of the GPU, select a [pre-emptable instance](https://cloud.google.com/compute/docs/instances/create-start-preemptible-instance). For example, [selecting a Tesla K80 GPU costs only $0.22/hour](https://cloud.google.com/compute/pricing#gpus)
+Note that you get $300 in credit free for the period of the free trial. With these settings, your virtual machine will cost about $150 per month,  meaning the free trial will help you train Leela for about two whole months!
 
 * **Boot disk**:
     Select 'Ubuntu 16.04 LTS'
@@ -34,6 +36,49 @@ apt-get install -y cmake g++ libboost-all-dev libopenblas-dev opencl-headers ocl
 sed -i '0,/\*\//s//\*\/ #define FEATURE_USE_CPU_ONLY/' /lczero/leela-chess/src/config.h
 make -j -C /lczero/leela-chess/src/
 cp /lczero/leela-chess/src/lczero /lczero/lczero
+```
+
+If you choose to select a GPU, then your startup script should look like this:
+
+```bash
+#!/bin/bash
+echo "Checking for CUDA and installing."
+# Check for CUDA and try to install.
+if ! dpkg-query -W cuda-9-0; then
+  # The 16.04 installer works with 16.10.
+  curl -O http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/cuda-repo-ubuntu1604_9.0.176-1_amd64.deb
+  dpkg -i ./cuda-repo-ubuntu1604_9.0.176-1_amd64.deb
+  apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub
+  apt-get update
+  apt-get install cuda-9-0 -y
+fi
+# Enable persistence mode
+nvidia-smi -pm 1
+
+echo "Installing Leela Chess Zero prereqs"
+apt-get -qq update
+apt-get install -y --fix-missing --no-install-recommends cmake nvidia-cuda-toolkit  git libboost-all-dev libopenblas-dev linux-headers-generic nvidia-384 nvidia-opencl-dev nvidia-opencl-icd-384 opencl-headers zlib1g-dev clinfo
+
+echo "Installing Leela Chess Zero"
+rm -rf /lczero
+mkdir -p /lczero
+git clone https://github.com/glinscott/leela-chess.git /lczero/leela-chess
+cd /lczero/leela-chess && \
+    git submodule update --init --recursive && \
+    mkdir -p build && \
+    cd build && cmake .. && \
+    make -j $(nproc)  && \
+    cp lczero /lczero
+
+echo "Downloading lczero client"
+curl -s -L https://github.com/glinscott/leela-chess/releases/latest | egrep -o '/glinscott/leela-chess/releases/download/v.*/client_linux' | head -n 1 | wget --base=http://github.com/ -i - -O /lczero/client_linux && chmod +x /lczero/client_linux
+
+echo "Optimizing leelaz_opencl_tuning"
+echo '0;XgemmBatched;192;16;192;16; -DKWG=32 -DKWI=8 -DMDIMA=8 -DMDIMC=8 -DMWG=32 -DNDIMB=8 -DNDIMC=8 -DNWG=16 -DSA=0 -DSB=1 -DSTRM=1 -DSTRN=0 -DVWM=4 -DVWN=2;OpenCL: NVIDIA Corporation Tesla K80 @ 823MHz' > /lczero/leelaz_opencl_tuning
+
+
+echo "Running Leela Chess Zero"
+cd /lczero && screen -m -d ./client_linux --user "Google Cloud GPU" --password cloudgpu --gpu 0 
 ```
 
 And that's most of the hard work done. Now grab yourself a drink while the VM boots up and the startup script runs (which should take around 3-5 minutes).
