@@ -81,6 +81,7 @@ echo '0;XgemmBatched;192;16;192;16; -DKWG=32 -DKWI=8 -DMDIMA=8 -DMDIMC=8 -DMWG=3
 echo "Running Leela Chess Zero"
 cd /lczero && screen -m -d ./client_linux --user "Google Cloud GPU" --password cloudgpu --gpu 0 
 ```
+**Note** that the text to echo into `leelaz_opencl_tuning` is specific to the Tesla K80 GPU. If you select another GPU, you will need to run `lczero --weights weights.txt --full-tune --tune-only` to determine what the optimal tuning should be.
 
 And that's most of the hard work done. Now grab yourself a drink while the VM boots up and the startup script runs (which should take around 3-5 minutes).
 
