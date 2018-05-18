@@ -81,7 +81,7 @@ echo '0;XgemmBatched;192;16;192;16; -DKWG=32 -DKWI=8 -DMDIMA=8 -DMDIMC=8 -DMWG=3
 echo "Running Leela Chess Zero"
 cd /lczero && screen -m -d ./client_linux --user "Google Cloud GPU" --password cloudgpu --gpu 0 
 ```
-**Note** that the text to echo into `leelaz_opencl_tuning` is specific to the Tesla K80 GPU. If you select another GPU, you will need to run `lczero --weights weights.txt --full-tune --tune-only` to determine what the optimal tuning should be.
+**Note** that the text to echo into `leelaz_opencl_tuning` is specific to the Tesla K80 GPU. If you select another GPU, you will need to run `lczero --weights weights.txt --full-tune --tune-only` to determine what the optimal tuning should be.  Also note that you don't need to ssh into your instance, since it is already running `lczero` If you wish to see the games it is playing, you can add the `--debug` flag to `client_linux`.  Also you may want to change the "Google Cloud GPU" username and password to your own username and password so you can see how many games you are contributing on the [LCZero page](https://lzcero.org)
 
 And that's most of the hard work done. Now grab yourself a drink while the VM boots up and the startup script runs (which should take around 3-5 minutes).
 
