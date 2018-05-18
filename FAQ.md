@@ -16,6 +16,7 @@ See [[Getting Started]] and follow the instructions for running the engine. See 
 
 ## Where can I find Leela Chess Zero's current Elo?
 Many people are keeping their own rating lists, here are some examples:
+* [Elo Summary](https://docs.google.com/spreadsheets/d/1Mi2qwPCK4aVNt9B8aC-HecIyLJ0BEAPvp63L59DTrY4/edit) collects from many sources and graphs them all on one page.
 * [LCZ vs Stockfish](https://docs.google.com/spreadsheets/d/18UWR4FVhPi0vNwwPreu_avd9ycujGQ5ayR2LzJOWP4s)
 * [LCZ CCRL Estimate](https://docs.google.com/spreadsheets/d/1XSJiCcQpCLv0fNwrUn7jXjdkZFU63YFEWpdXv6dSSg0)
 * [CCLS Rating for LCZ](https://media.discordapp.net/attachments/425419483016855563/442057962551509003/unknown.png) from these [gauntlet results](https://media.discordapp.net/attachments/425419483016855563/442057912073060372/unknown.png)
