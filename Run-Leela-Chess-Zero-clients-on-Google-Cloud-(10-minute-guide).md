@@ -16,7 +16,8 @@ On the **Create an instance** page you have many options. You can ignore most of
     Here you can select your memory and number of CPUs. Click on the dropdown and select 8 vCPUs / 7.2GB memory / **n1-highcpu-8**. This will change the number of cores (CPUs) to 8 (the free trial maximum), and the allotted memory to 7.2 GB (the minimum). 
 
 * **GPUs**
-    If you wish to run a [GPU on your cloud instance](https://cloud.google.com/gpu/), you must first select a [zone that contains GPUS](https://cloud.google.com/compute/docs/gpus/) and then follow the instructions to [add GPUs](https://cloud.google.com/compute/docs/gpus/add-gpus). To reduce the cost of the GPU, select a [pre-emptable instance](https://cloud.google.com/compute/docs/instances/create-start-preemptible-instance). For example, [selecting a Tesla K80 GPU costs only $0.22/hour](https://cloud.google.com/compute/pricing#gpus)
+    If you wish to run a [GPU on your cloud instance](https://cloud.google.com/gpu/), you must first [request a quota upgrade](https://cloud.google.com/compute/quotas#requesting_additional_quota), since by default your free trial GPU quota is 0.  Once the admins grant you additional GPUs,   
+select a [zone that contains GPUS](https://cloud.google.com/compute/docs/gpus/) and then follow the instructions to [add GPUs](https://cloud.google.com/compute/docs/gpus/add-gpus). To reduce the cost of the GPU, select a [pre-emptable instance](https://cloud.google.com/compute/docs/instances/create-start-preemptible-instance). For example, [selecting a Tesla K80 GPU costs only $0.22/hour](https://cloud.google.com/compute/pricing#gpus)
 Note that you get $300 in credit free for the period of the free trial. With these settings, your virtual machine will cost about $150 per month,  meaning the free trial will help you train Leela for about two whole months!
 
 * **Boot disk**:
