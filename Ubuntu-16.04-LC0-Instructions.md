@@ -24,16 +24,17 @@ Install cuDNN 7.1:
 
 Install ninja and clang:
 `sudo apt install ninja-build clang`
+_(UPD: G++ of version 6 or later should also be fine)_
 
-Install meson
-`pip3 install meson`
+Install/upgrade meson
+`sudo pip3 install --upgrade meson`
 
-Edit `leela-chess/lc0/src/utils/transpose.cc`
+Edit `leela-chess/lc0/src/utils/transpose.cc` _(UPD: Should not be needed anymore)_
 `    type_t from_idx = 0;`
 to
 `    unsigned int from_idx = 0;`
 
-Edit `leela-chess/lc0/meson.build`:
+Edit `leela-chess/lc0/meson.build` _(UPD: Should not be needed anymore)_:
 
 Comment out TensorFlow lines:
 
@@ -59,16 +60,16 @@ Comment out TensorFlow lines:
 and `#deps += tensorflow_cc`
 and `#  'src/neural/network_tf.cc',`
 
-Modify:
+Modify _(UPD: Should not be needed anymore)_:
 `nvcc = find_program('nvcc')`
 to
 `nvcc = find_program('/usr/local/cuda-9.1/bin/nvcc')`
 
-Comment out test section, starts with `### Tests`
+Comment out test section, starts with `### Tests` _(UPD: Should not be needed anymore)_
 
 Build LC0: `./build.sh` when you are in `leela-chess/lc0` directory
 
-Resulting `lc0` is at `leela-chess/lc0/build/lc0`
+Resulting `lc0` is at `leela-chess/lc0/build/release/lc0`
 
 
 ***
