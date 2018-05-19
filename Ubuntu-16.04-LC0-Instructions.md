@@ -2,14 +2,20 @@
 
 For Ubuntu 17.10 and 18.04 see [Troubleshooting section](#troubleshooting)
 
-Should now work on 16.04 and 17.10, tested on fresh 16.04 docker
+Should now work on 16.04 and 17.10, tested on fresh 16.04 docker and 17.10 docker
 
 In docker image remove `sudo` from start of all commands that have it.
 
 TensorFlow build instructions are different and not yet covered here: please add them if you have built TensorFlow support
 
-If you don't already have, install git and gnupg:
-`sudo apt install git gnupg`
+Docker image: `apt update`
+
+If you don't already have, install git:
+`sudo apt install git`
+
+Docker 16.04 image needs also  gnupg: `apt install git gnupg`
+
+Docker 17.10 image needs also dirmng: `apt install git gnupg dirmng`
 
 Get lc0 source if you don't already have it, from README.md:
 
@@ -29,7 +35,9 @@ Create `/etc/apt/sources.list.d/nvidia-ml.list` with line:
 Add key:
 `sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub`
 
-Install CUDA 9.2 (will also install newest NVIDIA driver):
+Update package list: `sudo apt update`
+
+Install CUDA 9.2 (will also install newest NVIDIA driver if you don't already have it: this will likely require reboot before running lc0):
 `sudo apt install cuda`
 
 Install cuDNN 7.1:
