@@ -27,12 +27,15 @@ Additionally needed for now:
 `git checkout next`
 
 Create `/etc/apt/sources.list.d/cuda.list` with line:
+
 `deb http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64 /`
 
 Create `/etc/apt/sources.list.d/nvidia-ml.list` with line:
+
 `deb http://developer.download.nvidia.com/compute/machine-learning/repos/ubuntu1604/x86_64 /`
 
 Add key:
+
 `sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1604/x86_64/7fa2af80.pub`
 
 Update package list: `sudo apt update`
@@ -44,6 +47,7 @@ Install cuDNN 7.1:
 `sudo apt-get install libcudnn7 libcudnn7-dev`
 
 Install ninja, clang and pip3 (docker 16.04 needs pip3 installation, actual 16.04 includes it):
+
 `sudo apt install ninja-build clang python3-pip`
 _(UPD: G++ of version 6 or later should also be fine)_
 
@@ -83,4 +87,5 @@ Download
 from: https://developer.nvidia.com/rdp/cudnn-download
 
 then run
+
 `sudo dpkg -i libcudnn7_7.1.3.16-1+cuda9.1_amd64.deb libcudnn7-dev_7.1.3.16-1+cuda9.1_amd64.deb libcudnn7-doc_7.1.3.16-1+cuda9.1_amd64.deb`
