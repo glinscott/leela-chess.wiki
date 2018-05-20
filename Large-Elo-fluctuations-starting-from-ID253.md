@@ -52,3 +52,19 @@ How to fix that:
 
 ## Data supporting that overfitting was a major problem
 v10 fixed some bugs (rule50, all 1s plane) and was released at around ID271, but the self-play Elo continued to go down. value_loss_weight was changed around ID287, and the self-play Elo immediately started to go up. This plus many other indicators (tensorboard graphs, analysis of positions, analysis of policy and value heads) show that overfitting was the largest factor in the Elo fluctuations, not the bugs (rule50, all 1s) which had been in the code since v5, or the other params (puct, fpu).
+
+## crem's update, 2018-05-19
+
+The plan for now:
+
+* No rollback.
+
+Instead fix current pipeline:
+* Do proper separation of test and training datasets.
+* Only start training of new net when X new games available (exact X to be decided but it's somewhere in range of 100000-500000)
+
+In parallel:
+* Fix other things like rule50 plane normalization
+* Bootstrap a 256x20 net from existing games.
+
+After that compare how old and new network perform and decide how to proceed (most likely, use 256x20 net)
