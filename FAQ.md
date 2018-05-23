@@ -86,10 +86,10 @@ This is the same search specified by the AGZ paper, [PUCT](http://citeseerx.ist.
 ## What are the meaning of the terms used in debug output?
 * *Nodes*: A potential game position in the tree of future gameplay. The root node of the tree is the current position.
 * *Playouts*: As defined by the Monte Carlo Tree Search, starting from the root node: 1) pick a move to explore according to the *policy* and *confidence* of the choices (PUCT selection algorithm); 2) travel to the resulting game position node; 3) if this child node is already explored at least once, repeat steps 1) and 2), otherwise; 4) evaluate this node via the neural network, creating value and policy estimates for this position, and use this new value estimate to update all parent nodes' values. After 4), the playout is complete.
-* *Visits*: Total number of playouts that have traversed this node. This is equal to or slightly greater than the total size of the tree below this node.
+* *Visits*: Total number of playouts that have traversed this node. This is equal to the total size of the tree below this node (unless playouts have hit a terminal node, in which case visits = nodes + playouts_that_hit_terminal_node).
 * *N*: Neural network's original, raw policy output (probability this is the best move)
 * *V*: Average expected value of all playouts for this move (*not* to be confused with the neural network's original estimate of the probability of making this move)
-* *PV*: Principal Variation. The moves that would be taken if we on each level chose the node that has most visits (by playouts). 
+* *PV*: Principal Variation. The moves that would be taken if we on each level chose the node that has most visits (i.e. most playout traversals). 
 * *Depth*: An approximation `log(float(m_nodes)) / log(1.8)` (improvements TBD)
 * *NPS*: Nodes per second, including NNCache hits, but excluding nodes carried over from tree reuse. In other words, total playouts generated per second.
 * *Score cp*: formulaically converted from the average expected win value of all searches from the root (see below).
