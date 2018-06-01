@@ -1,5 +1,3 @@
-Notice: with 15 block a new tuning is needed! `!echo '0;XgemmBatched;192;16;192;16; -DKWG=32 -DKWI=8 -DMDIMA=8 -DMDIMC=8 -DMWG=32 -DNDIMB=8 -DNDIMC=8 -DNWG=16 -DSA=1 -DSB=1 -DSTRM=0 -DSTRN=0 -DVWM=4 -DVWN=2;OpenCL: NVIDIA Corporation Tesla K80 @ 823MHz' > leela-chess/build/leelaz_opencl_tuning`
-
 [Google Colaboratory](https://colab.research.google.com) (Colab) is a free tool for machine learning research. It is a Python notebook running in a Virtual Machine using an NVIDIA Tesla K80 GPU (a graphics processor developed by the NVIDIA Corporation).
 
 Or, in dummy language, Colab is processing power located on Google servers - not on your local computer - and people who have a google account can use this in order to contribute training games for Leela. It is a service by Google.
@@ -13,12 +11,13 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 **Do not use multiple accounts for training.** Google has notified us they will block users for this.
 
 ## Running the GPU client
-
-* Sign in to your Google account and [open the notebook in Google Colab](https://colab.research.google.com/drive/1nGIZyvmGdyOXGLnBGx0JqSSt6PsXeim1).
+* There is currently a problem with the installed drivers in the Vitrual Machine. Until it is fixed the procedure is modified a bit.
+* First [download a copy of the notebook](https://cdn.discordapp.com/attachments/425419483016855563/452243003914846220/384_111_Leela_K80.ipynb)
+* Sign in to your Google account and [open Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb).
 
   ![Screenshot of the Notebook](https://i.imgur.com/WFpn2FO.jpg)
-* In the menu, choose **File** -> **Save a copy in Drive…**.
-* When the copied notebook has opened in a new tab (you may have to retry one or two times), scroll down to the very last cell and there replace ...
+* In the menu, choose **File** -> **Upload notebook…** and upload the notebook.
+* When the notebook has opened, scroll down to the very last cell and there replace ...
 
   `!cd leela-chess/build && ./client_linux --user 'Google Colab' --password googlecolab`
 
