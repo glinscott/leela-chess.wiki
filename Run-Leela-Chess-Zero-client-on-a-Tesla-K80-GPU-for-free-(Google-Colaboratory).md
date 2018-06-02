@@ -11,7 +11,7 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 **Do not use multiple accounts for training.** Google has notified us they will block users for this.
 
 ## Running the GPU client
-* There is currently a problem with the installed drivers in the Vitrual Machine. Until it is fixed the procedure is modified a bit.
+* There is currently a problem with the installed drivers in the Virtual Machine. Until it is fixed the procedure is modified a bit.
 * First [download a copy of the notebook](https://cdn.discordapp.com/attachments/425419483016855563/452243003914846220/384_111_Leela_K80.ipynb)
 * Sign in to your Google account and [open Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb).
 
