@@ -12,7 +12,7 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
 ## Running the GPU client
 * _There is currently a problem with the installed drivers in the Virtual Machine. Until it is fixed the procedure is modified a bit from the previous one. The new steps are:_ 
-* First [download a copy of the notebook](https://cdn.discordapp.com/attachments/425419483016855563/452243003914846220/384_111_Leela_K80.ipynb)
+* First [download a copy of the notebook](https://cdn.discordapp.com/attachments/425419483016855563/452464446296555541/384_111_Leela_K80_v2.ipynb)
 * Sign in to your Google account and [open Google Colab](https://colab.research.google.com/notebooks/welcome.ipynb).
 
   ![Screenshot of the Notebook](https://i.imgur.com/WFpn2FO.jpg)
@@ -27,14 +27,14 @@ Each session will **stop running after 12 hours of use and needs to be restarted
 
   Here `yournick` and `yourpassword` can be freely chosen. Your nick will then be listed on http://lczero.org/ and you can click on it and replay all games you contributed. You dont need to change the nick and password. If you keep it as it is the games will be appended to [The Google Colab User on lczero.org](http://lczero.org/user/Google%20Colab). Changing the password is just helpful the first time to test if your games are actually relayed.
   
-* If you also want to keep the internet traffic between Colab and your computer as low as possible, add ` > /dev/null` at the end:
+* **Important**: If you also want to keep the internet traffic between Colab and your computer as low as possible, add ` > /dev/null` at the end:
 
   `!cd leela-chess/build && ./client_linux --user 'yournick' --password yourpassword > /dev/null`
 
-  This will not send each single ponder line to your webbrowser, which causes a lot internet traffic - around 20 GB per month if you let it run nonstop.
+  **This will not send each single ponder line to your webbrowser, which causes a lot internet traffic - around 20 GB per month if you let it run nonstop.**
   
   Instead you will only see one message per completed game, something like `018/04/25 12:10:56 Completed 1 games in 1m13.46851091s time`.
-* finally, click **Runtime** -> **Run All**, which will run each of the cells in order. This will take around 10 minutes to complete.
+* Finally, click **Runtime** -> **Run All**, which will run each of the cells in order. This will take around 10 minutes to complete.
 
 If everything has gone well, you should see similar output as shown in the image below.
 
