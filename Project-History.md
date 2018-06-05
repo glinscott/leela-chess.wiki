@@ -1,5 +1,7 @@
 # Summary of major changes and milestones.
 
+* 2018-06-05, ID 379: rule50 plane normalized. Batch Norm Betas enabled.
+* 2018-05-23, ID 330: Generate new networks once every ~40K games, but only do 10K steps (was 50K steps). Revert value_loss_weight back from 0.25 to 1.0.
 * 2018-05-13, ID 287: Change value_loss_weight from 1.0 to 0.25 as a temporary workaround for [oversampling](https://github.com/glinscott/leela-chess/wiki/Large-Elo-fluctuations-starting-from-ID253).
 * 2018-05-10, ID 271: v0.10
   * Fix #577 - Two inputs to the Neural Network (rule50 and the all 1s plane) were not connected properly.
